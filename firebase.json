@@ -141,6 +141,24 @@
             "value": "no-cache, no-store, must-revalidate"
           }
         ]
+      },
+      {
+        "source": "/quiz2",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/quiz2/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
       }
     ],
     "rewrites": [
@@ -194,6 +212,14 @@
       },
       {
         "source": "/quiz/**",
+        "destination": "/quiz/index.html"
+      },
+      {
+        "source": "/quiz2",
+        "destination": "/quiz/index.html"
+      },
+      {
+        "source": "/quiz2/**",
         "destination": "/quiz/index.html"
       },
       {

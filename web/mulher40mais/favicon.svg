@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="46" fill="#2E111D" stroke="#E5C07B" stroke-width="5"/>
+  <circle cx="50" cy="50" r="38" fill="none" stroke="#E5C07B" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <!-- North Point (Gold) -->
+  <polygon points="50,14 56,46 50,42" fill="#E5C07B"/>
+  <polygon points="50,14 44,46 50,42" fill="#F3E5AB"/>
+  <!-- South Point (Muted Plum) -->
+  <polygon points="50,86 56,54 50,58" fill="#DFB76C"/>
+  <polygon points="50,86 44,54 50,58" fill="#C08297"/>
+  <!-- West Point -->
+  <polygon points="14,50 46,44 42,50" fill="#DFB76C"/>
+  <polygon points="14,50 46,56 42,50" fill="#E5C07B"/>
+  <!-- East Point -->
+  <polygon points="86,50 54,44 58,50" fill="#F3E5AB"/>
+  <polygon points="86,50 54,56 58,50" fill="#DFB76C"/>
+  <!-- Center Core -->
+  <circle cx="50" cy="50" r="6" fill="#E5C07B" stroke="#2E111D" stroke-width="2"/>
+  <circle cx="50" cy="50" r="2" fill="#2E111D"/>
+</svg>

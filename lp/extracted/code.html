@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface": "#fff8f8",
+          "surface-bright": "#fff8f8",
+          "on-tertiary-container": "#d67698",
+          "on-secondary-fixed-variant": "#574500",
+          "on-tertiary-fixed": "#3e001e",
+          "error-container": "#ffdad6",
+          "success-emerald": "#2B6E4F",
+          "primary-container": "#4a1d2f",
+          "deep-plum-dark": "#2E111D",
+          "secondary": "#735c00",
+          "on-primary-fixed-variant": "#69374a",
+          "on-error": "#ffffff",
+          "surface-container-high": "#f8e3e8",
+          "on-primary-fixed": "#350c1e",
+          "surface-rose-subtle": "#F7EFEF",
+          "on-surface": "#24181d",
+          "surface-dim": "#e9d5da",
+          "tertiary-fixed-dim": "#ffb0c9",
+          "surface-container": "#fee9ee",
+          "on-primary": "#ffffff",
+          "tertiary-fixed": "#ffd9e3",
+          "primary-fixed": "#ffd9e3",
+          "on-secondary-container": "#745c00",
+          "inverse-primary": "#f8b3ca",
+          "guarantee-badge": "#3C1525",
+          "surface-container-low": "#fff0f3",
+          "surface-cream-alt": "#F4F1EA",
+          "inverse-on-surface": "#ffecf1",
+          "background": "#fff8f8",
+          "surface-container-highest": "#f2dde3",
+          "secondary-fixed-dim": "#e9c349",
+          "outline": "#837377",
+          "secondary-fixed": "#ffe088",
+          "champagne-glow": "#E5C07B",
+          "surface-variant": "#f2dde3",
+          "tertiary": "#38001a",
+          "surface-cream": "#FAFAF7",
+          "on-background": "#24181d",
+          "on-secondary": "#ffffff",
+          "primary": "#31081a",
+          "secondary-container": "#fed65b",
+          "surface-container-lowest": "#ffffff",
+          "on-error-container": "#93000a",
+          "on-tertiary": "#ffffff",
+          "error": "#ba1a1a",
+          "outline-variant": "#d5c2c6",
+          "surface-tint": "#844e61",
+          "champagne-light": "#F3E5AB",
+          "on-tertiary-fixed-variant": "#792b4a",
+          "tertiary-container": "#570e30",
+          "on-primary-container": "#c08297",
+          "primary-fixed-dim": "#f8b3ca",
+          "on-surface-variant": "#514347",
+          "inverse-surface": "#3a2d31",
+          "on-secondary-fixed": "#241a00"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "gutter": "1.5rem",
+          "space-sm": "0.5rem",
+          "gutter-mobile": "1rem",
+          "margin-mobile": "1.25rem",
+          "space-3xl": "6rem",
+          "space-xs": "0.25rem",
+          "space-2xl": "4rem",
+          "margin": "2rem",
+          "space-md": "1rem",
+          "space-xl": "2.5rem",
+          "space-lg": "1.5rem"
+        },
+        "fontFamily": {
+          "body-xl": ["Plus Jakarta Sans"],
+          "label-btn": ["Plus Jakarta Sans"],
+          "headline-lg": ["Playfair Display"],
+          "label-tag": ["Plus Jakarta Sans"],
+          "headline-md": ["Playfair Display"],
+          "headline-lg-mobile": ["Playfair Display"],
+          "headline-sm": ["Playfair Display"],
+          "body-lg": ["Plus Jakarta Sans"],
+          "label-eyebrow": ["Plus Jakarta Sans"],
+          "display-hero-mobile": ["Playfair Display"],
+          "display-hero": ["Playfair Display"],
+          "body-md": ["Plus Jakarta Sans"],
+          "headline-md-mobile": ["Playfair Display"]
+        },
+        "fontSize": {
+          "body-xl": ["20px", {"lineHeight": "32px", "fontWeight": "400"}],
+          "label-btn": ["17px", {"lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "700"}],
+          "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600"}],
+          "label-tag": ["13px", {"lineHeight": "18px", "fontWeight": "600"}],
+          "headline-md": ["30px", {"lineHeight": "38px", "fontWeight": "600"}],
+          "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+          "headline-sm": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "body-lg": ["17px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "label-eyebrow": ["12px", {"lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "700"}],
+          "display-hero-mobile": ["34px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+          "display-hero": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "body-md": ["15px", {"lineHeight": "24px", "fontWeight": "400"}],
+          "headline-md-mobile": ["22px", {"lineHeight": "30px", "fontWeight": "600"}]
+        }
+      }
+    }
+  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><div class="fixed top-0 left-0 right-0 z-50 flex flex-col"><div class="w-full bg-deep-plum-dark text-champagne-light py-space-xs px-margin text-center shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-[1180px] mx-auto flex items-center justify-center gap-space-sm"><span class="inline-block w-2 h-2 rounded-full bg-champagne-glow animate-pulse"></span><span class="font-label-eyebrow text-label-eyebrow uppercase tracking-widest text-champagne-light">Oferta Exclusiva 48 Horas:</span><span class="font-label-tag text-label-tag text-surface-rose-subtle">Protocolo Completo + 3 Bônus por apenas R$ 37</span></div></div><header class="w-full bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter flex items-center justify-between"><a class="flex items-center gap-space-sm group" data-path="landing-page" href="#"><span class="material-symbols-outlined text-primary text-[28px]">spa</span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Protocolo Reiniciar</span><span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest -mt-1">Metabolismo &amp; Longevidade 40+</span></div></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="bg-surface-container text-primary font-bold rounded-lg"><a aria-current="page" class="transition-colors bg-surface-container text-primary font-bold rounded-lg" data-path="landing-page" href="#">O Método</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="beneficios" href="#">Benefícios</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="depoimentos" href="#">Resultados Reais</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="perguntas-frequentes" href="#">Dúvidas</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center font-label-btn text-label-btn bg-champagne-glow text-deep-plum-dark px-space-lg py-space-sm rounded-xl shadow-[0_12px_28px_-4px_rgba(212,175,55,0.45)] hover:bg-champagne-light hover:text-primary transition-all" data-path="checkout" href="#">Garantir meu Acesso — R$37</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header></div><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- HERO SECTION: Editorial, Warm, High Luminous Energy -->
+<section class="relative w-full overflow-hidden bg-gradient-to-b from-surface to-surface-container-low py-space-2xl lg:py-space-3xl">
+<!-- Ambient Luminous Glow Blobs -->
+<div class="absolute -top-24 right-10 w-96 h-96 rounded-full bg-champagne-light/30 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 left-[-80px] w-80 h-80 rounded-full bg-surface-container-high/40 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Hero Text Column -->
+<div class="lg:col-span-7 flex flex-col items-start text-left">
+<!-- Subtle Glow Pill -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-rose-subtle shadow-sm mb-space-md">
+<span class="w-2.5 h-2.5 rounded-full bg-champagne-glow shadow-[0_0_8px_rgba(229,192,123,0.8)]"></span>
+<span class="font-label-eyebrow text-label-eyebrow text-primary uppercase tracking-widest">Para Mulheres 40+ que Querem se Sentir Bem de Novo</span>
+</div>
+<!-- Main Editorial Title -->
+<h1 class="font-display-hero text-headline-lg lg:text-display-hero text-primary tracking-tight mb-space-md">
+            Você merece se sentir <span class="italic font-normal text-primary-container">bem dentro do seu corpo</span> — mesmo depois dos 40.
+          </h1>
+<p class="font-headline-sm text-headline-sm text-secondary font-semibold italic mb-space-sm">
+            Principalmente depois dos 40.
+          </p>
+<p class="font-body-xl text-body-lg lg:text-body-xl text-on-surface-variant max-w-[620px] mb-space-lg leading-relaxed">
+            O <strong class="text-on-surface font-semibold">Protocolo Reiniciar 40+</strong> é o guia completo de alimentação, movimento e rotinas que reequilibra seus hormônios e te devolve a versão de você que você reconhece.
+          </p>
+<!-- Badges Trio -->
+<div class="w-full flex flex-wrap items-center gap-space-sm mb-space-xl">
+<div class="flex items-center gap-2 px-space-md py-space-xs rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-headline-sm text-primary font-bold">+400</span>
+<span class="font-label-tag text-label-tag text-on-surface-variant">Leitoras Satisfeitas</span>
+</div>
+<div class="flex items-center gap-2 px-space-md py-space-xs rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-headline-sm text-primary font-bold">3</span>
+<span class="font-label-tag text-label-tag text-on-surface-variant">Pilares Comprovados</span>
+</div>
+<div class="flex items-center gap-2 px-space-md py-space-xs rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-headline-sm text-success-emerald font-bold">7 Dias</span>
+<span class="font-label-tag text-label-tag text-on-surface-variant">Garantia Blindada</span>
+</div>
+</div>
+<!-- Hero Action Button -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full sm:w-auto">
+<a class="inline-flex items-center justify-center gap-space-xs font-label-btn text-label-btn bg-gradient-to-r from-champagne-glow via-[#DFB76C] to-champagne-glow text-deep-plum-dark px-space-xl py-4 rounded-xl shadow-[0_12px_28px_-4px_rgba(212,175,55,0.45)] hover:shadow-[0_16px_36px_-4px_rgba(212,175,55,0.6)] transform hover:-translate-y-0.5 transition-all text-center" href="https://pay.kiwify.com.br/aBlHin0" rel="noopener noreferrer" target="_blank">
+<span>✨ QUERO ME SENTIR BEM DE NOVO</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+<span class="font-label-tag text-label-tag text-on-surface-variant mt-2.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-success-emerald">check_circle</span>
+            Acesso imediato · Apenas R$ 37 · Garantia de 7 dias
+          </span>
+</div>
+<!-- Hero Visual Composition Column -->
+<div class="lg:col-span-5 relative mt-space-lg lg:mt-0">
+<div class="relative mx-auto max-w-[420px] rounded-2xl bg-surface-container-lowest p-space-sm shadow-[0_25px_50px_-12px_rgba(74,29,47,0.12)]">
+<div class="overflow-hidden rounded-xl aspect-[4/5] relative">
+<img class="w-full h-full object-cover" data-alt="Radiant, healthy 47-year-old Brazilian woman smiling serenely in a sun-drenched minimalist living space with linen textiles, holding a warm porcelain cup of herbal infusion, warm golden hour ambient lighting, editorial health magazine aesthetic, soft champagne and warm plum natural color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFGyve1C3MhPkIReTkxU_y48Q5Dd19_ok_Fqim6F3mNPvb0vpGwZ4-mW4oowuDuj1I6f1MsycuQm1gYdCVqj94raByjssVeRy58lACzEGlvuKEd1UfqAbA3YDEmfeC-XRwB8w4q8cXtnSQjyndfBmTLfee-fQxkT_qwu6mWmIsAOTwDICCn1RPTJ8t90W0HqcCCv2gO1Is4P4pyOfwTG-U9BgOcZIs5l2MJrJ0ukQ7zVB8NAeSiHC3"/>
+<!-- Gradient Scrim at base -->
+<div class="absolute inset-0 bg-gradient-to-t from-deep-plum-dark/80 via-deep-plum-dark/20 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-surface">
+<span class="font-label-eyebrow text-champagne-light uppercase tracking-widest text-label-eyebrow block">Fisiologia Feminina 40+</span>
+<p class="font-headline-sm text-headline-sm text-surface font-semibold">Equilíbrio, leveza e vitalidade renovada</p>
+</div>
+</div>
+<!-- Floating Micro-Badge -->
+<div class="absolute -bottom-6 -left-6 bg-surface-cream rounded-2xl p-space-md shadow-[0_16px_32px_rgba(74,29,47,0.14)] flex items-center gap-space-sm max-w-[240px]">
+<div class="w-10 h-10 rounded-full bg-primary-container text-champagne-glow flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">energy_savings_leaf</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-primary text-[15px] leading-tight font-bold">100% Prático</span>
+<span class="font-label-tag text-label-tag text-on-surface-variant">10 a 20 min diários</span>
+</div>
+</div>
+<!-- Floating Star Seal -->
+<div class="absolute -top-4 -right-4 bg-deep-plum-dark text-champagne-light px-space-md py-space-xs rounded-full shadow-lg flex items-center gap-1.5">
+<span class="material-symbols-outlined text-champagne-glow text-[18px]">verified</span>
+<span class="font-label-tag text-label-tag text-champagne-light">Método Testado</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: A VIRADA DE CHAVE & IDENTIFICAÇÃO EMOCIONAL -->
+<section class="w-full bg-surface-cream py-space-2xl lg:py-space-3xl">
+<div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter">
+<!-- Section Header -->
+<div class="max-w-[780px] mx-auto text-center mb-space-2xl">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest block mb-space-xs">A Virada de Chave</span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-primary tracking-tight mb-space-md">
+          Lembra de quando você acordava com <span class="italic">energia</span> e se olhava no espelho com orgulho?
+        </h2>
+<p class="font-body-xl text-body-lg lg:text-body-xl text-on-surface-variant leading-relaxed mb-space-md">
+          Essa mulher não foi embora. Ela só está vivendo em um corpo cujos hormônios mudaram — e que ainda não recebeu o mapa exato para essa nova e potente fase.
+        </p>
+<div class="w-16 h-1 bg-champagne-glow mx-auto rounded-full"></div>
+</div>
+<!-- 3 Pillars Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Pilar 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-[0_10px_30px_-5px_rgba(74,29,47,0.06)] flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+<div>
+<div class="flex items-center justify-between mb-space-lg">
+<div class="w-12 h-12 rounded-xl bg-surface-rose-subtle text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">restaurant</span>
+</div>
+<span class="font-headline-lg text-headline-md text-surface-tint font-bold">01</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Alimentação Hormonal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Descubra os <strong>12 alimentos aliados</strong> que ativam sua queima calórica natural e os <strong>7 sabotadores ocultos</strong> que causam inchaço e cansaço sem você perceber.
+            </p>
+</div>
+<div class="mt-space-lg pt-space-md bg-surface-rose-subtle/60 rounded-xl px-space-md py-space-xs flex items-center gap-2">
+<span class="material-symbols-outlined text-success-emerald text-[18px]">check</span>
+<span class="font-label-tag text-label-tag text-primary">Plano prático de 7 dias montado</span>
+</div>
+</div>
+<!-- Pilar 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-[0_10px_30px_-5px_rgba(74,29,47,0.06)] flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+<div>
+<div class="flex items-center justify-between mb-space-lg">
+<div class="w-12 h-12 rounded-xl bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">self_improvement</span>
+</div>
+<span class="font-headline-lg text-headline-md text-surface-tint font-bold">02</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Movimento Regenerativo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              O estímulo exato para quem tem mais de 40: treino de força leve que preserva massa magra, caminhada anti-cortisol e posturas de alívio que acalmam seu sistema nervoso.
+            </p>
+</div>
+<div class="mt-space-lg pt-space-md bg-surface-rose-subtle/60 rounded-xl px-space-md py-space-xs flex items-center gap-2">
+<span class="material-symbols-outlined text-success-emerald text-[18px]">check</span>
+<span class="font-label-tag text-label-tag text-primary">Sem precisar de academia</span>
+</div>
+</div>
+<!-- Pilar 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-[0_10px_30px_-5px_rgba(74,29,47,0.06)] flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+<div>
+<div class="flex items-center justify-between mb-space-lg">
+<div class="w-12 h-12 rounded-xl bg-surface-rose-subtle text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">bedtime</span>
+</div>
+<span class="font-headline-lg text-headline-md text-surface-tint font-bold">03</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Rotinas Circadianas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Três rituais essenciais: preparo do sono profundo, higiene de luz solar e desaceleração do estresse em 20 minutos por dia para destravar a produção hormonal restauradora.
+            </p>
+</div>
+<div class="mt-space-lg pt-space-md bg-surface-rose-subtle/60 rounded-xl px-space-md py-space-xs flex items-center gap-2">
+<span class="material-symbols-outlined text-success-emerald text-[18px]">check</span>
+<span class="font-label-tag text-label-tag text-primary">Acorde revigorada e disposta</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: O CONTRASTE (DEIXAR PARA TRÁS vs QUEM VOCÊ SERÁ) -->
+<section class="w-full bg-surface py-space-2xl lg:py-space-3xl">
+<div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter">
+<div class="text-center max-w-[760px] mx-auto mb-space-2xl">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest block mb-space-xs">O que você quer deixar para trás</span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-primary tracking-tight mb-space-sm">
+          A transição para a sua melhor versão
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Esse não é o fim da sua vitalidade. É apenas a transição. <strong class="text-on-surface">E transições têm protocolo.</strong>
+</p>
+</div>
+<!-- Contrast Panels Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
+<!-- Coluna Negativa -->
+<div class="bg-surface-rose-subtle rounded-2xl p-space-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-space-lg">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">A versão que você não quer mais ser</h3>
+</div>
+<ul class="space-y-space-md">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">remove_circle_outline</span>
+<span class="font-body-md text-body-md text-on-surface">Acordar cansada e sem ânimo mesmo depois de 8 horas na cama</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">remove_circle_outline</span>
+<span class="font-body-md text-body-md text-on-surface">Sensação constante de barriga estufada e retenção que não cede</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">remove_circle_outline</span>
+<span class="font-body-md text-body-md text-on-surface">Alterações repentinas de humor, ansiedade e irritabilidade sem explicação</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">remove_circle_outline</span>
+<span class="font-body-md text-body-md text-on-surface">Fazer dietas restritivas e não ver o corpo responder como respondia antes</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">remove_circle_outline</span>
+<span class="font-body-md text-body-md text-on-surface">Sentir que o seu corpo mudou e achar que não há mais caminho de volta</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-xl p-space-md rounded-xl bg-surface-container text-on-surface-variant font-label-tag text-label-tag">
+            Cansaço crônico não é sinal natural de maturidade. É sinal de descompasso metabólico.
+          </div>
+</div>
+<!-- Coluna Positiva -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-[0_15px_35px_-5px_rgba(74,29,47,0.08)] flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-space-lg">
+<div class="w-10 h-10 rounded-full bg-success-emerald/15 text-success-emerald flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">done_all</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">A versão que você vai reconquistar</h3>
+</div>
+<ul class="space-y-space-md">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-success-emerald text-[22px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Acordar com clareza mental, energia estável e disposição natural</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-success-emerald text-[22px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Desinchaço abdominal visível já nos primeiros 7 dias de alinhamento</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-success-emerald text-[22px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Humor equilibrado, noites de sono contínuo e paz emocional</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-success-emerald text-[22px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Alimentação gostosa, saborosa e protetora dos seus hormônios</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-success-emerald text-[22px] shrink-0 mt-0.5">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Voltar a se olhar no espelho e se reconhecer plenamente com orgulho</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-xl p-space-md rounded-xl bg-champagne-light/30 flex items-center justify-between">
+<span class="font-label-btn text-label-btn text-primary">Pronta para a sua retomada?</span>
+<a class="text-secondary font-label-tag underline hover:text-primary" href="https://pay.kiwify.com.br/aBlHin0">Acessar por R$ 37</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: QUALIFICAÇÃO DO LEAD (PARA QUEM É / NÃO É) -->
+<section class="w-full bg-surface-cream-alt py-space-2xl lg:py-space-3xl">
+<div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter">
+<div class="text-center max-w-[720px] mx-auto mb-space-2xl">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest block mb-space-xs">Antes de continuar</span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-primary tracking-tight mb-space-sm">
+          O Protocolo Reiniciar 40+ é para você?
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Transparência total: prezamos pelo seu tempo e pelos seus resultados reais.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg max-w-[960px] mx-auto">
+<!-- SIM: É para você -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm space-y-space-md">
+<div class="flex items-center gap-2 text-success-emerald font-label-btn text-label-btn pb-space-xs">
+<span class="material-symbols-outlined text-[24px]">task_alt</span>
+<span>SIM, É PARA VOCÊ SE...</span>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald text-[20px] shrink-0 mt-1">check</span>
+<p class="font-body-md text-body-md text-on-surface">Quer voltar a se reconhecer física e emocionalmente sem cobranças irreais.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald text-[20px] shrink-0 mt-1">check</span>
+<p class="font-body-md text-body-md text-on-surface">Sentiu o corpo e o ritmo mudarem drasticamente depois dos 40 anos.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald text-[20px] shrink-0 mt-1">check</span>
+<p class="font-body-md text-body-md text-on-surface">Dorme mal, acorda exausta e lida com flutuações de humor e ansiedade.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-success-emerald text-[20px] shrink-0 mt-1">check</span>
+<p class="font-body-md text-body-md text-on-surface">Tem rotina corrida de trabalho e família e precisa de um plano objetivo e mastigado.</p>
+</div>
+</div>
+</div>
+<!-- NÃO: Não é para você -->
+<div class="bg-surface-container-low p-space-xl rounded-2xl shadow-sm space-y-space-md">
+<div class="flex items-center gap-2 text-primary font-label-btn text-label-btn pb-space-xs">
+<span class="material-symbols-outlined text-[24px]">cancel</span>
+<span>NÃO É PARA VOCÊ SE...</span>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-1">close</span>
+<p class="font-body-md text-body-md text-on-surface">Espera fórmulas mágicas, pílulas milagrosas ou emagrecimento sem ação consistente.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-1">close</span>
+<p class="font-body-md text-body-md text-on-surface">Busca substituir o diagnóstico, tratamento ou acompanhamento médico especializado.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-1">close</span>
+<p class="font-body-md text-body-md text-on-surface">Está em reposição hormonal complexa e pretende mudar sem a ciência do seu ginecologista.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: DETALHAMENTO DO PROTOCOLO E O QUE MUDA NA SUA VIDA -->
+<section class="w-full bg-surface py-space-2xl lg:py-space-3xl">
+<div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter">
+<div class="text-center max-w-[760px] mx-auto mb-space-2xl">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest block mb-space-xs">O que muda na sua rotina</span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-primary tracking-tight mb-space-sm">
+          Dentro do Protocolo Reiniciar 40+
+        </h2>
+<p class="font-body-xl text-body-lg lg:text-body-xl text-on-surface-variant">
+          Uma metodologia desenhada para trazer resultados perceptíveis sem complicar o seu dia a dia.
+        </p>
+</div>
+<!-- Bento Grid de Benefícios -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-start">
+<div class="w-10 h-10 rounded-xl bg-champagne-light/50 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">nights_stay</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Sono de Verdade</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Rotinas noturnas práticas que preparam o sistema nervoso, reduzem picos de cortisol e restauram o sono profundo de forma espontânea.
+          </p>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-start">
+<div class="w-10 h-10 rounded-xl bg-champagne-light/50 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">bolt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Energia Constante</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Combinações alimentares que estabilizam a glicemia e a insulina, acabando com a névoa mental e as quedas bruscas de disposição após o almoço.
+          </p>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-start">
+<div class="w-10 h-10 rounded-xl bg-champagne-light/50 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Desinchaço Abdominal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Os 12 alimentos anti-inflamatórios aliados eliminam a fermentação excessiva e devolvem a sensação gostosa de leveza ao vestir suas roupas favoritas.
+          </p>
+</div>
+<!-- Item 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-start">
+<div class="w-10 h-10 rounded-xl bg-champagne-light/50 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">mood</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Humor Estável e Calma</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Suporte direto à produção de progesterona natural e redução do estresse adrenal. Mais serenidade e controle das emoções no dia a dia.
+          </p>
+</div>
+<!-- Item 5 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-start">
+<div class="w-10 h-10 rounded-xl bg-champagne-light/50 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">calendar_month</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Plano de 7 Dias Pronto</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Zero dúvidas ou adivinhações. O que comer no café, almoço, lanche e jantar com receitas fáceis e rápidas que agradam a você e sua família.
+          </p>
+</div>
+<!-- Item 6 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-start">
+<div class="w-10 h-10 rounded-xl bg-champagne-light/50 text-secondary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[22px]">phone_iphone</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Acesso Prático Mobile</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Versão interativa feita sob medida para navegar diretamente pelo celular onde quer que você esteja, com leitura fluida e busca rápida por capítulo.
+          </p>
+</div>
+</div>
+<!-- Mid-page Soft CTA -->
+<div class="mt-space-2xl text-center">
+<a class="inline-flex items-center gap-space-xs font-label-btn text-label-btn bg-champagne-glow text-deep-plum-dark px-space-xl py-4 rounded-xl shadow-[0_12px_28px_-4px_rgba(212,175,55,0.45)] hover:bg-champagne-light transition-all" href="https://pay.kiwify.com.br/aBlHin0" rel="noopener noreferrer" target="_blank">
+<span>✨ QUERO ESSA VERSÃO DE MIM</span>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</a>
+<p class="font-label-tag text-label-tag text-on-surface-variant mt-2">Acesso Imediato · R$ 37 · Garantia Incondicional de 7 dias</p>
+</div>
+</div>
+</section>
+<!-- SECTION 6: PROVA SOCIAL & DEPOIMENTOS DE LEITORAS -->
+<section class="w-full bg-surface-cream py-space-2xl lg:py-space-3xl">
+<div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter">
+<div class="text-center max-w-[760px] mx-auto mb-space-2xl">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest block mb-space-xs">Vozes Reais</span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-primary tracking-tight mb-space-sm">
+          +400 mulheres voltaram a se reconhecer
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Histórias de alívio, autoestima restaurada e metabolismo equilibrado.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Depoimento 1 -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-[0_10px_30px_-5px_rgba(74,29,47,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-champagne-glow mb-space-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-space-sm italic">"Finalmente me sinto eu de novo..."</h4>
+<p class="font-body-lg text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">
+              "Parecia que meu corpo tinha virado outro e eu não sabia mais o caminho de volta. O protocolo foi esse caminho — em 3 semanas vi diferença real no humor, no sono e na energia. Nunca mais me senti desamparada."
+            </p>
+</div>
+<div class="flex items-center gap-space-md mt-space-lg pt-space-md">
+<div class="w-12 h-12 rounded-full overflow-hidden shadow-sm shrink-0">
+<img class="w-full h-full object-cover" data-alt="Warm and welcoming portrait of a smiling 45-year-old Brazilian woman with short hair, warm skin tone, photographed in natural bright daylight with a soft plum and cream backdrop, authentic expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDce8Al0sBjzMos_xLo83SRMTIRSvbpXZAOrLkCb4YbiEF1I3FPrPruaizwOCKkIkqgRj_Xksnm7LUw0OD5WnOAlKhEAIU1o0YTkAblZeR4vAb52vEgb7J--c5slHzcQrPigGMynqhuN_BN0Z7pneNJLoNe2i68bwgyrMIqHmPP3w7C3xOkoQOWA7uN10proXCtmbl5R0ZRhBeAcIZUAmxRRMoDf3sdzngXKYMyl2D1ev1Y8CCOkgkr"/>
+</div>
+<div>
+<p class="font-label-btn text-label-btn text-primary">Leitora, 45 anos</p>
+<p class="font-label-tag text-label-tag text-on-surface-variant">Salvador, BA</p>
+</div>
+</div>
+</div>
+<!-- Depoimento 2 -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-[0_10px_30px_-5px_rgba(74,29,47,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-champagne-glow mb-space-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-space-sm italic">"Parei de aceitar como 'normal'..."</h4>
+<p class="font-body-lg text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">
+              "Eu tinha desistido de entender meu corpo. Achei que era normal me sentir exausta e inchada assim depois dos 40. Não é. E quando você entende o porquê científico, fica muito mais fácil mudar — e o resultado aparece."
+            </p>
+</div>
+<div class="flex items-center gap-space-md mt-space-lg pt-space-md">
+<div class="w-12 h-12 rounded-full overflow-hidden shadow-sm shrink-0">
+<img class="w-full h-full object-cover" data-alt="Confident and relaxed close-up portrait of a 49-year-old elegant woman smiling peacefully, soft natural lighting, neutral minimalist background, high editorial quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChE4z1KttpWPHj1YuFMjXtGSpdEdGAJqeFW2jJTO_eVSmMFV4vZe-yZwAU64WV3yPs6m4WOvPPrO5zP1nIj4TFUW1c6pOTTBXgs9WKItxBw6hnXWf8HhiR_v4GqW6HA9sL9SPymL_JIxnU3Zg_tECStBNYEYcbvDD7YPV-xyvSnnSSRxtC7fh9FA6uNbWvUtkGat5QEU1uKSATeuK-FlaC3rD-Nxwyb3X-UVx41OamcVrzH5DPHrVP"/>
+</div>
+<div>
+<p class="font-label-btn text-label-btn text-primary">Leitora, 49 anos</p>
+<p class="font-label-tag text-label-tag text-on-surface-variant">Brasília, DF</p>
+</div>
+</div>
+</div>
+<!-- Depoimento 3 -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-[0_10px_30px_-5px_rgba(74,29,47,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-champagne-glow mb-space-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-space-sm italic">"Direção clara = consistência real"</h4>
+<p class="font-body-lg text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">
+              "O que mais me ajudou foi perceber que não era falta de esforço da minha parte — era pura falta de direção. O protocolo dá essa direção com clareza cristalina. Com direção, eu finalmente consigo ser consistente."
+            </p>
+</div>
+<div class="flex items-center gap-space-md mt-space-lg pt-space-md">
+<div class="w-12 h-12 rounded-full overflow-hidden shadow-sm shrink-0">
+<img class="w-full h-full object-cover" data-alt="Serene portrait of a healthy 43-year-old woman in cozy cream knitwear, natural radiant smile, soft organic lighting, editorial portrait style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzF4Q6F384mPuqQ9lqoGYUtNJGL8HoVdfu2hiIEGTCh3Sw_D1ybHL__oFnB2vojXdA7nkmW_Hz7CLUCDXQME8t7RZbv4x1dabPqi5Oghu9aPyVEdWmM3iYwBrVp8GKmhxRdapqSb4DRNL81GdmYkWnaiYiNuXFybqj-TmTjHrzHuTjows2vUByExnypLWPyK1r7kja7CR-MA-k1Q6FvarEpedcQQBrUsoOzZcsUAPK7G0CThs81YJP"/>
+</div>
+<div>
+<p class="font-label-btn text-label-btn text-primary">Leitora, 43 anos</p>
+<p class="font-label-tag text-label-tag text-on-surface-variant">Campinas, SP</p>
+</div>
+</div>
+</div>
+<!-- Depoimento 4 -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-[0_10px_30px_-5px_rgba(74,29,47,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-champagne-glow mb-space-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-space-sm italic">"Sono resolveu tudo de uma vez"</h4>
+<p class="font-body-lg text-body-md lg:text-body-lg text-on-surface-variant leading-relaxed">
+              "Dormir bem de novo foi o começo de tudo. A energia, o bom humor e a disposição vieram como consequência automática. Não imaginava que o sono estava no centro de todo o metabolismo — agora entendo e vivo isso."
+            </p>
+</div>
+<div class="flex items-center gap-space-md mt-space-lg pt-space-md">
+<div class="w-12 h-12 rounded-full overflow-hidden shadow-sm shrink-0">
+<img class="w-full h-full object-cover" data-alt="Charming and vibrant portrait of an active 53-year-old Brazilian woman smiling with joy, soft silver-streaked dark hair, warm natural glow, editorial wellness portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_uoxMWQ892CcLiqp4UBCXcX2Z8Qjts-0qdoDw35IFTfQZFirF2MLqt557jBasC5GtTrggdBCcZWn-VAWb0cjiFmVnh5EBuD9TTjByGVNuxcDyDKfRGQEUYJon1sKjenUf5sjFn9Ui7uHhPg0CdrDQTbldWOJVVMON4BSAerDSyRCkpol7h2fvy0Jhn5Cv7zyQPfnxkF1mymz_QgT0ZWyROWixiWQ42X7ZVLDS3UbKoKDBYwzS1X76"/>
+</div>
+<div>
+<p class="font-label-btn text-label-btn text-primary">Leitora, 53 anos</p>
+<p class="font-label-tag text-label-tag text-on-surface-variant">Goiânia, GO</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: A OFERTA IRRESISTÍVEL (STACK DE VALOR NOBLE PLUM) -->
+<section class="w-full bg-deep-plum-dark text-surface py-space-2xl lg:py-space-3xl relative overflow-hidden" id="oferta">
+<div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-champagne-glow/10 blur-3xl pointer-events-none"></div>
+<div class="absolute top-10 -left-20 w-80 h-80 rounded-full bg-primary-container/40 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter relative z-10">
+<div class="text-center max-w-[760px] mx-auto mb-space-2xl">
+<div class="inline-flex items-center gap-2 px-space-md py-1 rounded-full bg-champagne-glow/20 text-champagne-light mb-space-sm">
+<span class="material-symbols-outlined text-[18px]">stars</span>
+<span class="font-label-eyebrow text-label-eyebrow uppercase tracking-widest">Stack Completo de Valor</span>
+</div>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-surface tracking-tight mb-space-xs">
+          Tudo o que você leva por R$ 37
+        </h2>
+<p class="font-body-xl text-champagne-light/90">
+          Menos que um jantar fora para transformar a sua saúde física e hormonal.
+        </p>
+</div>
+<!-- Main Pricing Card -->
+<div class="max-w-[840px] mx-auto bg-primary-container/70 backdrop-blur-xl rounded-3xl p-space-lg lg:p-space-2xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.5)]">
+<!-- 48h Urgent Alert Chip -->
+<div class="bg-gradient-to-r from-deep-plum-dark via-primary-container to-deep-plum-dark rounded-2xl p-space-md mb-space-xl flex flex-col sm:flex-row items-center justify-between gap-space-sm shadow-inner">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-champagne-glow text-[28px] animate-pulse">timer</span>
+<div>
+<span class="font-label-btn text-label-btn text-champagne-light block">BÔNUS ESPECIAL: 48 Horas Apenas</span>
+<span class="font-label-tag text-label-tag text-surface-rose-subtle">Cardápio Anti-Inflamatório 7 Dias com Lista de Compras Completa</span>
+</div>
+</div>
+<!-- Realtime countdown timer element -->
+<div class="flex items-center gap-2 bg-deep-plum-dark/90 px-space-md py-space-xs rounded-xl">
+<span class="font-headline-sm text-headline-sm text-champagne-glow font-bold tracking-wider" id="countdown-clock">47:59:59</span>
+</div>
+</div>
+<!-- Deliverables List -->
+<div class="space-y-space-md mb-space-xl">
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface/5">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-champagne-glow text-[22px]">check_circle</span>
+<span class="font-body-md text-body-md text-surface font-semibold">Protocolo Reiniciar 40+ Completo (PDF 6 capítulos + Plano de 7 dias)</span>
+</div>
+<span class="font-label-tag text-label-tag text-champagne-light/80">Valor R$ 97</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface/5">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-champagne-glow text-[22px]">check_circle</span>
+<span class="font-body-md text-body-md text-surface font-semibold">BÔNUS: Versão Interativa Exclusiva para Celular</span>
+</div>
+<span class="font-label-tag text-label-tag text-champagne-light/80">Valor R$ 47</span>
+</div>
+<!-- Bônus Dia 8 -->
+<div class="p-space-md rounded-2xl bg-deep-plum-dark/80 space-y-space-sm mt-space-md">
+<div class="flex items-center gap-2 text-champagne-glow font-label-tag text-label-tag uppercase tracking-wider">
+<span class="material-symbols-outlined text-[18px]">lock_open</span>
+<span>Bônus Exclusivos — Liberados Automaticamente no 8º Dia:</span>
+</div>
+<div class="flex items-center justify-between text-surface-rose-subtle">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-champagne-light text-[18px]">task</span>
+<span class="font-body-md text-body-md">Diário de Acompanhamento 30 Dias (Evolução guiada)</span>
+</div>
+<span class="font-label-tag text-label-tag text-champagne-light/70">Valor R$ 27</span>
+</div>
+<div class="flex items-center justify-between text-surface-rose-subtle">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-champagne-light text-[18px]">medication</span>
+<span class="font-body-md text-body-md">Guia dos 5 Suplementos Naturais para 40+ (Base científica)</span>
+</div>
+<span class="font-label-tag text-label-tag text-champagne-light/70">Valor R$ 27</span>
+</div>
+<div class="flex items-center justify-between text-surface-rose-subtle">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-champagne-light text-[18px]">skillet</span>
+<span class="font-body-md text-body-md">7 Receitas Anti-Inflamatórias Rápidas em até 15 Minutos</span>
+</div>
+<span class="font-label-tag text-label-tag text-champagne-light/70">Valor R$ 27</span>
+</div>
+</div>
+</div>
+<!-- Pricing Breakout Module -->
+<div class="flex flex-col items-center justify-center text-center pt-space-md pb-space-lg">
+<p class="font-body-lg text-body-lg text-champagne-light/70 line-through">
+            Valor total de tudo somado: R$ 225,00
+          </p>
+<div class="my-space-xs flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-champagne-light">Apenas</span>
+<span class="font-display-hero text-display-hero text-champagne-glow font-bold">R$ 37</span>
+<span class="font-headline-sm text-headline-sm text-champagne-light">à vista</span>
+</div>
+<p class="font-body-md text-body-md text-champagne-light/90">
+            ou em até <strong class="text-surface font-semibold">8x de R$ 5,59</strong> no cartão
+          </p>
+<span class="font-label-tag text-label-tag text-surface-rose-subtle/80 mt-1">Pix, Cartão de Crédito ou Boleto · Acesso Instantâneo</span>
+<!-- Big Conversion Button -->
+<a class="mt-space-lg w-full max-w-[500px] flex items-center justify-center gap-space-sm font-label-btn text-label-btn bg-gradient-to-r from-champagne-glow via-[#DFB76C] to-champagne-glow text-deep-plum-dark py-space-md rounded-xl shadow-[0_16px_36px_-4px_rgba(212,175,55,0.6)] hover:brightness-105 transform hover:-translate-y-0.5 transition-all text-center" href="https://pay.kiwify.com.br/aBlHin0" rel="noopener noreferrer" target="_blank">
+<span>✨ QUERO COMEÇAR AGORA — R$ 37</span>
+<span class="material-symbols-outlined text-[22px]">lock</span>
+</a>
+<!-- Security Footprint -->
+<div class="mt-space-md flex flex-wrap items-center justify-center gap-space-lg font-label-tag text-label-tag text-champagne-light/70">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-success-emerald">verified_user</span> Pagamento Criptografado</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-champagne-glow">history_edu</span> Garantia de 7 Dias</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-champagne-glow">bolt</span> Entrega Imediata por E-mail</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: GARANTIA BLINDADA DE 7 DIAS (RISCO ZERO) -->
+<section class="w-full bg-surface-cream py-space-2xl lg:py-space-3xl">
+<div class="max-w-[880px] mx-auto px-gutter-mobile lg:px-gutter">
+<div class="bg-surface-container-lowest rounded-3xl p-space-xl lg:p-space-2xl shadow-[0_15px_40px_-10px_rgba(74,29,47,0.08)] flex flex-col sm:flex-row items-center gap-space-xl">
+<!-- Shield Icon Badge -->
+<div class="shrink-0 flex items-center justify-center w-28 h-28 rounded-full bg-deep-plum-dark text-champagne-glow shadow-md relative">
+<span class="material-symbols-outlined text-[56px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<div class="absolute inset-0 rounded-full animate-ping opacity-10 bg-champagne-glow"></div>
+</div>
+<!-- Guarantee Text -->
+<div class="flex flex-col text-left space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest font-bold">100% Sem Riscos Para Você</span>
+<h3 class="font-headline-md text-headline-sm lg:text-headline-md text-primary tracking-tight">Garantia Incondicional de 7 Dias</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Acesse, leia as rotinas e aplique o plano na sua própria rotina. Se dentro de 7 dias você sentir que o conteúdo não é exatamente o que você precisava, é só mandar uma mensagem.
+          </p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">
+            Devolvemos 100% do seu investimento. Sem perguntas constrangedoras, sem complicação burocrática. Eu assumo todo o risco pela sua satisfação.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 9: FAQ (PERGUNTAS FREQUENTES INTERATIVAS) -->
+<section class="w-full bg-surface py-space-2xl lg:py-space-3xl" id="perguntas-frequentes">
+<div class="max-w-[880px] mx-auto px-gutter-mobile lg:px-gutter">
+<div class="text-center mb-space-2xl">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary uppercase tracking-widest block mb-space-xs">Tire Suas Dúvidas</span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-primary tracking-tight mb-space-sm">
+          Perguntas Frequentes
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Respostas diretas para as perguntas mais comuns de nossas leitoras.
+        </p>
+</div>
+<!-- FAQ Accordions Stack -->
+<div class="space-y-space-md" id="faq-container">
+<!-- Accordion 1 -->
+<div class="faq-item bg-surface-container-lowest rounded-2xl shadow-sm transition-all overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full p-space-lg flex items-center justify-between text-left gap-space-md focus:outline-none" type="button">
+<span class="font-headline-sm text-[18px] lg:text-headline-sm text-primary font-semibold">Quanto tempo do meu dia vou precisar dedicar?</span>
+<span class="material-symbols-outlined text-secondary text-[24px] faq-icon transition-transform duration-300">expand_more</span>
+</button>
+<div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-space-lg">
+<p class="font-body-md text-body-md text-on-surface-variant pb-space-lg leading-relaxed">
+              De 10 a 20 minutos por dia. O protocolo foi projetado exatamente para mulheres com rotinas atarefadas. O plano de refeições de 7 dias já vem pronto, sem necessidade de elaborar nada do zero.
+            </p>
+</div>
+</div>
+<!-- Accordion 2 -->
+<div class="faq-item bg-surface-container-lowest rounded-2xl shadow-sm transition-all overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full p-space-lg flex items-center justify-between text-left gap-space-md focus:outline-none" type="button">
+<span class="font-headline-sm text-[18px] lg:text-headline-sm text-primary font-semibold">Funciona para quem está na peri-menopausa ou já na pós-menopausa?</span>
+<span class="material-symbols-outlined text-secondary text-[24px] faq-icon transition-transform duration-300">expand_more</span>
+</button>
+<div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-space-lg">
+<p class="font-body-md text-body-md text-on-surface-variant pb-space-lg leading-relaxed">
+              Sim! Os 3 pilares foram desenhados especificamente para a fisiologia da transição hormonal e maturidade feminina. Eles apoiam a produção de neurotransmissores de calma e regulam a sensibilidade à insulina.
+            </p>
+</div>
+</div>
+<!-- Accordion 3 -->
+<div class="faq-item bg-surface-container-lowest rounded-2xl shadow-sm transition-all overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full p-space-lg flex items-center justify-between text-left gap-space-md focus:outline-none" type="button">
+<span class="font-headline-sm text-[18px] lg:text-headline-sm text-primary font-semibold">Preciso de academia ou aparelhos especiais?</span>
+<span class="material-symbols-outlined text-secondary text-[24px] faq-icon transition-transform duration-300">expand_more</span>
+</button>
+<div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-space-lg">
+<p class="font-body-md text-body-md text-on-surface-variant pb-space-lg leading-relaxed">
+              Não. Os movimentos regenerativos priorizam o peso corporal, caminhadas ao ar livre que reduzem o cortisol e posturas de respiração que podem ser feitas na sala de casa, em um tapete ou colchonete.
+            </p>
+</div>
+</div>
+<!-- Accordion 4 -->
+<div class="faq-item bg-surface-container-lowest rounded-2xl shadow-sm transition-all overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full p-space-lg flex items-center justify-between text-left gap-space-md focus:outline-none" type="button">
+<span class="font-headline-sm text-[18px] lg:text-headline-sm text-primary font-semibold">Como e quando eu recebo o material?</span>
+<span class="material-symbols-outlined text-secondary text-[24px] faq-icon transition-transform duration-300">expand_more</span>
+</button>
+<div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-space-lg">
+<p class="font-body-md text-body-md text-on-surface-variant pb-space-lg leading-relaxed">
+              Imediatamente após a confirmação da compra. Você recebe um e-mail com os dados de acesso para download do PDF e o link direto da versão mobile interativa, podendo acessar pelo celular, tablet ou notebook.
+            </p>
+</div>
+</div>
+<!-- Accordion 5 -->
+<div class="faq-item bg-surface-container-lowest rounded-2xl shadow-sm transition-all overflow-hidden">
+<button aria-expanded="false" class="faq-toggle w-full p-space-lg flex items-center justify-between text-left gap-space-md focus:outline-none" type="button">
+<span class="font-headline-sm text-[18px] lg:text-headline-sm text-primary font-semibold">Quais são as formas de pagamento disponíveis?</span>
+<span class="material-symbols-outlined text-secondary text-[24px] faq-icon transition-transform duration-300">expand_more</span>
+</button>
+<div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-space-lg">
+<p class="font-body-md text-body-md text-on-surface-variant pb-space-lg leading-relaxed">
+              Você pode pagar à vista por Pix (liberação imediata) ou Cartão de Crédito (em até 8x de R$ 5,59), além de opção por boleto bancário.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 10: FECHAMENTO & P.S. PERSUASIVO -->
+<section class="w-full bg-surface-container-low py-space-2xl lg:py-space-3xl text-center relative">
+<div class="max-w-[800px] mx-auto px-gutter-mobile lg:px-gutter">
+<span class="w-12 h-12 mx-auto rounded-full bg-champagne-glow/30 text-primary flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[28px]">spa</span>
+</span>
+<h2 class="font-headline-lg text-headline-md lg:text-headline-lg text-primary tracking-tight mb-space-md">
+        A mulher que você quer ser novamente <span class="italic font-normal">ainda está aqui.</span>
+</h2>
+<p class="font-body-xl text-body-lg lg:text-body-xl text-on-surface-variant leading-relaxed max-w-[680px] mx-auto mb-space-xl">
+        Por apenas R$ 37, com acesso instantâneo e 7 dias de garantia, você recebe o protocolo definitivo que devolve o seu equilíbrio — e com ele, o sono reparador, a energia diária e a leveza que você merece.
+      </p>
+<a class="inline-flex items-center justify-center gap-space-xs font-label-btn text-label-btn bg-gradient-to-r from-champagne-glow via-[#DFB76C] to-champagne-glow text-deep-plum-dark px-space-2xl py-4 rounded-xl shadow-[0_12px_28px_-4px_rgba(212,175,55,0.45)] hover:shadow-[0_16px_36px_-4px_rgba(212,175,55,0.6)] transform hover:-translate-y-0.5 transition-all" href="https://pay.kiwify.com.br/aBlHin0" rel="noopener noreferrer" target="_blank">
+<span>✨ QUERO ME SENTIR BEM DE NOVO — R$ 37</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<!-- PS Box -->
+<div class="mt-space-2xl bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm text-left max-w-[680px] mx-auto">
+<div class="flex items-center gap-2 mb-space-xs">
+<span class="font-headline-sm text-primary font-bold">P.S.</span>
+<span class="font-label-tag text-label-tag text-secondary uppercase font-bold tracking-wider">Uma mensagem sincera</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-sm">
+          Você chegou até o fim desta página porque algo aqui ressoou intimamente com você. Seu corpo está pedindo essa atenção e esse carinho estruturado.
+        </p>
+<p class="font-body-md text-body-md text-on-surface font-semibold leading-relaxed">
+          Nas próximas 48 horas você ainda leva o Cardápio Anti-Inflamatório de 7 Dias de brinde com a semana inteira montada. Não espere outra semana passar sentindo o mesmo cansaço. Comece hoje.
+        </p>
+</div>
+</div>
+</section>
+</div>
+<!-- Inline JavaScript for FAQ Accordions and Countdown Clock -->
+<script>
+  (function() {
+    // FAQ Accordion Handler
+    const toggles = document.querySelectorAll('.faq-toggle');
+    toggles.forEach(toggle => {
+      toggle.addEventListener('click', function() {
+        const item = this.closest('.faq-item');
+        const content = item.querySelector('.faq-content');
+        const icon = this.querySelector('.faq-icon');
+        const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+        // Close others
+        document.querySelectorAll('.faq-item').forEach(otherItem => {
+          if (otherItem !== item) {
+            const otherBtn = otherItem.querySelector('.faq-toggle');
+            const otherContent = otherItem.querySelector('.faq-content');
+            const otherIcon = otherItem.querySelector('.faq-icon');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+            if (otherContent) otherContent.style.maxHeight = '0px';
+            if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
+          }
+        });
+
+        if (isExpanded) {
+          this.setAttribute('aria-expanded', 'false');
+          content.style.maxHeight = '0px';
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          this.setAttribute('aria-expanded', 'true');
+          content.style.maxHeight = content.scrollHeight + 'px';
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+
+    // 48h Countdown Timer
+    const clockEl = document.getElementById('countdown-clock');
+    if (clockEl) {
+      let totalSeconds = (47 * 3600) + (59 * 60) + 59;
+      setInterval(() => {
+        if (totalSeconds > 0) {
+          totalSeconds--;
+          const hours = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
+          const minutes = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+          const seconds = String(totalSeconds % 60).padStart(2, '0');
+          clockEl.textContent = `${hours}:${minutes}:${seconds}`;
+        }
+      }, 1000);
+    }
+  })();
+</script></main><footer class="w-full bg-surface-container-low text-on-surface-variant pt-space-2xl pb-space-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-[1180px] mx-auto px-gutter-mobile lg:px-gutter"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl pb-space-2xl"><div class="md:col-span-2 space-y-space-md"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[24px]">spa</span><span class="font-headline-sm text-headline-sm text-primary">Protocolo Reiniciar 40+</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-[460px]">Um método clínico e acolhedor desenvolvido especialmente para a fisiologia da mulher após os 40 anos. Restaure o equilíbrio hormonal, acelere sua queima calórica natural e recupere o vigor com segurança médica.</p><div class="flex items-center gap-space-md pt-space-xs"><div class="inline-flex items-center gap-space-xs bg-surface-rose-subtle px-space-md py-space-xs rounded-full"><span class="inline-block w-2 h-2 rounded-full bg-success-emerald"></span><span class="font-label-tag text-label-tag text-primary-container">Mais de 4.000 Mulheres Transformadas</span></div></div></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Links Institucionais</h4><ul class="space-y-space-sm"><li class="nav-item"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="politica-de-privacidade" href="#">Política de Privacidade</a></li><li class="nav-item"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="termos-de-uso" href="#">Termos de Uso</a></li><li class="nav-item"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="contato" href="#">Atendimento &amp; Suporte</a></li><li class="nav-item"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="sobre-o-protocolo" href="#">Sobre a Metodologia</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Segurança &amp; Garantia</h4><div class="bg-surface-container p-space-md rounded-xl space-y-space-sm"><div class="flex items-center gap-space-xs text-guarantee-badge"><span class="material-symbols-outlined text-[20px]">verified</span><span class="font-label-tag text-label-tag">Garantia Incondicional de 7 Dias</span></div><p class="font-body-md text-body-md text-on-surface-variant">Acesse todo o conteúdo e se não sentir a diferença, devolvemos 100% do seu investimento sem questionamentos.</p><div class="flex items-center gap-space-xs text-success-emerald pt-space-xs"><span class="material-symbols-outlined text-[18px]">lock</span><span class="font-label-eyebrow text-label-eyebrow uppercase">Pagamento 100% Seguro SSL 256-bit</span></div></div></div></div><div class="bg-surface-rose-subtle p-space-md rounded-xl mb-space-lg"><p class="font-label-tag text-label-tag text-on-surface-variant text-justify leading-relaxed"><strong class="text-on-surface">Aviso Legal &amp; Isenção de Responsabilidade Médica:</strong> As informações contidas neste protocolo têm finalidade estritamente educacional e informativa sobre nutrição e estilo de vida para a maturidade feminina. Elas não substituem o aconselhamento, diagnóstico ou plano terapêutico individualizado feito por médicos, ginecologistas, endocrinologistas ou nutricionistas. Consulte sempre o seu profissional de saúde antes de iniciar qualquer mudança em sua dieta ou rotina de exercícios físicos. Os resultados podem variar dependendo do metabolismo e consistência individual de cada participante.</p></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-md"><p class="font-body-md text-body-md text-on-surface-variant text-center sm:text-left">© 2024 Protocolo Reiniciar 40+. Todos os direitos reservados.</p><div class="flex items-center gap-space-md font-label-tag text-label-tag text-on-surface-variant"><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-champagne-glow">verified_user</span> Ambiente Auditado</span><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-champagne-glow">security</span> Dados Protegidos (LGPD)</span></div></div></div></footer></body></html>

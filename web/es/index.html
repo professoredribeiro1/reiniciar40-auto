@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocolo Reiniciar 40+ | Edición Especial Latinoamérica</title>
+    <meta name="description" content="El método hormonal práctico para mujeres 40+ para volver a dormir bien, deshincharse y recuperar la vitalidad. Elige tu plan hoy.">
+    <link rel="canonical" href="https://protocoloreiniciar40plus.web.app/es"/>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/mulher40mais/favicon.svg"/>
+    <link rel="shortcut icon" href="/mulher40mais/favicon.ico"/>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- TRACKING SCRIPTS (Meta Pixel, GA4, GTM) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+
+      function loadAnalyticsAndPixels() {
+        if (window._trackersInitialized) return;
+        window._trackersInitialized = true;
+
+        // 1. Meta Pixel
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1882575883121552');
+        fbq('track', 'PageView');
+
+        // 2. Google Tag Manager
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-5HK4594P');
+
+        // 3. Google Analytics 4
+        var gaScript = document.createElement('script');
+        gaScript.async = true;
+        gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-8ZL7H13DQW';
+        document.head.appendChild(gaScript);
+        gtag('js', new Date());
+        gtag('config', 'G-8ZL7H13DQW');
+      }
+
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(function() { setTimeout(loadAnalyticsAndPixels, 600); });
+      } else {
+        setTimeout(loadAnalyticsAndPixels, 1000);
+      }
+      ['touchstart', 'scroll', 'mousemove', 'click'].forEach(function(ev) {
+        window.addEventListener(ev, loadAnalyticsAndPixels, { once: true, passive: true });
+      });
+
+      // InitiateCheckout Event on click
+      document.addEventListener('click', function(e) {
+        var link = e.target.closest('a[data-plan]');
+        if (link) {
+          loadAnalyticsAndPixels();
+          var isBasic = link.getAttribute('data-plan') === 'basico';
+          var planVal = isBasic ? 4.90 : 9.90;
+          var planName = isBasic ? 'Protocolo Reiniciar 40+ ES (Plan Básico)' : 'Protocolo Reiniciar 40+ ES (Plan VIP Completo)';
+          
+          if (window.fbq) {
+            fbq('track', 'InitiateCheckout', {
+              content_name: planName,
+              content_category: 'Infoproducto',
+              value: planVal,
+              currency: 'USD'
+            });
+          }
+          if (window.dataLayer) {
+            window.dataLayer.push({
+              event: 'initiate_checkout',
+              ecommerce: {
+                currency: 'USD',
+                value: planVal,
+                items: [{ item_name: planName, price: planVal }]
+              }
+            });
+          }
+        }
+      });
+    </script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1882575883121552&ev=PageView&noscript=1"/></noscript>
+
+    <style>
+        /* ================= ESTILOS GENERALES ================= */
+        :root {
+            --primary: #2E111D; /* Deep Plum sofisticado */
+            --primary-light: #4A1D2F; /* Vino Noble */
+            --secondary: #C0392B; /* Rojo/Alerta Elegante */
+            --success: #00b840; /* Verde Conversión Alta */
+            --success-hover: #009621;
+            --gold: #D4AF37; /* Dorado Champagne */
+            --gold-light: #F3E5AB;
+            --dark: #1F0A15;
+            --light: #FAF8F5; /* Crema Suave */
+            --border-color: #EADBC8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: #ffffff;
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .text-center { text-align: center; }
+        .bold { font-weight: 700; }
+        .extra-bold { font-weight: 900; }
+
+        /* ================= COLORES Y FONDOS ================= */
+        .bg-primary { background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: white; }
+        .bg-primary-light { background-color: var(--primary-light); color: white; }
+        .bg-light-gray { background-color: var(--light); }
+        .bg-red { background-color: var(--secondary); color: white; }
+        .bg-dark { background-color: var(--primary); color: white; }
+        
+        .text-primary { color: var(--primary); }
+        .text-gold { color: var(--gold); }
+        .text-red { color: var(--secondary); }
+
+        /* ================= BOTONES ================= */
+        .btn {
+            display: inline-block;
+            background-color: var(--success);
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 900;
+            padding: 18px 35px;
+            border-radius: 12px;
+            margin: 25px 0;
+            box-shadow: 0 6px 0 var(--success-hover), 0 15px 25px rgba(0, 184, 64, 0.35);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            width: 100%;
+            max-width: 480px;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 var(--success-hover), 0 6px 12px rgba(0, 184, 64, 0.25);
+            background-color: #00cc47;
+            color: white;
+        }
+
+        .pulse { animation: pulse-animation 2s infinite; }
+
+        @keyframes pulse-animation {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        .btn-small {
+            font-size: 16px;
+            padding: 16px 22px;
+            margin-top: 15px;
+        }
+
+        /* ================= SECCIONES ================= */
+        .top-banner {
+            padding: 12px 15px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            background-color: #8E1B32;
+            color: #FFFFFF;
+        }
+        
+        /* Hero Section */
+        .hero { padding-top: 35px; padding-bottom: 40px; }
+        .hero .eyebrow {
+            display: inline-block;
+            background-color: #F7EFEF;
+            color: var(--primary);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+        }
+        .hero h1 { font-size: 32px; margin-bottom: 15px; color: var(--primary); line-height: 1.25; }
+        .hero h1 span { color: #8E1B32; font-style: italic; }
+        .hero h2 { font-size: 18px; font-weight: 500; margin-bottom: 25px; color: #514347; max-width: 680px; margin-left: auto; margin-right: auto; }
+        
+        .hero .cover-wrapper {
+            position: relative;
+            max-width: 420px;
+            width: 100%;
+            margin: 0 auto 25px auto;
+        }
+        .hero img.cover-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            filter: drop-shadow(0 20px 35px rgba(46, 17, 29, 0.2));
+            transition: transform 0.3s ease;
+        }
+        .hero img.cover-img:hover {
+            transform: translateY(-4px) scale(1.02);
+        }
+
+        .price-anchor-box {
+            background-color: #FFF8F8;
+            border: 2px dashed rgba(212, 175, 55, 0.6);
+            border-radius: 14px;
+            padding: 15px 25px;
+            max-width: 440px;
+            margin: 0 auto 10px auto;
+        }
+        .price-strike { color: #888; text-decoration: line-through; font-weight: 700; font-size: 18px; margin-bottom: 2px; }
+        .price-from { font-size: 16px; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+        .price-current { color: var(--success); font-size: 52px; font-weight: 900; line-height: 1; margin: 6px 0; text-shadow: 1px 1px 2px rgba(0,0,0,0.08); }
+        .price-sub { font-size: 13px; color: #666; font-weight: 600; }
+
+        /* Features */
+        .features-list {
+            text-align: left;
+            max-width: 580px;
+            margin: 0 auto;
+            list-style: none;
+            padding: 25px 25px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(46, 17, 29, 0.08);
+            border: 1px solid var(--border-color);
+        }
+        .features-list li { 
+            margin-bottom: 16px; 
+            font-weight: 600; 
+            font-size: 16px; 
+            display: flex; 
+            align-items: flex-start; 
+            color: #2E111D;
+            line-height: 1.4;
+        }
+        .features-list li:last-child { margin-bottom: 0; }
+        .features-list i { color: var(--success); font-size: 20px; margin-right: 14px; margin-top: 2px; flex-shrink: 0; }
+
+        /* Bonuses */
+        .bonus-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 30px; }
+        .bonus-item {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            color: var(--dark);
+            padding: 25px 20px;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+            text-align: left;
+            border-top: 4px solid var(--gold);
+        }
+        .bonus-item:hover { transform: translateY(-5px); }
+        .bonus-item .badge-bonus {
+            display: inline-block;
+            background-color: var(--primary);
+            color: var(--gold);
+            font-size: 11px;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        .bonus-item i { color: var(--primary); font-size: 32px; margin-bottom: 12px; display: block; }
+        .bonus-item h3 { font-size: 17px; color: var(--primary); margin-bottom: 8px; font-weight: 800; line-height: 1.3; }
+        .bonus-item p { font-size: 14px; color: #555; line-height: 1.5; }
+
+        /* Testimonials */
+        .testimonials .testi-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        .testi-card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(46, 17, 29, 0.08);
+            border: 1px solid var(--border-color);
+            max-width: 275px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .testi-card .stars { color: #f39c12; margin-bottom: 12px; font-size: 16px; }
+        .testi-card p { font-size: 14px; color: #444; line-height: 1.5; margin-bottom: 15px; font-style: italic; }
+        .testi-card .user-info { display: flex; align-items: center; gap: 12px; border-top: 1px solid #f0f0f0; padding-top: 12px; }
+        .testi-card .user-info img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+        .testi-card .user-info h4 { font-size: 14px; font-weight: 800; color: var(--primary); }
+        .testi-card .user-info span { font-size: 12px; color: #888; }
+
+        /* ================= PRICING PLANS ================= */
+        .pricing-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 40px; align-items: stretch; }
+        .plan-card {
+            background: white;
+            border-radius: 18px;
+            max-width: 390px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(46, 17, 29, 0.1);
+            color: var(--dark);
+            position: relative;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Plan Básico */
+        .plan-bronze { 
+            border: 2px solid #d1ccc0; 
+            background: #ffffff;
+        }
+        .plan-bronze .plan-header { 
+            background-color: #747d8c; 
+            color: white; 
+            padding: 18px 15px; 
+            font-size: 19px; 
+            font-weight: 800;
+        }
+        .plan-bronze .btn { 
+            background-color: #57606f; 
+            box-shadow: 0 4px 0 #2f3542; 
+        }
+        .plan-bronze .btn:hover {
+            background-color: #2f3542;
+        }
+
+        /* Plan VIP Oro */
+        .plan-gold {
+            border: 3px solid var(--gold);
+            transform: scale(1.05);
+            box-shadow: 0 25px 50px rgba(212, 175, 55, 0.35);
+            z-index: 10;
+            background: linear-gradient(to bottom, #ffffff, #fffdf8);
+        }
+        .plan-gold .plan-header { 
+            background: linear-gradient(135deg, #2E111D, #4A1D2F); 
+            color: var(--gold); 
+            padding: 22px 15px; 
+            font-size: 22px; 
+            font-weight: 900;
+            border-bottom: 2px solid var(--gold);
+        }
+        
+        .badge-popular {
+            position: absolute;
+            top: 20px;
+            right: -42px;
+            background-color: #8E1B32;
+            color: white;
+            padding: 6px 45px;
+            font-size: 11px;
+            font-weight: 900;
+            transform: rotate(45deg);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.25);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .plan-header { padding: 16px; font-weight: 900; font-size: 20px; letter-spacing: 1px; }
+        .plan-body { padding: 30px 22px; flex-grow: 1; display: flex; flex-direction: column; }
+        .plan-body img.plan-img { width: 140px; height: auto; margin: 0 auto 15px auto; filter: drop-shadow(0 6px 15px rgba(0,0,0,0.12)); }
+
+        .plan-list { text-align: left; list-style: none; margin: 20px 0; font-size: 14px; flex-grow: 1; }
+        .plan-list li { margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px dashed #eee; display: flex; align-items: flex-start; }
+        .plan-list li i { color: var(--success); margin-right: 10px; font-size: 16px; margin-top: 3px; flex-shrink: 0; }
+        .plan-list li.not-included { color: #a4b0be; text-decoration: line-through; }
+        .plan-list li.not-included i { color: #ced6e0; }
+
+        /* Guarantee & FAQ */
+        .guarantee {
+            background-color: #2E111D;
+            color: white;
+            padding: 60px 20px;
+        }
+        .guarantee-icon {
+            font-size: 70px;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+        .faq-section {
+            background-color: #FAF8F5;
+            padding: 60px 20px;
+        }
+        .faq-item {
+            background: white; 
+            color: var(--dark); 
+            margin-bottom: 14px; 
+            padding: 18px 22px; 
+            border-radius: 12px;
+            text-align: left; 
+            font-weight: 700; 
+            font-size: 15px; 
+            cursor: pointer; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+            border: 1px solid var(--border-color);
+            transition: all 0.2s ease;
+        }
+        .faq-header {
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+        }
+        .faq-content {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #f2ece7;
+            font-size: 14px;
+            font-weight: 500;
+            color: #555;
+            line-height: 1.6;
+            display: none;
+        }
+        .faq-item.active .faq-content { display: block; }
+        .faq-item.active i.arrow { transform: rotate(180deg); }
+        .faq-item i.arrow { transition: transform 0.3s ease; color: var(--gold); }
+
+        /* Arrows */
+        .down-arrow i { color: var(--gold); font-size: 32px; margin: 25px 0 10px 0; animation: bounce 2s infinite; }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-12px); }
+            60% { transform: translateY(-6px); }
+        }
+
+        /* ================= OPTIMIZACIÓN PARA MÓVIL ================= */
+        @media (max-width: 768px) {
+            .container { padding: 35px 15px; }
+            .hero h1 { font-size: 24px; }
+            .hero h2 { font-size: 15px; }
+            .price-current { font-size: 44px; }
+            .btn { font-size: 17px; padding: 16px 20px; }
+            .features-list li { font-size: 14px; }
+            .bonus-grid { flex-direction: column; gap: 15px; }
+            .bonus-item { min-width: 100%; padding: 20px 15px; }
+            .pricing-grid { flex-direction: column; gap: 30px; }
+            .plan-gold { transform: scale(1); border-width: 3px; }
+            .badge-popular { right: -42px; font-size: 10px; }
+            .faq-item { font-size: 14px; padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP ALERT BAR -->
+    <div class="top-banner text-center">
+        ⚡ CONDICIÓN ESPECIAL: DISPONIBLE PARA LAS PRIMERAS 50 LECTORAS
+    </div>
+
+    <!-- 1. HERO SECTION (SIN VIDEO Y SIN BLOQUEO DE CONTENIDO) -->
+    <section class="hero container">
+        <div class="eyebrow">
+            Protocolo Hormonal Femenino 40+
+        </div>
+
+        <h1 class="extra-bold">
+            Vuelve a Dormir Bien, Deshincharte y Tener Energía con el <span>Protocolo Reiniciar 40+</span>
+        </h1>
+        <h2>
+            El método clínico y práctico de 3 pilares para equilibrar tus hormonas y acelerar tu quema metabólica en solo 10 a 20 minutos al día.
+        </h2>
+
+        <div class="cover-wrapper">
+            <img src="/vsl/images/mockup_livro_3d_transp.webp" alt="Protocolo Reiniciar 40+ - Libro Digital 3D" class="cover-img" width="488" height="716">
+        </div>
+
+        <div class="price-anchor-box">
+            <p class="price-strike">DE $19.00 USD</p>
+            <p class="price-from">A partir de hoy por:</p>
+            <p class="price-current">$4.90 USD</p>
+            <p class="price-sub">O el Paquete Completo VIP con la Plataforma Web por solo $9.90 USD (convertido automáticamente a tu moneda local)</p>
+        </div>
+        
+        <a href="#planos" class="btn pulse">¡QUIERO ELEGIR MI PLAN AHORA!</a>
+        <div class="down-arrow"><i class="fas fa-arrow-down"></i></div>
+    </section>
+
+    <!-- 2. CHECKLIST DE LO QUE VAS A RECIBIR -->
+    <section class="bg-light-gray">
+        <div class="container">
+            <h2 class="text-primary extra-bold" style="margin-bottom: 25px; font-size: 26px;">
+                MIRA TODO LO QUE VAS A RECIBIR
+            </h2>
+            <p style="color: #666; margin-bottom: 30px; font-size: 16px;">
+                Todo estructurado paso a paso, sin términos médicos complicados y de aplicación inmediata:
+            </p>
+
+            <ul class="features-list">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div><strong>Libro Digital Completo (6 Capítulos):</strong> La ruta exacta para reequilibrar estrógeno, cortisol e insulina después de los 40 años.</div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div><strong>Pilar 1 - Alimentación Hormonal:</strong> Combinaciones de alimentos cotidianos que activan la tiroides y deshinchan el abdomen sin pasar hambre.</div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div><strong>Pilar 2 - Movimiento Anticortisol:</strong> Estímulos metabólicos cortos de 10 a 15 minutos en casa que protegen tu masa muscular.</div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div><strong>Pilar 3 - Higiene del Sueño Profundo:</strong> El ritual nocturno para dejar de despertarte a las 3:00 a. m. y amanecer con energía renovada.</div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div><strong>Guía de Acción de los Primeros 7 Días:</strong> El cronograma con cada comida, infusión y hábito organizado día por día.</div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div><strong>Formato Ligero y Práctico:</strong> Léelo en tu celular, tablet o computadora cuando quieras.</div>
+                </li>
+            </ul>
+
+            <div class="down-arrow"><i class="fas fa-arrow-down"></i></div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE BONOS EXCLUSIVOS -->
+    <section class="bg-primary">
+        <div class="container">
+            <h2 class="extra-bold" style="font-size: 28px; color: #FFFFFF;">
+                ADEMÁS PUEDES LLEVARTE 3 BONOS EXCLUSIVOS
+            </h2>
+            <p style="margin-top: 10px; font-size: 16px; color: var(--gold-light);">
+                Incluidos gratuitamente al elegir hoy el Plan Completo VIP.
+            </p>
+            
+            <div class="bonus-grid">
+                <!-- Bono 1 -->
+                <div class="bonus-item">
+                    <span class="badge-bonus">⭐ Súper Bono</span>
+                    <i class="fas fa-mobile-screen-button"></i>
+                    <h3>Plataforma Web Interactiva</h3>
+                    <p>Accede a la aplicación directamente desde el navegador de tu celular o computadora. Filtra alimentos por objetivo en 1 clic y consulta tus rutinas sin ocupar memoria en tu teléfono.</p>
+                </div>
+
+                <!-- Bono 2 -->
+                <div class="bonus-item">
+                    <span class="badge-bonus">Bono Especial</span>
+                    <i class="fas fa-capsules"></i>
+                    <h3>Guía de los 5 Suplementos para 40+</h3>
+                    <p>Descubre lo que la ciencia realmente respalda para mejorar la energía, el enfoque y el estado de ánimo, sin gastar fortunas en cápsulas innecesarias.</p>
+                </div>
+
+                <!-- Bono 3 -->
+                <div class="bonus-item">
+                    <span class="badge-bonus">Bono Especial</span>
+                    <i class="fas fa-utensils"></i>
+                    <h3>7 Recetas Rápidas Antiinflamatorias</h3>
+                    <p>Platos deliciosos y prácticos listos en 15 minutos con ingredientes simples que ayudan a desinflamar el intestino y acelerar el metabolismo.</p>
+                </div>
+            </div>
+
+            <div class="down-arrow"><i class="fas fa-arrow-down" style="color: white;"></i></div>
+            
+            <a href="#planos" class="btn btn-small pulse" style="background-color: #8E1B32; box-shadow: 0 6px 0 #5C0E1E;">QUIERO VER LOS PLANES DISPONIBLES</a>
+        </div>
+    </section>
+
+    <!-- 4. SECCIÓN DE TESTIMONIOS (PRUEBA SOCIAL) -->
+    <section class="container testimonials">
+        <h2 class="text-primary extra-bold" style="margin-bottom: 10px; font-size: 26px;">
+            ¡QUIENES EMPEZARON, LO RECOMIENDAN!
+        </h2>
+        <p style="margin-bottom: 20px; color: #666; font-size: 16px;">
+            Mira lo que dicen las mujeres que ya pusieron en práctica el Protocolo:
+        </p>
+        
+        <div class="testi-grid">
+            <!-- Card 1 -->
+            <div class="testi-card">
+                <div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"En 3 semanas noté la diferencia en el ánimo, en el sueño y en mi energía diaria. La hinchazón abdominal desapareció. Fue exactamente la guía segura que necesitaba."</p>
+                </div>
+                <div class="user-info">
+                    <img src="/mulher40mais/images/img_2.webp" alt="Patricia M." width="46" height="46">
+                    <div>
+                        <h4>Patricia M., 45 años</h4>
+                        <span>Ciudad de México, México</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="testi-card">
+                <div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"No era falta de fuerza de voluntad mía, era falta de una dirección clara. El protocolo te explica exactamente qué comer y qué hacer. Pude seguirlo sin sufrir."</p>
+                </div>
+                <div class="user-info">
+                    <img src="/mulher40mais/images/img_3.webp" alt="Renata S." width="46" height="46">
+                    <div>
+                        <h4>Renata S., 49 años</h4>
+                        <span>Bogotá, Colombia</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="testi-card">
+                <div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Volver a dormir toda la noche fue el comienzo de todo. La energía y el buen humor regresaron solos. La aplicación en el celular facilita muchísimo la consulta."</p>
+                </div>
+                <div class="user-info">
+                    <img src="/mulher40mais/images/img_5.webp" alt="Claudia R." width="46" height="46">
+                    <div>
+                        <h4>Claudia R., 53 años</h4>
+                        <span>Santiago, Chile</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="down-arrow"><i class="fas fa-arrow-down"></i></div>
+    </section>
+
+    <!-- 5. TABLA DE PLANES COMPARATIVA ($4.90 vs $9.90 USD) -->
+    <section id="planos" class="bg-light-gray" style="padding-top: 40px;">
+        <div class="container">
+            <h2 class="extra-bold text-primary" style="font-size: 30px; margin-bottom: 10px;">
+                ¡ELIGE LA MEJOR OPCIÓN PARA TI!
+            </h2>
+            <p style="margin-bottom: 40px; font-size: 17px; color: #666; max-width: 650px; margin-left: auto; margin-right: auto;">
+                Recomendamos el <strong>Plan VIP Completo</strong> para tener acceso a la Plataforma Web Interactiva en tu celular y a todos los bonos aceleradores.
+            </p>
+            
+            <div class="pricing-grid">
+                
+                <!-- PLAN BÁSICO ($4.90 USD) -->
+                <div class="plan-card plan-bronze">
+                    <div class="plan-header">PLAN BÁSICO</div>
+                    <div class="plan-body">
+                        <img src="/mulheres2/images/mockup_livro_3d.webp" alt="Plan Básico E-book 3D" class="plan-img" width="140" height="135">
+                        
+                        <p style="font-weight: 700; color: var(--primary); margin-bottom: 5px;">Acceso al Libro Digital</p>
+                        <p style="font-size: 13px; color: #7f8c8d; margin-bottom: 15px;">Ideal para quien desea únicamente leer el contenido en PDF a su propio ritmo.</p>
+
+                        <ul class="plan-list">
+                            <li><i class="fas fa-check"></i> <strong>Libro Digital Protocolo 40+ (PDF)</strong></li>
+                            <li><i class="fas fa-check"></i> Los 6 Capítulos Clínicos</li>
+                            <li><i class="fas fa-check"></i> Guía de los 3 Pilares Hormonales</li>
+                            <li><i class="fas fa-check"></i> Acceso Estándar por Correo Electrónico</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Plataforma Web Interactiva en el Celular</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Guía de los 5 Suplementos</li>
+                            <li class="not-included"><i class="fas fa-times"></i> 7 Recetas Antiinflamatorias</li>
+                            <li class="not-included"><i class="fas fa-times"></i> Diario de Seguimiento de 30 Días</li>
+                        </ul>
+                        
+                        <p class="price-strike" style="margin-top: auto; font-size: 15px;">DE $19.00 USD</p>
+                        <p style="color: #7f8c8d; font-size: 13px; font-weight: 700;">SOLO POR HOY</p>
+                        <p class="price-current" style="color: #2d3436; font-size: 42px;">$4.90 <span style="font-size: 18px;">USD</span></p>
+                        <p style="font-size: 12px; color: #888; margin-bottom: 10px;">Pago único · Acceso Inmediato</p>
+                        
+                        <a href="https://pay.cakto.com.br/gzsexif_1126079" data-plan="basico" class="btn btn-small" style="background-color: #57606f; box-shadow: 0 4px 0 #2f3542;">
+                            COMPRAR BÁSICO ($4.90 USD)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PLAN ORO VIP ($9.90 USD) -->
+                <div class="plan-card plan-gold">
+                    <div class="badge-popular">MÁS ELEGIDO</div>
+                    <div class="plan-header">PLAN COMPLETO VIP</div>
+                    <div class="plan-body">
+                        <img src="/mulher40mais/images/mockup_webapp_real.webp" alt="Plan VIP Completo con Plataforma Web" class="plan-img" style="width: 175px;" width="175" height="109">
+                        
+                        <p style="font-weight: 800; color: #8E1B32; margin-bottom: 5px;">Libro Digital + Plataforma Web + Todos los Bonos</p>
+                        <p style="font-size: 13px; color: #555; margin-bottom: 15px;">El paquete definitivo para tener el mapa completo y la app en tu bolsillo.</p>
+
+                        <ul class="plan-list bold">
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> <strong>Libro Digital Protocolo 40+ (PDF)</strong></li>
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> <strong>⭐ Súper Bono: Plataforma Web Interactiva</strong></li>
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> <strong>Guía de los 5 Suplementos para 40+</strong></li>
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> <strong>7 Recetas Rápidas Antiinflamatorias</strong></li>
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> <strong>Diario de Seguimiento de 30 Días</strong></li>
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> Cronograma Práctico de los Primeros 7 Días</li>
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> Acceso Inmediato en Celular, Tablet y PC</li>
+                            <li><i class="fas fa-star" style="color: var(--gold);"></i> Garantía Blindada de 7 Días</li>
+                        </ul>
+                        
+                        <p class="price-strike" style="font-size: 16px; margin-top: auto;">DE $47.00 USD</p>
+                        <p style="font-weight: 800; font-size: 14px; color: #8E1B32;">POR SOLO</p>
+                        <p class="price-current" style="color: var(--success); font-size: 50px;">$9.90 <span style="font-size: 20px;">USD</span></p>
+                        <p style="color: #8E1B32; font-size: 12px; font-weight: 800; margin-bottom: 10px;">
+                            🔥 ¡Llévate la Aplicación + Todos los Bonos por solo $5 USD de diferencia!
+                        </p>
+                        
+                        <a href="https://pay.kiwify.com.br/aBlHin0" data-plan="vip" class="btn btn-small pulse">
+                            ¡SÍ! ¡QUIERO EL PLAN VIP ($9.90 USD)!
+                        </a>
+                        <p style="font-size: 12px; color: #666; margin-top: 5px;">Pago 100% seguro en tu moneda local</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN DE GARANTÍA BLINDADA (RIESGO CERO) -->
+    <section class="guarantee text-center">
+        <div class="container" style="padding: 10px 20px;">
+            <i class="fas fa-shield-alt guarantee-icon"></i>
+            <h2 class="extra-bold" style="font-size: 28px; margin-bottom: 15px; color: #FFFFFF;">
+                ¡RIESGO CERO! 7 DÍAS DE GARANTÍA INCONDICIONAL
+            </h2>
+            
+            <p style="font-size: 16px; color: #f0e6e6; max-width: 650px; margin: 0 auto 20px auto; line-height: 1.6;">
+                Estás 100% protegida por nuestra garantía blindada. Accede al material, aplica las recomendaciones en tu rutina y, si dentro de 7 días sientes que el protocolo no es para ti, basta con solicitar el reembolso y te devolveremos el 100% de tu dinero.
+            </p>
+            <p style="font-size: 14px; color: var(--gold); font-weight: 700;">
+                Sin preguntas, sin burocracia y sin letra pequeña. ¡El riesgo es todo nuestro!
+            </p>
+        </div>
+    </section>
+
+    <!-- 7. PREGUNTAS FRECUENTES (FAQ) -->
+    <section class="faq-section text-center">
+        <div class="container" style="padding: 10px 20px;">
+            <h2 class="extra-bold text-primary" style="margin-bottom: 30px; font-size: 26px;">
+                PREGUNTAS FRECUENTES
+            </h2>
+            <div style="max-width: 680px; margin: 0 auto;">
+                
+                <!-- FAQ 1 -->
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-header">
+                        <span>¿Cómo voy a recibir mi acceso?</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </div>
+                    <div class="faq-content">
+                        Inmediatamente después de la confirmación de tu pago, recibirás un correo electrónico con tus datos y enlaces exclusivos para descargar el libro digital y acceder a la plataforma web.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-header">
+                        <span>¿Necesito instalar una aplicación pesada en mi celular?</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </div>
+                    <div class="faq-content">
+                        ¡No! La Plataforma Web Interactiva funciona 100% desde el navegador de tu teléfono (iPhone o Android), tablet o computadora. No necesitas descargar nada en la App Store o Google Play y no ocupa espacio en la memoria de tu dispositivo.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-header">
+                        <span>Tengo una rutina muy ocupada. ¿Podré aplicarlo?</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </div>
+                    <div class="faq-content">
+                        Sí, fue diseñado exactamente para mujeres sin tiempo que perder. Con 10 a 20 minutos al día podrás aplicar las pautas prácticas de alimentación, sueño y estímulos corporales a tu propio ritmo.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-header">
+                        <span>¿En qué moneda pago y qué métodos están disponibles?</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </div>
+                    <div class="faq-content">
+                        El precio de referencia está en dólares ($4.90 USD o $9.90 USD), pero al abrir la página de pago el sistema convierte automáticamente el valor a la moneda de tu país y habilita tarjetas de crédito, débito y métodos de pago locales con total seguridad.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-header">
+                        <span>¿Cuál es la diferencia entre el Plan Básico y el Plan VIP?</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </div>
+                    <div class="faq-content">
+                        En el Plan Básico ($4.90 USD) recibes el Libro Digital completo en PDF. En el Plan VIP ($9.90 USD) te llevas el Libro Digital + la Plataforma Web Interactiva para consultar en tu celular + la Guía de los 5 Suplementos + las 7 Recetas Rápidas + el Diario de 30 Días. Por solo $5 USD de diferencia, el Plan VIP es la opción más completa y elegida por el 85% de nuestras lectoras.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER INSTITUCIONAL COMPLIANT -->
+    <div class="bg-dark text-center" style="padding: 35px 20px; font-size: 13px; color: #bbb; border-top: 1px solid rgba(212, 175, 55, 0.2);">
+        <p style="margin-bottom: 12px; font-weight: 700; color: #fff; font-size: 15px;">
+            Protocolo Reiniciar 40+ · Salud &amp; Equilibrio Hormonal
+        </p>
+        <p style="margin-bottom: 15px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.5; font-size: 12px; color: #888;">
+            Este producto no sustituye el diagnóstico ni la orientación médica profesional. Consulta siempre a un médico o nutricionista para tratar asuntos relacionados con tu salud.
+        </p>
+        <p style="margin-bottom: 10px; font-size: 12px;">© 2026 Protocolo Reiniciar 40+. Todos los derechos reservados.</p>
+        <p style="font-size: 11px; color: #666; max-width: 700px; margin: 0 auto;">
+            Este sitio no está afiliado a Facebook, Instagram ni a ninguna entidad de Meta Inc. Una vez que sales de dichas plataformas, la responsabilidad recae exclusivamente en nuestro sitio.
+        </p>
+    </div>
+
+</body>
+</html>
+

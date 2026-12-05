@@ -1,0 +1,110 @@
+[
+  {
+    "id": "post-01-3-hormonios-40mais",
+    "scheduledDate": "2026-12-06T18:30:00-03:00",
+    "type": "carousel",
+    "status": "draft",
+    "manychatTrigger": "REINICIAR",
+    "handle": "@protocoloreiniciar40",
+    "caption": "Você dorme 7 ou 8 horas, tenta comer direito e mesmo assim sente que acordou com a bateria em 20%?\n\nEssa sensação não é \"coisa da sua cabeça\" — e muito menos falta de esforço. Depois dos 40, a combinação entre queda da progesterona, cortisol elevado e resistência à insulina muda completamente a forma como o seu corpo responde à alimentação e ao descanso.\n\n📌 Salve este carrossel para consultar sempre que achar que o problema é falta de força de vontade.\n\n✨ Quer descobrir em 90 segundos qual desses desequilíbrios está mais ativo em você hoje? Comente REINICIAR aqui embaixo que eu te envio o link do nosso Quiz Gratuito direto no seu Direct!\n\n#mulheres40mais #equilibriohormonal #saudefeminina #perimenopausa #sono #energia #protocoloreiniciar40",
+    "slides": [
+      {
+        "layout": "cover",
+        "theme": "dark",
+        "badge": "Fisiologia Feminina 40+",
+        "title": "Por que você dorme, come bem e ainda acorda exausta e inchada depois dos 40?",
+        "highlight": "exausta e inchada",
+        "photo": "web/mulher40mais/images/img_1.jpg",
+        "photoCaption": "Quando o corpo muda as regras, não é força de vontade que falta — é direção.",
+        "subtitle": "Entenda os 3 hormônios silenciosos que explicam o cansaço que nenhuma dieta isolada resolve.",
+        "ctaPill": "Arraste para entender"
+      },
+      {
+        "layout": "contrast",
+        "theme": "cream",
+        "badge": "O que ninguém te conta",
+        "title": "O método que funcionava aos 28 hoje trava o seu metabolismo.",
+        "highlight": "trava o seu metabolismo.",
+        "cards": [
+          {
+            "tone": "bad",
+            "tag": "O que você tenta fazer",
+            "heading": "Cortar calorias + treinar até a exaustão",
+            "text": "Depois dos 40, restrição severa e excesso de esforço são lidos pelo cérebro como ameaça — o corpo segura energia e aumenta o inchaço."
+          },
+          {
+            "tone": "good",
+            "tag": "O que seu corpo realmente pede",
+            "heading": "Sincronia hormonal em 3 pilares",
+            "text": "Alimentação anti-inflamatória, movimento leve que preserva massa magra e rituais noturnos que devolvem o sono reparador."
+          }
+        ],
+        "note": "Não é falta de disciplina. É apenas a biologia pedindo o mapa certo para essa nova fase."
+      },
+      {
+        "layout": "hormone",
+        "theme": "rose",
+        "badge": "Desequilíbrio 01 · Progesterona",
+        "number": "01",
+        "title": "Acorda às 3h da manhã com a mente acelerada?",
+        "highlight": "3h da manhã",
+        "kicker": "O hormônio calmante natural",
+        "body": "A progesterona funciona como o freio suave do corpo feminino e começa a cair anos antes da menopausa. Sem ela, o sistema nervoso fica em alerta até durante a madrugada.",
+        "symptoms": [
+          "Sono leve ou picado",
+          "Ansiedade súbita",
+          "Inchaço persistente"
+        ],
+        "tip": "Priorize rotina noturna sem telas 1h antes de deitar e alimentos ricos em magnésio e vitamina B6."
+      },
+      {
+        "layout": "hormone",
+        "theme": "cream",
+        "badge": "Desequilíbrio 02 · Cortisol",
+        "number": "02",
+        "title": "Gordura na barriga que não sai mesmo comendo pouco?",
+        "highlight": "Gordura na barriga",
+        "kicker": "O hormônio do estresse crônico",
+        "body": "Noites mal dormidas, excesso de café e sobrecarga diária mantêm o cortisol elevado. Ele bloqueia a progesterona, cansa a tireoide e direciona gordura para o abdômen.",
+        "symptoms": [
+          "Cansaço já ao acordar",
+          "Tensão constante",
+          "Barriga inflamada"
+        ],
+        "tip": "Micro-pausas de respiração 4-7-8, luz solar nos primeiros 15 minutos da manhã e caminhadas leves."
+      },
+      {
+        "layout": "hormone",
+        "theme": "rose",
+        "badge": "Desequilíbrio 03 · Insulina",
+        "number": "03",
+        "title": "Sono pesado após o almoço e vontade de doce à tarde?",
+        "highlight": "vontade de doce",
+        "kicker": "O termostato da energia celular",
+        "body": "Após os 40, as células perdem sensibilidade à insulina. Picos repetidos de glicose impedem a queima natural de gordura e derrubam sua disposição no meio do dia.",
+        "symptoms": [
+          "Queda de energia às 15h",
+          "Fome fora de hora",
+          "Névoa mental"
+        ],
+        "tip": "Comece sempre pelas fibras/salada e combine carboidratos com proteína e gorduras boas."
+      },
+      {
+        "layout": "cta",
+        "theme": "dark",
+        "badge": "Sua Nova Rota · Quiz Gratuito",
+        "title": "Isso não é o fim da sua vitalidade. É uma transição — e transições têm protocolo.",
+        "highlight": "e transições têm protocolo.",
+        "subtitle": "Descubra em 90 segundos qual desses 3 desequilíbrios está drenando sua energia hoje.",
+        "keywordLabel": "Comente a palavra abaixo neste post",
+        "keyword": "REINICIAR",
+        "keywordDesc": "que eu te envio o link do nosso Diagnóstico Hormonal Gratuito direto no seu Direct",
+        "bullets": [
+          "100% gratuito e sem precisar instalar aplicativo",
+          "Resultado imediato com seu foco prioritário de 7 dias",
+          "Direto no seu Direct assim que comentar REINICIAR"
+        ]
+      }
+    ]
+  }
+]

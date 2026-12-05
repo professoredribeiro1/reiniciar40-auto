@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protocolo Protocolo Reiniciar 40+</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --plum: #160F22;
+  --plum-light: #241A36;
+  --plum-mid: #342450;
+  --gold: #C9A96E;
+  --gold-light: #E2C990;
+  --sage: #7FB5A0;
+  --sage-light: #A8D4C8;
+  --cream: #F2EBE0;
+  --text: #D8CFE8;
+  --muted: #8A7EA0;
+  --red-soft: #FF8A8A;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--plum); color:var(--text); font-family:'Inter',sans-serif; font-size:15px; line-height:1.7; }
+
+/* NAV */
+.nav {
+  position:fixed; top:0; left:0; right:0;
+  background:rgba(22,15,34,0.96); backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(201,169,110,0.18);
+  z-index:100; height:56px;
+  display:flex; align-items:center; justify-content:space-between; padding:0 20px;
+}
+.nav-logo { font-family:'Playfair Display',serif; color:var(--gold); font-size:18px; font-weight:700; flex-shrink:0; }
+.nav-logo em { color:var(--sage); font-style:normal; }
+.nav-tabs { display:flex; gap:2px; overflow-x:auto; padding-left:12px; }
+.nav-tabs::-webkit-scrollbar { display:none; }
+.nav-tab {
+  background:none; border:none; color:var(--muted);
+  font-family:'Inter',sans-serif; font-size:12px; font-weight:500;
+  padding:6px 12px; cursor:pointer; border-radius:20px; white-space:nowrap;
+  transition:all 0.2s;
+}
+.nav-tab:hover, .nav-tab.active { background:rgba(201,169,110,0.14); color:var(--gold); }
+
+/* LAYOUT */
+.page { display:none; min-height:100vh; padding:76px 24px 64px; max-width:700px; margin:0 auto; }
+.page.active { display:block; }
+.cover-page { display:none; min-height:100vh; padding:76px 24px 64px; max-width:700px; margin:0 auto; flex-direction:column; justify-content:center; }
+.cover-page.active { display:flex; }
+
+/* COVER */
+.cover-badge {
+  display:inline-block;
+  background:rgba(201,169,110,0.12); border:1px solid rgba(201,169,110,0.3);
+  color:var(--gold); font-size:10px; font-weight:700; letter-spacing:2.5px;
+  text-transform:uppercase; padding:5px 14px; border-radius:20px; margin-bottom:36px;
+}
+.cover-title { font-family:'Playfair Display',serif; font-size:62px; font-weight:700; line-height:1.05; color:var(--cream); margin-bottom:6px; }
+.cover-title em { color:var(--gold); font-style:normal; }
+.cover-sub { font-family:'Playfair Display',serif; font-size:19px; font-style:italic; color:var(--sage); margin-bottom:28px; line-height:1.45; max-width:480px; }
+.cover-bar { width:52px; height:2px; background:var(--gold); margin-bottom:28px; }
+.cover-desc { color:var(--muted); font-size:14px; line-height:1.75; max-width:500px; margin-bottom:44px; }
+.cover-pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:44px; }
+.cover-pillar { background:var(--plum-light); border:1px solid rgba(201,169,110,0.12); border-radius:14px; padding:20px 14px; text-align:center; }
+.pillar-icon { font-size:26px; margin-bottom:8px; }
+.pillar-label { font-size:11px; font-weight:600; color:var(--gold); text-transform:uppercase; letter-spacing:1.2px; }
+.cover-footer { font-size:11px; color:var(--muted); border-top:1px solid rgba(255,255,255,0.07); padding-top:22px; line-height:1.6; }
+
+/* SECTION HEADER */
+.eyebrow { font-size:10px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+.sec-title { font-family:'Playfair Display',serif; font-size:34px; font-weight:700; color:var(--cream); line-height:1.2; margin-bottom:12px; }
+.sec-lead { font-size:15px; color:var(--muted); line-height:1.75; margin-bottom:36px; max-width:580px; }
+.gold-bar { width:48px; height:2px; background:var(--gold); margin-bottom:36px; }
+
+/* INFO BOX */
+.info-box {
+  background:rgba(127,181,160,0.07); border:1px solid rgba(127,181,160,0.2);
+  border-radius:12px; padding:16px 20px; font-size:13px; color:var(--text);
+  line-height:1.65; margin-bottom:28px;
+}
+.info-box strong { color:var(--sage-light); }
+
+/* HORMONE CARDS */
+.hormone-cards { display:flex; flex-direction:column; gap:14px; margin-bottom:36px; }
+.hormone-card { background:var(--plum-light); border-left:3px solid var(--gold); border-radius:0 12px 12px 0; padding:18px 22px; }
+.h-name { font-family:'Playfair Display',serif; font-size:17px; font-weight:600; color:var(--gold); margin-bottom:4px; }
+.h-role { font-size:10px; color:var(--sage); font-weight:700; text-transform:uppercase; letter-spacing:1.2px; margin-bottom:8px; }
+.h-text { font-size:13px; color:var(--text); line-height:1.65; }
+
+/* VILLAIN CARDS */
+.villain-list { display:flex; flex-direction:column; gap:10px; margin-bottom:36px; }
+.villain-card { background:var(--plum-light); border:1px solid rgba(255,138,138,0.12); border-radius:12px; padding:14px 18px; display:flex; gap:14px; align-items:flex-start; }
+.v-num { width:30px; height:30px; background:rgba(255,138,138,0.08); border:1px solid rgba(255,138,138,0.25); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; color:var(--red-soft); flex-shrink:0; margin-top:2px; }
+.v-title { font-size:14px; font-weight:600; color:var(--cream); margin-bottom:4px; }
+.v-text { font-size:12.5px; color:var(--muted); line-height:1.6; }
+
+/* FOOD GRID */
+.food-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-bottom:36px; }
+.food-card { background:var(--plum-light); border:1px solid rgba(127,181,160,0.15); border-radius:12px; padding:14px; }
+.f-head { display:flex; align-items:center; gap:9px; margin-bottom:7px; }
+.f-emoji { font-size:20px; }
+.f-name { font-size:13px; font-weight:600; color:var(--sage-light); }
+.f-text { font-size:12px; color:var(--muted); line-height:1.55; }
+.f-tag { display:inline-block; background:rgba(127,181,160,0.08); border:1px solid rgba(127,181,160,0.22); color:var(--sage); font-size:9px; font-weight:700; letter-spacing:1px; padding:2px 8px; border-radius:10px; margin-top:7px; text-transform:uppercase; }
+
+/* EXERCISE */
+.ex-blocks { display:flex; flex-direction:column; gap:14px; margin-bottom:36px; }
+.ex-block { background:var(--plum-light); border-radius:12px; padding:18px 22px; }
+.ex-block.avoid { border:1px solid rgba(255,138,138,0.18); }
+.ex-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:9px; gap:12px; }
+.ex-name { font-size:15px; font-weight:600; color:var(--cream); }
+.ex-block.avoid .ex-name { color:var(--red-soft); }
+.ex-freq { font-size:10px; font-weight:700; color:var(--gold); background:rgba(201,169,110,0.1); padding:3px 10px; border-radius:10px; white-space:nowrap; flex-shrink:0; }
+.ex-text { font-size:13px; color:var(--muted); line-height:1.65; }
+
+/* ROUTINES */
+.routine-blocks { display:flex; flex-direction:column; gap:18px; margin-bottom:36px; }
+.routine-block { background:var(--plum-light); border-radius:16px; overflow:hidden; }
+.r-header { padding:18px 22px 14px; border-bottom:1px solid rgba(255,255,255,0.05); }
+.r-number { font-size:10px; font-weight:700; color:var(--gold); letter-spacing:2px; text-transform:uppercase; margin-bottom:5px; }
+.r-title { font-family:'Playfair Display',serif; font-size:19px; color:var(--cream); }
+.r-body { padding:14px 22px 18px; }
+.r-intro { font-size:13px; color:var(--muted); line-height:1.6; margin-bottom:14px; }
+.r-steps { list-style:none; display:flex; flex-direction:column; gap:9px; }
+.r-steps li { font-size:13px; color:var(--text); line-height:1.55; padding-left:18px; position:relative; }
+.r-steps li::before { content:'›'; position:absolute; left:0; color:var(--sage); font-size:15px; line-height:1.3; }
+.r-steps li strong { color:var(--cream); }
+
+/* 7 DAY PLAN */
+.plan-days { display:flex; flex-direction:column; gap:10px; margin-bottom:36px; }
+.plan-day { background:var(--plum-light); border-radius:12px; overflow:hidden; }
+.pd-head { background:var(--plum-mid); padding:10px 18px; display:flex; justify-content:space-between; align-items:center; }
+.pd-name { font-size:13px; font-weight:600; color:var(--gold); }
+.pd-focus { font-size:11px; color:var(--muted); }
+.pd-body { padding:14px 18px; display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.pd-meal { font-size:12.5px; }
+.pd-label { font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--sage); margin-bottom:3px; }
+.pd-text { color:var(--text); line-height:1.45; }
+.pd-footer { padding:10px 18px; border-top:1px solid rgba(255,255,255,0.05); display:flex; gap:14px; flex-wrap:wrap; }
+.pd-tag { font-size:11px; color:var(--muted); }
+.pd-tag span { color:var(--gold); font-weight:600; }
+
+/* LEGAL */
+.legal-box { background:var(--plum-light); border:1px solid rgba(201,169,110,0.18); border-radius:16px; padding:26px; margin-bottom:28px; }
+.legal-title { font-family:'Playfair Display',serif; font-size:17px; color:var(--gold); margin-bottom:10px; }
+.legal-text { font-size:13px; color:var(--muted); line-height:1.75; }
+.legal-text strong { color:var(--cream); }
+.next-steps { display:flex; flex-direction:column; gap:10px; margin-bottom:36px; }
+.next-step { background:var(--plum-light); border-radius:10px; padding:14px 18px; display:flex; gap:13px; align-items:flex-start; }
+.ns-icon { font-size:20px; flex-shrink:0; margin-top:2px; }
+.ns-text { font-size:13px; color:var(--text); line-height:1.55; }
+.ns-text strong { color:var(--cream); }
+
+/* FOOTER */
+.doc-footer { text-align:center; padding:28px 0 12px; border-top:1px solid rgba(255,255,255,0.07); }
+.doc-footer-brand { font-family:'Playfair Display',serif; font-size:20px; color:var(--gold); margin-bottom:6px; }
+.doc-footer-brand em { color:var(--sage); font-style:normal; }
+.doc-footer-sub { font-size:11px; color:var(--muted); }
+
+/* RESPONSIVE */
+@media (max-width:500px) {
+  .cover-title { font-size:42px; }
+  .cover-pillars { grid-template-columns:1fr; }
+  .food-grid { grid-template-columns:1fr; }
+  .pd-body { grid-template-columns:1fr; }
+  .nav-tab { font-size:11px; padding:5px 9px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-logo">Reiniciar<em>40</em></div>
+  <div class="nav-tabs">
+    <button class="nav-tab active"  onclick="go('capa')">Início</button>
+    <button class="nav-tab"         onclick="go('hormonios')">Hormônios</button>
+    <button class="nav-tab"         onclick="go('viloes')">Vilões</button>
+    <button class="nav-tab"         onclick="go('alimentos')">Alimentos</button>
+    <button class="nav-tab"         onclick="go('movimento')">Movimento</button>
+    <button class="nav-tab"         onclick="go('rotinas')">Rotinas</button>
+    <button class="nav-tab"         onclick="go('plano')">7 Dias</button>
+    <button class="nav-tab"         onclick="go('aviso')">Aviso Legal</button>
+  </div>
+</nav>
+
+<!-- ===== CAPA ===== -->
+<div id="capa" class="cover-page active">
+  <div class="cover-badge">Protocolo Completo</div>
+  <div class="cover-title">Reiniciar<em>40</em></div>
+  <div class="cover-sub">Protocolo Hormonal para Mulheres que Querem se Sentir Bem de Novo</div>
+  <div class="cover-bar"></div>
+  <div class="cover-desc">
+    Você não está ficando "velha". Seus hormônios estão mudando — e seu corpo ainda não recebeu o manual de instrução. Este protocolo reúne alimentação, movimento e rotinas de estilo de vida para ajudar você a recuperar energia, reduzir o inchaço e voltar a dormir com paz.
+  </div>
+  <div class="cover-pillars">
+    <div class="cover-pillar"><div class="pillar-icon">🥑</div><div class="pillar-label">Alimentação</div></div>
+    <div class="cover-pillar"><div class="pillar-icon">🏃‍♀️</div><div class="pillar-label">Movimento</div></div>
+    <div class="cover-pillar"><div class="pillar-icon">🌙</div><div class="pillar-label">Rotinas</div></div>
+  </div>
+  <div class="cover-footer">
+    ⚠️ Material informativo e educacional. Não substitui consulta médica, nutricional ou de qualquer profissional de saúde. Consulte seu médico antes de iniciar qualquer mudança alimentar, de exercício ou estilo de vida.
+  </div>
+</div>
+
+<!-- ===== HORMÔNIOS ===== -->
+<div id="hormonios" class="page">
+  <div class="eyebrow">Capítulo 1</div>
+  <div class="sec-title">Por que tudo muda depois dos 40</div>
+  <div class="sec-lead">Não é falta de força de vontade. Não é preguiça. É bioquímica. Conhecer os 5 hormônios que orquestram seu corpo é o primeiro passo para trabalhar com eles — não contra eles.</div>
+  <div class="gold-bar"></div>
+
+  <div class="info-box">
+    <strong>O que é a perimenopausa?</strong> A partir dos 40, a maioria das mulheres entra em uma fase de transição hormonal chamada perimenopausa — que pode durar de 4 a 10 anos antes da menopausa. Não é doença: é uma mudança que exige uma nova estratégia de cuidado. Os 5 hormônios abaixo são os protagonistas dessa fase.
+  </div>
+
+  <div class="hormone-cards">
+    <div class="hormone-card">
+      <div class="h-name">Estrogênio</div>
+      <div class="h-role">O hormônio do feminino</div>
+      <div class="h-text">Produzido principalmente pelos ovários, o estrogênio começa a declinar na perimenopausa. Esse declínio está ligado às ondas de calor, alterações de humor, ganho de peso (especialmente na barriga), ressecamento de pele e névoa mental. Quando equilibrado, mantém ossos fortes, pele firme e metabolismo acelerado.</div>
+    </div>
+    <div class="hormone-card">
+      <div class="h-name">Progesterona</div>
+      <div class="h-role">O hormônio do equilíbrio</div>
+      <div class="h-text">Frequentemente chamada de "hormônio calmante", a progesterona começa a cair antes do estrogênio em muitas mulheres. Seu declínio causa insônia, ansiedade, retenção de líquido, irregularidade menstrual e sensação de "estar sempre no limite". É ela que equilibra e "segura" os efeitos do estrogênio — sem ela, os desequilíbrios se multiplicam.</div>
+    </div>
+    <div class="hormone-card">
+      <div class="h-name">Cortisol</div>
+      <div class="h-role">O hormônio do estresse</div>
+      <div class="h-text">Essencial em situações de perigo, o cortisol torna-se um sabotador quando cronicamente elevado. Ele deposita gordura visceral (barriga), destrói músculo, eleva a glicose, prejudica o sono e suprime outros hormônios. Após os 40, o corpo fica mais sensível ao estresse — o que antes era tolerado agora deixa marcas visíveis no corpo e no rosto.</div>
+    </div>
+    <div class="hormone-card">
+      <div class="h-name">Insulina</div>
+      <div class="h-role">O hormônio da glicose</div>
+      <div class="h-text">A insulina regula o açúcar no sangue. Com a idade, sedentarismo e dieta inadequada, as células ficam "surdas" ao seu sinal — fenômeno chamado resistência insulínica. O resultado: mais fome, mais acúmulo de gordura abdominal, mais dificuldade de emagrecer mesmo com dieta. Carboidratos refinados e açúcar são os principais gatilhos.</div>
+    </div>
+    <div class="hormone-card">
+      <div class="h-name">Tireoide — T3 e T4</div>
+      <div class="h-role">O termostato do metabolismo</div>
+      <div class="h-text">A glândula tireoide regula o metabolismo do corpo inteiro. Após os 40, mulheres têm risco aumentado de hipotireoidismo. Os sinais são clássicos: cansaço que não passa com sono, ganho de peso sem razão aparente, queda de cabelo, pele seca, intestino preso e dificuldade de pensar com clareza. Selênio e iodo são nutrientes essenciais para sua função — e frequentemente deficientes.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== VILÕES ===== -->
+<div id="viloes" class="page">
+  <div class="eyebrow">Capítulo 2</div>
+  <div class="sec-title">Os 7 Vilões que Sabotam seus Hormônios</div>
+  <div class="sec-lead">Antes de adicionar o que faz bem, é preciso reduzir o que faz mal. Esses 7 fatores criam um ambiente hormonal desfavorável — e muitos deles estão no dia a dia sem que você perceba.</div>
+  <div class="gold-bar"></div>
+
+  <div class="villain-list">
+    <div class="villain-card">
+      <div class="v-num">1</div>
+      <div>
+        <div class="v-title">Açúcar e Carboidratos Refinados</div>
+        <div class="v-text">Pão branco, macarrão refinado, biscoitos, sucos industrializados — cada consumo gera um pico de insulina. Picos repetidos levam à resistência insulínica, inflamação crônica e acúmulo de gordura abdominal. O açúcar também alimenta bactérias ruins no intestino, desequilibrando o microbioma que regula vários hormônios.</div>
+      </div>
+    </div>
+    <div class="villain-card">
+      <div class="v-num">2</div>
+      <div>
+        <div class="v-title">Álcool</div>
+        <div class="v-text">O fígado precisa metabolizar o álcool antes de qualquer outra função — inclusive o detox hormonal. Quando você bebe, o estrogênio não é eliminado adequadamente e fica circulando em excesso, contribuindo para inchaço, irritabilidade e risco de desequilíbrio. Mesmo uma taça de vinho por noite tem impacto perceptível após os 40.</div>
+      </div>
+    </div>
+    <div class="villain-card">
+      <div class="v-num">3</div>
+      <div>
+        <div class="v-title">Ultraprocessados e Gorduras Trans</div>
+        <div class="v-text">Além de gorduras que geram inflamação sistêmica, muitos ultraprocessados contêm disruptores endócrinos — substâncias que imitam ou bloqueiam hormônios no organismo. Embalagens plásticas com BPA, conservantes e corantes artificiais também entram nessa categoria. O que perturba o equilíbrio hormonal não é sempre a comida — é o que a acompanha.</div>
+      </div>
+    </div>
+    <div class="villain-card">
+      <div class="v-num">4</div>
+      <div>
+        <div class="v-title">Estresse Crônico</div>
+        <div class="v-text">O cortisol elevado por meses ou anos destrói progressivamente o equilíbrio hormonal. Ele compete com a progesterona, interfere na tireoide, eleva a insulina e impede que o corpo use o estrogênio adequadamente. O estresse não é só emocional: excesso de trabalho, relacionamentos difíceis, preocupações financeiras e até redes sociais mantêm o cortisol alto.</div>
+      </div>
+    </div>
+    <div class="villain-card">
+      <div class="v-num">5</div>
+      <div>
+        <div class="v-title">Privação de Sono</div>
+        <div class="v-text">Uma noite mal dormida eleva o cortisol, aumenta a grelina (hormônio da fome) e reduz a leptina (hormônio da saciedade). Resultado: você come mais, queima menos, e seu corpo entra em modo de sobrevivência. Com o tempo, a privação crônica prejudica a produção de hormônios sexuais e da tireoide. O sono não é descanso — é reconstrução hormonal.</div>
+      </div>
+    </div>
+    <div class="villain-card">
+      <div class="v-num">6</div>
+      <div>
+        <div class="v-title">Sedentarismo</div>
+        <div class="v-text">A massa muscular é um órgão hormonal ativo. Quando você não a preserva, perde o principal receptor de insulina do corpo — o que piora a resistência insulínica, aumenta a inflamação e desacelera o metabolismo. Mulheres sedentárias após os 40 podem perder até 1% da massa muscular por ano. Cada músculo que some é um desequilíbrio que cresce.</div>
+      </div>
+    </div>
+    <div class="villain-card">
+      <div class="v-num">7</div>
+      <div>
+        <div class="v-title">Disruptores Endócrinos Ambientais</div>
+        <div class="v-text">Plásticos com BPA (garrafinhas, potes no micro-ondas), pesticidas em frutas, cosméticos com parabenos e ftalatos — substâncias que imitam ou bloqueiam hormônios. Comece gradualmente: troque potes plásticos por vidro e prefira frutas orgânicas para as que você mais consome (morango, maçã, uva).</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ALIMENTOS ===== -->
+<div id="alimentos" class="page">
+  <div class="eyebrow">Capítulo 3</div>
+  <div class="sec-title">Os 12 Alimentos Aliados dos seus Hormônios</div>
+  <div class="sec-lead">Esses alimentos não são remédio — são informação. Cada um contém compostos que ajudam o corpo a produzir, usar e eliminar hormônios de forma mais eficiente. A consistência é o que transforma alimento em resultado.</div>
+  <div class="gold-bar"></div>
+
+  <div class="food-grid">
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🌾</div><div class="f-name">Linhaça Dourada</div></div>
+      <div class="f-text">Rica em lignanas (fitoestrógenos naturais) e ômega-3. Ajuda a regular o estrogênio e reduzir inflamação. Use 1 colher de sopa triturada por dia — no iogurte, vitamina ou salada.</div>
+      <div class="f-tag">Estrogênio</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🐟</div><div class="f-name">Salmão e Sardinha</div></div>
+      <div class="f-text">Fontes de ômega-3 EPA e DHA, que reduzem inflamação sistêmica e apoiam a produção de hormônios. A vitamina D presente também é precursora de hormônios esteroidais. Consuma 2-3x por semana.</div>
+      <div class="f-tag">Anti-inflamatório</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🥦</div><div class="f-name">Brócolis e Couve</div></div>
+      <div class="f-text">Contêm DIM (diindolilmetano), composto que ajuda o fígado a metabolizar o estrogênio de forma saudável. Prefira levemente cozidos no vapor — preservam mais os compostos ativos.</div>
+      <div class="f-tag">Detox Estrogênio</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🥚</div><div class="f-name">Ovos</div></div>
+      <div class="f-text">Fonte de colesterol — precursor de todos os hormônios esteroidais (estrogênio, progesterona, testosterona). Contêm colina, vitamina D e proteína de alto valor biológico. Não tenha medo do ovo inteiro.</div>
+      <div class="f-tag">Precursor Hormonal</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🌿</div><div class="f-name">Cúrcuma</div></div>
+      <div class="f-text">A curcumina tem ação anti-inflamatória e antioxidante poderosa. Combine com pimenta-do-reino — aumenta a absorção em até 2.000%. Use em ovos, sopas, arroz ou chá dourado.</div>
+      <div class="f-tag">Anti-inflamatório</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🫘</div><div class="f-name">Grão-de-bico e Lentilha</div></div>
+      <div class="f-text">Ricos em isoflavonas (fitoestrógenos), fibras e proteína vegetal. As fibras alimentam o microbioma que regula a reabsorção de estrogênio. Ajudam também a estabilizar a glicemia.</div>
+      <div class="f-tag">Fitoestrógenos</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🫒</div><div class="f-name">Azeite Extra Virgem</div></div>
+      <div class="f-text">Gordura monoinsaturada com polifenóis anti-inflamatórios. Apoia a saúde cardiovascular e a absorção de vitaminas lipossolúveis. Use 2 colheres por dia, preferencialmente cru, em saladas e pratos prontos.</div>
+      <div class="f-tag">Cardio e Anti-inflamatório</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🌰</div><div class="f-name">Castanha-do-Pará</div></div>
+      <div class="f-text">Uma a duas unidades por dia fornecem a dose diária de selênio — mineral essencial para a conversão do T4 em T3 (forma ativa da tireoide). Não exagere: excesso de selênio é tóxico.</div>
+      <div class="f-tag">Tireoide</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🥑</div><div class="f-name">Abacate</div></div>
+      <div class="f-text">Repleto de gorduras boas, potássio, magnésio e vitamina E — antioxidante que protege os hormônios da oxidação. O magnésio ajuda no relaxamento muscular, redução do cortisol e qualidade do sono.</div>
+      <div class="f-tag">Magnésio e Cortisol</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🍵</div><div class="f-name">Chá Verde</div></div>
+      <div class="f-text">Rico em catequinas (EGCG), potentes antioxidantes que reduzem inflamação e auxiliam no metabolismo. Contém L-teanina, que melhora o foco e reduz a ansiedade sem agitação. 2-3 xícaras por dia.</div>
+      <div class="f-tag">Metabolismo</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🥛</div><div class="f-name">Kefir e Iogurte Natural</div></div>
+      <div class="f-text">O eixo intestino-hormônios é real: 70% da serotonina é produzida no intestino, e o microbioma regula a reabsorção de estrogênio. Consuma diariamente, sem açúcar e sem sabor artificial.</div>
+      <div class="f-tag">Intestino e Serotonina</div>
+    </div>
+    <div class="food-card">
+      <div class="f-head"><div class="f-emoji">🥬</div><div class="f-name">Espinafre e Folhas Escuras</div></div>
+      <div class="f-text">Fontes de magnésio — mineral deficiente na maioria das mulheres modernas. Participa de mais de 300 reações enzimáticas, incluindo produção de progesterona, regulação do cortisol e qualidade do sono.</div>
+      <div class="f-tag">Magnésio e Progesterona</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MOVIMENTO ===== -->
+<div id="movimento" class="page">
+  <div class="eyebrow">Capítulo 4</div>
+  <div class="sec-title">Protocolo de Movimento para os 40+</div>
+  <div class="sec-lead">Não é sobre suar muito. É sobre suar certo. O exercício errado pode elevar o cortisol, piorar o desequilíbrio hormonal e criar mais inflamação. O exercício certo reconstrói músculo, regula a insulina e te faz dormir melhor.</div>
+  <div class="gold-bar"></div>
+
+  <div class="info-box">
+    <strong>A regra de ouro:</strong> Intensidade moderada com consistência supera intensidade máxima com irregularidade. O objetivo é criar um estímulo positivo — não um estado de emergência no organismo. Corpo em emergência = cortisol elevado = mais desequilíbrio.
+  </div>
+
+  <div class="ex-blocks">
+    <div class="ex-block">
+      <div class="ex-head">
+        <div class="ex-name">🏋️‍♀️ Treino de Força (Musculação)</div>
+        <div class="ex-freq">3x por semana</div>
+      </div>
+      <div class="ex-text">É o exercício mais importante para mulheres após os 40. Preserva e reconstrói a massa muscular que declina naturalmente com a perimenopausa, melhora dramaticamente a sensibilidade à insulina, fortalece os ossos (prevenção de osteoporose) e melhora a composição corporal mesmo sem perder peso na balança.<br><br>Comece com cargas moderadas e foque na técnica. Pode ser academia, exercícios com peso corporal ou pilates reformer. O que importa é que haja resistência progressiva — o músculo precisa ser desafiado para se fortalecer.</div>
+    </div>
+    <div class="ex-block">
+      <div class="ex-head">
+        <div class="ex-name">🚶‍♀️ Caminhada e Cardio Moderado</div>
+        <div class="ex-freq">30–40 min, 3-4x/sem</div>
+      </div>
+      <div class="ex-text">Caminhada em ritmo médio é uma das atividades mais subestimadas. Ela melhora a sensibilidade insulínica, reduz o cortisol (diferente do cardio intenso, que o eleva), apoia a saúde cardiovascular e ativa a queima de gordura. Pode ser substituída por bicicleta, natação ou dança em ritmo moderado.<br><br>A chave é "conversa possível" — um ritmo em que você consegue falar sem perder o fôlego. Esse é o ponto ideal para queimar gordura sem elevar o cortisol excessivamente.</div>
+    </div>
+    <div class="ex-block">
+      <div class="ex-head">
+        <div class="ex-name">🧘‍♀️ Yoga, Pilates e Alongamento</div>
+        <div class="ex-freq">2–3x por semana</div>
+      </div>
+      <div class="ex-text">Mais do que flexibilidade, essas práticas ativam o sistema nervoso parassimpático — o "freio" do estresse — e reduzem o cortisol de forma mensurável. Estudos mostram que praticar yoga regularmente melhora o sono, reduz ansiedade e alivia sintomas da perimenopausa como ondas de calor e irritabilidade.<br><br>Pode ser uma aula de 30 minutos antes de dormir, ou 15 minutos de alongamento pela manhã. Consistência importa mais que duração.</div>
+    </div>
+    <div class="ex-block avoid">
+      <div class="ex-head">
+        <div class="ex-name">⛔ Cardio Excessivo de Alta Intensidade</div>
+        <div class="ex-freq">Limitar ou evitar</div>
+      </div>
+      <div class="ex-text">Treinos longos de alta intensidade diários podem elevar cronicamente o cortisol, piorar o catabolismo muscular e desequilibrar ainda mais os hormônios. Se você ama corrida ou HIIT, não precisa abandonar — mas limite a 1-2x por semana e priorize o descanso adequado entre as sessões.<br><br>Sinal de alerta: se você se sente mais cansada depois de treinar do que antes, o treino pode estar sendo contraproducente para seus hormônios.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ROTINAS ===== -->
+<div id="rotinas" class="page">
+  <div class="eyebrow">Capítulo 5</div>
+  <div class="sec-title">As 3 Rotinas que Reequilibram Tudo</div>
+  <div class="sec-lead">Alimentação e exercício são essenciais — mas sem essas três rotinas, o esforço é pela metade. Sono, gestão do estresse e exposição solar formam o tripé que orquestra todos os demais hormônios.</div>
+  <div class="gold-bar"></div>
+
+  <div class="routine-blocks">
+    <div class="routine-block">
+      <div class="r-header">
+        <div class="r-number">Rotina 01</div>
+        <div class="r-title">🌙 Protocolo do Sono Hormonal</div>
+      </div>
+      <div class="r-body">
+        <div class="r-intro">O sono é quando o corpo produz melatonina e GH, repõe progesterona e regula o cortisol. Sem sono de qualidade, nenhuma dieta do mundo funciona completamente.</div>
+        <ul class="r-steps">
+          <li><strong>Horário fixo para dormir e acordar</strong> — mesmo nos fins de semana. O ritmo circadiano é regulado pela regularidade, não pela quantidade de horas isolada.</li>
+          <li><strong>7 a 9 horas por noite</strong> — encontre sua janela ideal. Mulheres em perimenopausa geralmente precisam de mais horas do que sentiam antes dos 40.</li>
+          <li><strong>Quarto escuro e fresco (18–22°C)</strong> — a melatonina só é produzida no escuro. Invista em blackout ou máscara de dormir.</li>
+          <li><strong>Sem telas 60 minutos antes de dormir</strong> — a luz azul suprime a melatonina e mantém o córtex em estado de alerta.</li>
+          <li><strong>Chá de camomila, valeriana ou maracujá</strong> — aliados naturais para induzir o relaxamento. Sem cafeína após as 14h.</li>
+          <li><strong>Alimentos ricos em magnésio no jantar</strong> — abacate, espinafre e amêndoas ajudam no relaxamento muscular e na qualidade do sono.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="routine-block">
+      <div class="r-header">
+        <div class="r-number">Rotina 02</div>
+        <div class="r-title">🧘 Protocolo Anti-Estresse (Regulação do Cortisol)</div>
+      </div>
+      <div class="r-body">
+        <div class="r-intro">O cortisol não é inimigo — é essencial para acordar e se movimentar. O problema é quando ele fica alto o dia todo. Essas práticas ensinam o sistema nervoso a "desligar" a resposta de estresse.</div>
+        <ul class="r-steps">
+          <li><strong>Respiração 4-7-8 (2x por dia)</strong> — inspire pelo nariz em 4 segundos, segure por 7, expire pela boca em 8. Cinco repetições ativam o nervo vago e baixam o cortisol em minutos.</li>
+          <li><strong>10 minutos de meditação ou silêncio intencional</strong> — não precisa ser perfeito. Sente, fecha os olhos e observe a respiração. Apps como Lojong ou Insight Timer ajudam.</li>
+          <li><strong>Diário de 3 gratidões por dia</strong> — escrever o que você agradece muda o padrão de ativação cerebral e reduz a ruminação mental que eleva o cortisol noturno.</li>
+          <li><strong>Limite o consumo de notícias</strong> — defina uma janela de 20 minutos. Exposição contínua a informações negativas mantém o cortisol cronicamente elevado.</li>
+          <li><strong>Tempo na natureza</strong> — 20 minutos em área verde reduz o cortisol de forma mensurável. Praia, parque, jardim — qualquer contato com a natureza conta.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="routine-block">
+      <div class="r-header">
+        <div class="r-number">Rotina 03</div>
+        <div class="r-title">☀️ Protocolo da Luz Solar (Ritmo Circadiano)</div>
+      </div>
+      <div class="r-body">
+        <div class="r-intro">A luz solar matinal é o "marcapasso" de praticamente todos os hormônios. Ela sinaliza ao corpo que é hora de produzir cortisol (energia), serotonina (bom humor) e programar a melatonina para a noite.</div>
+        <ul class="r-steps">
+          <li><strong>15–20 minutos de sol pela manhã</strong> — preferencialmente antes das 10h, diretamente na pele (braços, pernas). Não precisa ser sol forte — luz natural difusa já funciona.</li>
+          <li><strong>Não comece o dia na tela do celular</strong> — os primeiros 30 minutos sem tela ajudam o cortisol matinal a seguir seu padrão natural de pico e declínio.</li>
+          <li><strong>Vitamina D</strong> — converse com seu médico sobre dosagem e suplementação. A deficiência é muito comum e está ligada a desequilíbrios hormonais, imunidade baixa e depressão.</li>
+          <li><strong>Iluminação quente à noite</strong> — troque lâmpadas frias (azuladas) por amarelas nos ambientes onde você fica à noite. Isso sinaliza ao cérebro que a noite chegou e induz a produção de melatonina.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PLANO 7 DIAS ===== -->
+<div id="plano" class="page">
+  <div class="eyebrow">Capítulo 6</div>
+  <div class="sec-title">Plano de 7 Dias — Na Prática</div>
+  <div class="sec-lead">Aqui o protocolo inteiro se transforma em um dia a dia real. Não precisa ser perfeito — precisa ser consistente. Adapte conforme sua rotina, mas mantenha a estrutura.</div>
+  <div class="gold-bar"></div>
+
+  <div class="info-box">
+    <strong>Como usar:</strong> O cardápio é uma sugestão — troque por equivalentes se necessário. A <strong>estrutura</strong> é o que importa: proteína em todas as refeições, alimentos aliados todo dia, sem açúcar refinado, movimento e rotina do sono ativa.
+  </div>
+
+  <div class="plan-days">
+    <div class="plan-day">
+      <div class="pd-head"><div class="pd-name">Segunda-feira — Dia 1</div><div class="pd-focus">Reiniciar</div></div>
+      <div class="pd-body">
+        <div class="pd-meal"><div class="pd-label">Café da manhã</div><div class="pd-text">2 ovos mexidos + pão integral + ½ abacate + chá verde</div></div>
+        <div class="pd-meal"><div class="pd-label">Almoço</div><div class="pd-text">Frango grelhado + brócolis no vapor com azeite + arroz integral + salada verde</div></div>
+        <div class="pd-meal"><div class="pd-label">Lanche</div><div class="pd-text">Iogurte natural + linhaça triturada + punhado de castanhas</div></div>
+        <div class="pd-meal"><div class="pd-label">Jantar</div><div class="pd-text">Salmão com cúrcuma + espinafre refogado + batata-doce</div></div>
+      </div>
+      <div class="pd-footer">
+        <div class="pd-tag">🏋️ <span>Treino de força</span> — 40min</div>
+        <div class="pd-tag">🌙 <span>Sem tela</span> após 22h</div>
+      </div>
+    </div>
+
+    <div class="plan-day">
+      <div class="pd-head"><div class="pd-name">Terça-feira — Dia 2</div><div class="pd-focus">Movimento suave</div></div>
+      <div class="pd-body">
+        <div class="pd-meal"><div class="pd-label">Café da manhã</div><div class="pd-text">Vitamina: kefir + espinafre + banana + linhaça + castanha-do-pará</div></div>
+        <div class="pd-meal"><div class="pd-label">Almoço</div><div class="pd-text">Lentilha cozida + atum + couve refogada com alho e azeite</div></div>
+        <div class="pd-meal"><div class="pd-label">Lanche</div><div class="pd-text">Abacate amassado com limão + torradas de aveia + chá verde</div></div>
+        <div class="pd-meal"><div class="pd-label">Jantar</div><div class="pd-text">Sopa de legumes com grão-de-bico + ovo cozido</div></div>
+      </div>
+      <div class="pd-footer">
+        <div class="pd-tag">🚶 <span>Caminhada</span> — 35min</div>
+        <div class="pd-tag">☀️ <span>Sol matinal</span> — 15min</div>
+      </div>
+    </div>
+
+    <div class="plan-day">
+      <div class="pd-head"><div class="pd-name">Quarta-feira — Dia 3</div><div class="pd-focus">Força e recuperação</div></div>
+      <div class="pd-body">
+        <div class="pd-meal"><div class="pd-label">Café da manhã</div><div class="pd-text">Tapioca integral + ovos + queijo cottage + chá de camomila</div></div>
+        <div class="pd-meal"><div class="pd-label">Almoço</div><div class="pd-text">Carne magra (patinho) + brócolis com cúrcuma + feijão preto + arroz integral</div></div>
+        <div class="pd-meal"><div class="pd-label">Lanche</div><div class="pd-text">Iogurte grego natural + frutas vermelhas + nozes</div></div>
+        <div class="pd-meal"><div class="pd-label">Jantar</div><div class="pd-text">Frango desfiado + salada de folhas com abacate e azeite</div></div>
+      </div>
+      <div class="pd-footer">
+        <div class="pd-tag">🏋️ <span>Treino de força</span> — 40min</div>
+        <div class="pd-tag">🧘 <span>Respiração 4-7-8</span></div>
+      </div>
+    </div>
+
+    <div class="plan-day">
+      <div class="pd-head"><div class="pd-name">Quinta-feira — Dia 4</div><div class="pd-focus">Antiestresse</div></div>
+      <div class="pd-body">
+        <div class="pd-meal"><div class="pd-label">Café da manhã</div><div class="pd-text">Aveia cremosa com linhaça, cúrcuma e mel + 1 ovo cozido</div></div>
+        <div class="pd-meal"><div class="pd-label">Almoço</div><div class="pd-text">Sardinha em azeite + arroz integral + salada colorida com cebola roxa</div></div>
+        <div class="pd-meal"><div class="pd-label">Lanche</div><div class="pd-text">Mix de castanhas + 1 maçã ou pera</div></div>
+        <div class="pd-meal"><div class="pd-label">Jantar</div><div class="pd-text">Omelete de espinafre e queijo + batata-doce assada</div></div>
+      </div>
+      <div class="pd-footer">
+        <div class="pd-tag">🚶 <span>Caminhada na natureza</span> — 40min</div>
+        <div class="pd-tag">📓 <span>Diário de gratidão</span></div>
+      </div>
+    </div>
+
+    <div class="plan-day">
+      <div class="pd-head"><div class="pd-name">Sexta-feira — Dia 5</div><div class="pd-focus">Força e sono</div></div>
+      <div class="pd-body">
+        <div class="pd-meal"><div class="pd-label">Café da manhã</div><div class="pd-text">Vitamina de abacate + leite vegetal + cacau em pó + linhaça + ovo mexido</div></div>
+        <div class="pd-meal"><div class="pd-label">Almoço</div><div class="pd-text">Frango assado + grão-de-bico refogado com azeite + couve crua rasgada</div></div>
+        <div class="pd-meal"><div class="pd-label">Lanche</div><div class="pd-text">Kefir puro + banana + 2 castanhas-do-pará</div></div>
+        <div class="pd-meal"><div class="pd-label">Jantar</div><div class="pd-text">Tilápia assada + legumes assados + azeite</div></div>
+      </div>
+      <div class="pd-footer">
+        <div class="pd-tag">🏋️ <span>Treino de força</span> — 40min</div>
+        <div class="pd-tag">🌙 <span>Protocolo do sono</span></div>
+      </div>
+    </div>
+
+    <div class="plan-day">
+      <div class="pd-head"><div class="pd-name">Sábado — Dia 6</div><div class="pd-focus">Descanso ativo</div></div>
+      <div class="pd-body">
+        <div class="pd-meal"><div class="pd-label">Café da manhã</div><div class="pd-text">Panqueca de aveia + ovos + frutas frescas + chá verde</div></div>
+        <div class="pd-meal"><div class="pd-label">Almoço</div><div class="pd-text">Livre — prefira proteína + vegetal + gordura boa. Evite frituras e açúcar.</div></div>
+        <div class="pd-meal"><div class="pd-label">Lanche</div><div class="pd-text">Abacate + torradas + iogurte natural</div></div>
+        <div class="pd-meal"><div class="pd-label">Jantar</div><div class="pd-text">Salmão + salada de folhas + batata-doce</div></div>
+      </div>
+      <div class="pd-footer">
+        <div class="pd-tag">🧘 <span>Yoga ou alongamento</span> — 30min</div>
+        <div class="pd-tag">☀️ <span>Tempo ao ar livre</span></div>
+      </div>
+    </div>
+
+    <div class="plan-day">
+      <div class="pd-head"><div class="pd-name">Domingo — Dia 7</div><div class="pd-focus">Recarga total</div></div>
+      <div class="pd-body">
+        <div class="pd-meal"><div class="pd-label">Café da manhã</div><div class="pd-text">Ovos + queijo + pão integral + abacate + café ou chá</div></div>
+        <div class="pd-meal"><div class="pd-label">Almoço</div><div class="pd-text">Frango assado + feijão + arroz integral + salada variada + azeite</div></div>
+        <div class="pd-meal"><div class="pd-label">Lanche</div><div class="pd-text">Vitamina de kefir + linhaça + frutas + castanhas</div></div>
+        <div class="pd-meal"><div class="pd-label">Jantar</div><div class="pd-text">Sopa nutritiva ou omelete + chá de camomila antes de dormir</div></div>
+      </div>
+      <div class="pd-footer">
+        <div class="pd-tag">🌿 <span>Descanso</span> ou caminhada leve</div>
+        <div class="pd-tag">📋 <span>Planeje a próxima semana</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== AVISO LEGAL ===== -->
+<div id="aviso" class="page">
+  <div class="eyebrow">Informação Importante</div>
+  <div class="sec-title">Aviso Legal</div>
+  <div class="sec-lead">Sua saúde é prioridade. Antes de aplicar qualquer orientação deste material, leia com atenção as informações abaixo.</div>
+  <div class="gold-bar"></div>
+
+  <div class="legal-box">
+    <div class="legal-title">⚠️ Isenção de Responsabilidade</div>
+    <div class="legal-text">
+      Este material tem caráter <strong>exclusivamente informativo e educacional</strong>. Não substitui, em hipótese alguma, a consulta, avaliação, diagnóstico ou tratamento por profissionais de saúde habilitados — incluindo médicos, nutricionistas, educadores físicos e outros especialistas.<br><br>
+      As informações aqui contidas são baseadas em estudos e literaturas disponíveis sobre saúde hormonal feminina, mas <strong>cada organismo é único</strong> e pode responder de forma diferente às orientações apresentadas.<br><br>
+      <strong>Não inicie nenhuma mudança alimentar, suplementação ou programa de exercícios sem antes consultar seu médico</strong>, especialmente se você tiver alguma condição de saúde preexistente, usar medicamentos ou estiver em acompanhamento clínico.<br><br>
+      A produtora deste material não se responsabiliza por quaisquer efeitos adversos ou resultados individuais decorrentes da aplicação das informações aqui contidas.
+    </div>
+  </div>
+
+  <div class="eyebrow" style="margin-bottom:14px;">Próximos Passos Recomendados</div>
+  <div class="next-steps">
+    <div class="next-step">
+      <div class="ns-icon">🩺</div>
+      <div class="ns-text"><strong>Consulte seu ginecologista ou endocrinologista</strong> — peça exames hormonais completos: estradiol, progesterona, FSH, LH, TSH, T3, T4, insulina em jejum e vitamina D.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-icon">🥗</div>
+      <div class="ns-text"><strong>Procure um nutricionista</strong> — para personalizar o plano alimentar de acordo com sua saúde, histórico e objetivos específicos.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-icon">🏃‍♀️</div>
+      <div class="ns-text"><strong>Consulte um educador físico</strong> — um profissional pode montar um programa adaptado à sua condição atual, especialmente se você está sedentária há algum tempo.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-icon">📋</div>
+      <div class="ns-text"><strong>Aplique com consistência</strong> — mudanças hormonais não acontecem em uma semana. Dê ao seu corpo pelo menos 30 dias antes de avaliar os resultados.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-icon">💬</div>
+      <div class="ns-text"><strong>Compartilhe com quem você ama</strong> — se este material foi útil, pode transformar a vida de outras mulheres na mesma fase. Indique.</div>
+    </div>
+  </div>
+
+  <div class="doc-footer">
+    <div class="doc-footer-brand">Reiniciar<em>40</em></div>
+    <div class="doc-footer-sub">Protocolo Hormonal para Mulheres que Querem se Sentir Bem de Novo</div>
+  </div>
+</div>
+
+<script>
+const sections = ['capa','hormonios','viloes','alimentos','movimento','rotinas','plano','aviso'];
+function go(id) {
+  document.querySelectorAll('.page,.cover-page').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach((btn,i) => {
+    btn.classList.toggle('active', sections[i] === id);
+  });
+  const el = document.getElementById(id);
+  if (el) el.classList.add('active');
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>

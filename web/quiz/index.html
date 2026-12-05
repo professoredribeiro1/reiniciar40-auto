@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnóstico Hormonal 40+ Gratuito | Protocolo Reiniciar 40+</title>
+  <meta name="description" content="Descubra em 90 segundos qual dos 3 desequilíbrios hormonais está travando sua energia, seu sono e seu metabolismo depois dos 40." />
+  <meta name="theme-color" content="#2E111D" />
+  <link rel="icon" type="image/svg+xml" href="/mulher40mais/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/mulher40mais/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Deferred Tracking (same as LP) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    function loadTrackers() {
+      if (window._trackersLoaded) return;
+      window._trackersLoaded = true;
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+      (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1882575883121552');
+      fbq('track', 'PageView');
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-8ZL7H13DQW';
+      document.head.appendChild(ga);
+      gtag('js', new Date());
+      gtag('config', 'G-8ZL7H13DQW');
+    }
+    setTimeout(loadTrackers, 900);
+    ['click','touchstart','scroll'].forEach(function(ev){
+      window.addEventListener(ev, loadTrackers, { once: true, passive: true });
+    });
+  </script>
+
+  <style>
+    :root {
+      --plum-dark: #2E111D;
+      --plum: #31081A;
+      --plum-mid: #4A1D2F;
+      --gold: #E5C07B;
+      --gold-light: #F3E5AB;
+      --gold-deep: #735C00;
+      --cream: #FAFAF7;
+      --rose: #FFF8F8;
+      --rose-subtle: #F7EFEF;
+      --emerald: #2B6E4F;
+      --text: #24181D;
+      --muted: #514347;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(180deg, #FFF8F8 0%, #FAFAF7 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: rgba(255, 248, 248, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(74, 29, 47, 0.08);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .header-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand img { width: 34px; height: 34px; }
+    .brand-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--plum);
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+    }
+    .pill-free {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--emerald);
+      background: rgba(43, 110, 79, 0.12);
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 26px 18px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 28px 24px;
+      border: 1px solid rgba(74, 29, 47, 0.08);
+      box-shadow: 0 20px 50px -15px rgba(74, 29, 47, 0.10);
+    }
+    @media (min-width: 640px) {
+      .card { padding: 38px 36px; }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--rose-subtle);
+      color: var(--plum-mid);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .eyebrow .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--plum);
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+    }
+    h1 { font-size: 30px; margin-bottom: 14px; }
+    h2 { font-size: 25px; margin-bottom: 10px; }
+    @media (min-width: 640px) {
+      h1 { font-size: 36px; }
+      h2 { font-size: 28px; }
+    }
+    .hl { font-style: italic; color: var(--gold-deep); font-weight: 600; }
+    .lead {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .intro-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .meta-box {
+      background: var(--cream);
+      border: 1px solid rgba(74, 29, 47, 0.08);
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .meta-box strong {
+      display: block;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px;
+      color: var(--plum);
+    }
+    .meta-box span {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      width: 100%;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 17px 24px;
+      border-radius: 15px;
+      background: linear-gradient(90deg, #E5C07B 0%, #DFB76C 50%, #E5C07B 100%);
+      color: var(--plum-dark);
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 12px 26px -6px rgba(212, 175, 55, 0.50);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 32px -6px rgba(212, 175, 55, 0.65);
+    }
+    .btn-secondary {
+      width: 100%;
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 20px;
+      border-radius: 14px;
+      background: var(--plum-dark);
+      color: var(--gold-light);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn-secondary:hover { opacity: 0.92; }
+
+    /* Progress */
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .progress-track {
+      height: 7px;
+      background: var(--rose-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--plum-mid), var(--gold));
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Options */
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-top: 18px;
+    }
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--cream);
+      border: 1.5px solid rgba(74, 29, 47, 0.12);
+      border-radius: 16px;
+      padding: 16px 18px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: all 0.16s ease;
+    }
+    .opt-btn:hover {
+      border-color: var(--gold);
+      background: #FFFDF8;
+      transform: translateY(-1px);
+    }
+    .opt-btn.selected {
+      border-color: var(--plum-dark);
+      background: var(--plum-dark);
+      color: #FFF8F8;
+    }
+    .opt-arrow { opacity: 0.45; font-weight: 700; }
+    .opt-btn.selected .opt-arrow { opacity: 1; color: var(--gold); }
+
+    .back-link {
+      margin-top: 16px;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Result */
+    .result-banner {
+      background: linear-gradient(155deg, #2E111D 0%, #4A1D2F 100%);
+      color: #FFF8F8;
+      border-radius: 20px;
+      padding: 24px 22px;
+      margin-bottom: 22px;
+      border: 1px solid rgba(229, 192, 123, 0.35);
+    }
+    .result-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      background: rgba(229, 192, 123, 0.16);
+      border: 1px solid rgba(229, 192, 123, 0.4);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .result-banner h2 {
+      color: #FFF8F8;
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+    .result-banner p {
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: rgba(255, 248, 248, 0.88);
+    }
+
+    .meter-box {
+      background: var(--rose);
+      border: 1px solid rgba(74, 29, 47, 0.10);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+    }
+    .meter-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--plum);
+      margin-bottom: 8px;
+    }
+    .meter-bar {
+      height: 10px;
+      background: rgba(74, 29, 47, 0.12);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .meter-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #E5C07B, #844E61);
+      border-radius: 999px;
+    }
+
+    .plan-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 16px 0 24px;
+    }
+    .plan-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      background: var(--cream);
+      border-left: 4px solid var(--emerald);
+      border-radius: 12px;
+      padding: 13px 14px;
+      font-size: 14px;
+      line-height: 1.48;
+      color: var(--text);
+    }
+    .plan-num {
+      font-weight: 800;
+      color: var(--emerald);
+      flex-shrink: 0;
+    }
+
+    .offer-note {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 12px;
+      line-height: 1.45;
+    }
+
+    .hidden { display: none !important; }
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 11.5px;
+      color: #846D75;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="/mulher40mais">
+        <img src="/mulher40mais/favicon.svg" alt="Protocolo Reiniciar 40+" />
+        <div>
+          <div class="brand-title">Protocolo Reiniciar 40+</div>
+          <div class="brand-sub">Diagnóstico Hormonal</div>
+        </div>
+      </a>
+      <span class="pill-free">✓ 100% Gratuito</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- SCREEN 1: INTRO -->
+    <section id="screen-intro" class="card">
+      <div class="eyebrow"><span class="dot"></span> Avaliação Rápida · Mulheres 40+</div>
+      <h1>Descubra qual hormônio está <span class="hl">travando sua energia</span> e seu metabolismo hoje.</h1>
+      <p class="lead">
+        Responda 7 perguntas rápidas e descubra se o seu corpo está dando sinais de sobrecarga na <strong>Progesterona</strong>, no <strong>Cortisol</strong> ou na <strong>Insulina</strong> — e qual rotina prática destrava os primeiros resultados em 7 dias.
+      </p>
+      <div class="intro-meta">
+        <div class="meta-box"><strong>90s</strong><span>Duração média</span></div>
+        <div class="meta-box"><strong>7</strong><span>Perguntas simples</span></div>
+        <div class="meta-box"><strong>Sem login</strong><span>Resultado na hora</span></div>
+      </div>
+      <button id="btn-start" class="btn-primary" type="button">
+        <span>✨ COMEÇAR MEU DIAGNÓSTICO GRATUITO</span>
+        <span>→</span>
+      </button>
+      <p class="offer-note">Avaliação educativa baseada nos 3 pilares do Protocolo Reiniciar 40+. Não substitui acompanhamento médico.</p>
+    </section>
+
+    <!-- SCREEN 2: QUESTIONS -->
+    <section id="screen-quiz" class="card hidden">
+      <div class="progress-head">
+        <span id="q-counter">Pergunta 1 de 7</span>
+        <span id="q-percent">14%</span>
+      </div>
+      <div class="progress-track">
+        <div id="q-bar" class="progress-fill"></div>
+      </div>
+      <h2 id="q-title"></h2>
+      <p id="q-sub" class="lead" style="margin-bottom: 8px; font-size: 14.5px;"></p>
+      <div id="q-options" class="options"></div>
+      <button id="btn-back" class="back-link hidden" type="button">← Voltar para a pergunta anterior</button>
+    </section>
+
+    <!-- SCREEN 3: RESULT -->
+    <section id="screen-result" class="card hidden">
+      <div class="result-banner">
+        <span id="res-badge" class="result-badge">SEU PERFIL PREDOMINANTE</span>
+        <h2 id="res-title"></h2>
+        <p id="res-desc"></p>
+      </div>
+
+      <div class="meter-box">
+        <div class="meter-top">
+          <span>Índice de Desalinhamento Hormonal</span>
+          <span id="res-score">76% · Reversível com rotina</span>
+        </div>
+        <div class="meter-bar">
+          <div id="res-bar" class="meter-fill" style="width: 76%;"></div>
+        </div>
+      </div>
+
+      <h3 style="font-family:'Playfair Display',serif; font-size:21px; color:var(--plum); margin-bottom:6px;">
+        Seu foco prioritário para os próximos 7 dias:
+      </h3>
+      <div id="res-plan" class="plan-list"></div>
+
+      <a id="cta-lp" class="btn-primary" href="/mulher40mais?utm_source=instagram&utm_medium=quiz&utm_campaign=reiniciar">
+        <span>✨ VER O PROTOCOLO REINICIAR 40+ COMPLETO</span>
+        <span>→</span>
+      </a>
+      <a id="cta-checkout" class="btn-secondary" href="https://pay.kiwify.com.br/aBlHin0" target="_blank" rel="noopener noreferrer">
+        Quero começar agora por R$ 37 (Acesso Imediato + Web App + Garantia 7 Dias)
+      </a>
+      <p class="offer-note">
+        🔒 Garantia de 7 dias · Livro Digital + Web App Interativo + Cardápio Anti-Inflamatório 7 Dias
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Protocolo Reiniciar 40+ · Conteúdo informativo e educativo sobre bem-estar e fisiologia feminina 40+.
+  </footer>
+
+  <script>
+    const QUESTIONS = [
+      {
+        title: "Qual é a sua faixa etária atual?",
+        sub: "As mudanças hormonais seguem fases diferentes a partir do fim dos 30 anos.",
+        options: [
+          { label: "38 a 42 anos", scores: { progesterona: 2, cortisol: 1, insulina: 1 } },
+          { label: "43 a 47 anos", scores: { progesterona: 2, cortisol: 2, insulina: 1 } },
+          { label: "48 a 54 anos", scores: { progesterona: 2, cortisol: 2, insulina: 2 } },
+          { label: "55 anos ou mais", scores: { progesterona: 1, cortisol: 2, insulina: 2 } }
+        ]
+      },
+      {
+        title: "Como você costuma acordar na maioria das manhãs?",
+        sub: "Escolha o que mais representa sua semana atual.",
+        options: [
+          { label: "Acordo de madrugada (2h–3h) com a mente acelerada", scores: { progesterona: 3, cortisol: 2, insulina: 0 } },
+          { label: "Durmo 7–8h, mas acordo já exausta e pesada", scores: { progesterona: 1, cortisol: 3, insulina: 1 } },
+          { label: "Acordo inchada e só funciono depois de muito café", scores: { progesterona: 1, cortisol: 2, insulina: 2 } },
+          { label: "Sinto oscilações: alguns dias bem, outros sem energia", scores: { progesterona: 1, cortisol: 1, insulina: 2 } }
+        ]
+      },
+      {
+        title: "Qual destes sintomas mais te incomoda hoje?",
+        sub: "Marque o que você mais gostaria de resolver primeiro.",
+        options: [
+          { label: "Sono leve, irritabilidade súbita ou ansiedade sem motivo", scores: { progesterona: 3, cortisol: 1, insulina: 0 } },
+          { label: "Gordura abdominal que não sai mesmo comendo pouco", scores: { progesterona: 0, cortisol: 3, insulina: 2 } },
+          { label: "Sono pesado pós-almoço e vontade de doce à tarde", scores: { progesterona: 0, cortisol: 1, insulina: 3 } },
+          { label: "Inchaço constante, névoa mental e cansaço acumulado", scores: { progesterona: 2, cortisol: 2, insulina: 1 } }
+        ]
+      },
+      {
+        title: "O que acontece quando você tenta fazer uma dieta tradicional?",
+        sub: "Isso mostra como seu metabolismo está respondendo hoje.",
+        options: [
+          { label: "Passo fome, fico sem energia e a balança mal se mexe", scores: { progesterona: 1, cortisol: 3, insulina: 1 } },
+          { label: "Desincho nos primeiros dias, mas logo volto a reter líquido", scores: { progesterona: 3, cortisol: 1, insulina: 1 } },
+          { label: "Sinto muita vontade de carboidrato/doce no fim da tarde", scores: { progesterona: 0, cortisol: 1, insulina: 3 } },
+          { label: "Nem começo mais porque já cansei de restrições impossíveis", scores: { progesterona: 1, cortisol: 2, insulina: 2 } }
+        ]
+      },
+      {
+        title: "Como está o ritmo de estresse na sua rotina diária?",
+        sub: "O estresse prolongado consome matéria-prima dos seus hormônios restauradores.",
+        options: [
+          { label: "Alto — cuido de tudo e quase nunca consigo desligar", scores: { progesterona: 1, cortisol: 3, insulina: 1 } },
+          { label: "Moderado — sinto o cansaço batendo forte à noite", scores: { progesterona: 2, cortisol: 2, insulina: 1 } },
+          { label: "Oscilante — momentos tranquilos e picos de sobrecarga", scores: { progesterona: 1, cortisol: 1, insulina: 2 } }
+        ]
+      },
+      {
+        title: "Quanto tempo realista você consegue dedicar por dia a uma rotina guiada?",
+        sub: "Um protocolo só funciona quando cabe na sua vida real.",
+        options: [
+          { label: "10 a 15 minutos por dia, sem precisar de academia", scores: { progesterona: 1, cortisol: 1, insulina: 1 } },
+          { label: "20 minutos por dia com orientações simples no celular", scores: { progesterona: 1, cortisol: 1, insulina: 1 } },
+          { label: "Preciso de um cardápio pronto e checklist passo a passo", scores: { progesterona: 1, cortisol: 1, insulina: 1 } }
+        ]
+      },
+      {
+        title: "Qual melhora você mais quer sentir já nos próximos 7 dias?",
+        sub: "Usamos isso para destacar seu ponto de partida.",
+        options: [
+          { label: "Dormir profundamente e acordar finalmente descansada", scores: { progesterona: 2, cortisol: 1, insulina: 0 } },
+          { label: "Desinchar, aliviar a barriga e sentir leveza na roupa", scores: { progesterona: 1, cortisol: 2, insulina: 1 } },
+          { label: "Ter energia estável o dia todo sem depender de doce ou café", scores: { progesterona: 0, cortisol: 1, insulina: 2 } },
+          { label: "Recuperar sono, leveza e disposição de forma integrada", scores: { progesterona: 1, cortisol: 1, insulina: 1 } }
+        ]
+      }
+    ];
+
+    const PROFILES = {
+      progesterona: {
+        badge: "PERFIL 01 · ALERTA DE PROGESTERONA & SONO",
+        title: "Seu freio calmante natural está pedindo socorro.",
+        desc: "Seus sinais apontam para queda de progesterona combinada com sobrecarga do sistema nervoso — muito comum a partir dos 40. Por isso o sono fica leve, a mente acelera de madrugada e o corpo retém mais líquido, mesmo quando você tenta fazer tudo certo.",
+        score: 79,
+        plan: [
+          "Ativar a rotina circadiana noturna (desaceleração 60 min antes de dormir) para restaurar o sono profundo ainda na primeira semana.",
+          "Incluir alimentos-chave ricos em magnésio, vitamina B6 e fitoestrógenos suaves para apoiar o equilíbrio natural.",
+          "Substituir treinos extenuantes por movimento regenerativo de 15 minutos que acalma o eixo hormonal."
+        ]
+      },
+      cortisol: {
+        badge: "PERFIL 02 · ALERTA DE CORTISOL & METABOLISMO TRAVADO",
+        title: "Seu corpo entrou em modo de defesa metabólica.",
+        desc: "Quando o cortisol permanece elevado por meses, o organismo protege energia (especialmente no abdômen), bloqueia a progesterona e faz qualquer dieta restritiva gerar ainda mais cansaço. A saída não é comer menos — é sinalizar segurança biológica.",
+        score: 82,
+        plan: [
+          "Cortar o ciclo do cortisol matinal com 10–15 minutos de luz solar + ajuste estratégico do horário do café.",
+          "Aplicar a respiração 4-7-8 e caminhada leve anti-cortisol em vez de exaustão física.",
+          "Seguir o cardápio anti-inflamatório de 7 dias para desinchar sem passar fome nem disparar estresse."
+        ]
+      },
+      insulina: {
+        badge: "PERFIL 03 · ALERTA DE INSULINA & ENERGIA OSCILANTE",
+        title: "Picos de glicose estão drenando sua vitalidade à tarde.",
+        desc: "Depois dos 40, a sensibilidade à insulina cai naturalmente. Sem ajustar a ordem e a combinação dos alimentos, até refeições aparentemente leves geram picos glicêmicos que travam a queima natural e disparam cansaço e vontade de doce às 15h.",
+        score: 76,
+        plan: [
+          "Aplicar a regra da ordem inteligente no prato (fibras + proteína antes do carboidrato) já no próximo almoço.",
+          "Trocar os 7 sabotadores ocultos pelos 12 alimentos aliados do Protocolo Reiniciar 40+.",
+          "Usar estímulos curtos de força leve (10–20 min em casa) para transformar seus músculos em aliados da glicose."
+        ]
+      }
+    };
+
+    let currentIdx = 0;
+    const answers = [];
+
+    const elIntro = document.getElementById('screen-intro');
+    const elQuiz = document.getElementById('screen-quiz');
+    const elResult = document.getElementById('screen-result');
+    const elCounter = document.getElementById('q-counter');
+    const elPercent = document.getElementById('q-percent');
+    const elBar = document.getElementById('q-bar');
+    const elTitle = document.getElementById('q-title');
+    const elSub = document.getElementById('q-sub');
+    const elOptions = document.getElementById('q-options');
+    const btnBack = document.getElementById('btn-back');
+
+    document.getElementById('btn-start').addEventListener('click', () => {
+      elIntro.classList.add('hidden');
+      elQuiz.classList.remove('hidden');
+      renderQuestion();
+      if (window.fbq) fbq('trackCustom', 'QuizStart');
+    });
+
+    btnBack.addEventListener('click', () => {
+      if (currentIdx > 0) {
+        currentIdx--;
+        renderQuestion();
+      }
+    });
+
+    function renderQuestion() {
+      const q = QUESTIONS[currentIdx];
+      const pct = Math.round(((currentIdx + 1) / QUESTIONS.length) * 100);
+      elCounter.textContent = `Pergunta ${currentIdx + 1} de ${QUESTIONS.length}`;
+      elPercent.textContent = `${pct}%`;
+      elBar.style.width = `${pct}%`;
+      elTitle.textContent = q.title;
+      elSub.textContent = q.sub;
+      btnBack.classList.toggle('hidden', currentIdx === 0);
+
+      elOptions.innerHTML = '';
+      q.options.forEach((opt, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'opt-btn' + (answers[currentIdx] === i ? ' selected' : '');
+        btn.innerHTML = `<span>${opt.label}</span><span class="opt-arrow">→</span>`;
+        btn.addEventListener('click', () => {
+          answers[currentIdx] = i;
+          btn.classList.add('selected');
+          setTimeout(() => {
+            if (currentIdx < QUESTIONS.length - 1) {
+              currentIdx++;
+              renderQuestion();
+            } else {
+              showResult();
+            }
+          }, 180);
+        });
+        elOptions.appendChild(btn);
+      });
+    }
+
+    function showResult() {
+      const totals = { progesterona: 0, cortisol: 0, insulina: 0 };
+      answers.forEach((ansIdx, qIdx) => {
+        const sc = QUESTIONS[qIdx].options[ansIdx]?.scores;
+        if (!sc) return;
+        totals.progesterona += sc.progesterona;
+        totals.cortisol += sc.cortisol;
+        totals.insulina += sc.insulina;
+      });
+
+      const winner = Object.entries(totals).sort((a, b) => b[1] - a[1])[0][0];
+      const profile = PROFILES[winner];
+
+      document.getElementById('res-badge').textContent = profile.badge;
+      document.getElementById('res-title').textContent = profile.title;
+      document.getElementById('res-desc').textContent = profile.desc;
+      document.getElementById('res-score').textContent = `${profile.score}% · Reversível com protocolo`;
+      document.getElementById('res-bar').style.width = `${profile.score}%`;
+
+      const planEl = document.getElementById('res-plan');
+      planEl.innerHTML = profile.plan
+        .map((step, i) => `<div class="plan-item"><span class="plan-num">0${i + 1}</span><span>${step}</span></div>`)
+        .join('');
+
+      document.getElementById('cta-lp').href = `/mulher40mais?utm_source=instagram&utm_medium=quiz&utm_content=${winner}`;
+
+      elQuiz.classList.add('hidden');
+      elResult.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.fbq) fbq('trackCustom', 'QuizComplete', { profile: winner });
+    }
+  </script>
+</body>
+</html>

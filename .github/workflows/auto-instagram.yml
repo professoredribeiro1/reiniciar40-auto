@@ -1,0 +1,48 @@
+name: Publicador Automático Instagram (Protocolo Reiniciar 40+)
+
+on:
+  schedule:
+    # Minutos ímpares fora de pico evitam fila global do GitHub Actions nos minutos :00/:15/:30/:45
+    - cron: '7,23,37,53 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-and-reply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar fila de posts
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verificar e publicar posts no horário
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: node automation/publicar-instagram.mjs --due --cloud
+
+      - name: Mini-ManyChat (Responder REINICIAR em comentários e Stories no Direct)
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          IG_USERNAME: ${{ secrets.IG_USERNAME }}
+        run: node automation/responder-comentarios-reiniciar.mjs
+
+      - name: Salvar status atualizado na fila e directs enviados
+        run: |
+          if [[ -n "$(git status --porcelain automation/fila-posts.json automation/comentarios-respondidos.json)" ]]; then
+            git config user.name "Reiniciar 40+ Bot"
+            git config user.email "bot@protocoloreiniciar40plus.web.app"
+            git add automation/fila-posts.json automation/comentarios-respondidos.json
+            git commit -m "chore(ig): atualiza fila de posts e directs enviados"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "Nenhuma alteração na fila."
+          fi

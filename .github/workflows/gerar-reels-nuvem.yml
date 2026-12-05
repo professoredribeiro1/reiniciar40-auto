@@ -1,0 +1,59 @@
+name: Renderizador Automático de Reels e Stories 9:16 (Nuvem)
+
+on:
+  push:
+    paths:
+      - 'automation/gerar-reel-animado.mjs'
+      - 'automation/reels-roteiros/*.json'
+  workflow_dispatch:
+    inputs:
+      roteiro:
+        description: 'Caminho de um roteiro JSON específico (vazio = renderiza todos os pendentes)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  render-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar msedge-tts (narração neural feminina pt-BR gratuita)
+        run: npm install --no-save msedge-tts
+
+      - name: Renderizar vídeos 9:16 pendentes (FFmpeg + Voz Neural Feminina)
+        run: |
+          if [[ -n "${{ github.event.inputs.roteiro }}" ]]; then
+            node automation/gerar-reel-animado.mjs "${{ github.event.inputs.roteiro }}"
+          else
+            shopt -s nullglob
+            for cfg in automation/reels-roteiros/*.json; do
+              OUT=$(node -e "console.log(JSON.parse(require('fs').readFileSync(process.argv[1],'utf8')).output)" "$cfg")
+              if [[ ! -f "$OUT" ]]; then
+                echo "🎬 Renderizando pendente: $cfg -> $OUT"
+                node automation/gerar-reel-animado.mjs "$cfg"
+              else
+                echo "✅ Já renderizado: $OUT"
+              fi
+            done
+          fi
+
+      - name: Enviar MP4s prontos de volta ao repositório
+        run: |
+          if [[ -n "$(git status --porcelain automation/reels-prontos/)" ]]; then
+            git config user.name "Reiniciar 40+ Bot"
+            git config user.email "bot@protocoloreiniciar40plus.web.app"
+            git add -f automation/reels-prontos/*.mp4
+            git commit -m "feat(reels): renderiza vídeos 9:16 pendentes na nuvem"
+            git pull --rebase origin main || true
+            git push
+          fi

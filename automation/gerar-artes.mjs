@@ -9,7 +9,7 @@ const QUEUE_FILE = path.join(__dirname, 'fila-posts.json');
 const OUTPUT_BASE = path.join(ROOT_DIR, 'marketing', 'gerados-automaticos');
 
 const BRAND_NAME = 'Protocolo Reiniciar 40+';
-const BRAND_HANDLE = '@protocoloreiniciar40';
+const BRAND_HANDLE = '@protocoloreiniciar40mais';
 
 function findChromePath() {
   const candidates = [

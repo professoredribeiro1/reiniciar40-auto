@@ -195,7 +195,7 @@ async function main() {
   const env = loadEnv();
   const igUserId = String(env.META_IG_USER_ID || '').trim();
   const token = String(env.META_ACCESS_TOKEN || '').trim();
-  const ownUsername = String(env.IG_USERNAME || '').replace(/^@/, '').trim().toLowerCase();
+  const ownUsername = String(env.IG_USERNAME || 'protocoloreiniciar40mais').replace(/^@/, '').trim().toLowerCase();
 
   if (!igUserId || !token) {
     console.error('⚠️ META_IG_USER_ID ou META_ACCESS_TOKEN ausente.');

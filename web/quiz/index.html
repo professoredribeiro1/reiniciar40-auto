@@ -117,7 +117,7 @@
       width: 100%;
       max-width: 680px;
       margin: 0 auto;
-      padding: 26px 18px 48px;
+      padding: 24px 16px 48px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -126,7 +126,7 @@
     .card {
       background: #FFFFFF;
       border-radius: 24px;
-      padding: 28px 24px;
+      padding: 26px 20px;
       border: 1px solid rgba(74, 29, 47, 0.08);
       box-shadow: 0 20px 50px -15px rgba(74, 29, 47, 0.10);
     }
@@ -161,18 +161,18 @@
       line-height: 1.18;
       letter-spacing: -0.015em;
     }
-    h1 { font-size: 30px; margin-bottom: 14px; }
-    h2 { font-size: 25px; margin-bottom: 10px; }
+    h1 { font-size: 29px; margin-bottom: 14px; }
+    h2 { font-size: 24px; margin-bottom: 10px; }
     @media (min-width: 640px) {
       h1 { font-size: 36px; }
       h2 { font-size: 28px; }
     }
     .hl { font-style: italic; color: var(--gold-deep); font-weight: 600; }
     .lead {
-      font-size: 16px;
+      font-size: 15.5px;
       line-height: 1.6;
       color: var(--muted);
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .intro-meta {
@@ -185,13 +185,13 @@
       background: var(--cream);
       border: 1px solid rgba(74, 29, 47, 0.08);
       border-radius: 14px;
-      padding: 12px 10px;
+      padding: 12px 8px;
       text-align: center;
     }
     .meta-box strong {
       display: block;
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 18px;
+      font-size: 17px;
       color: var(--plum);
     }
     .meta-box span {
@@ -208,20 +208,25 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 17px 24px;
+      padding: 16px 22px;
       border-radius: 15px;
       background: linear-gradient(90deg, #E5C07B 0%, #DFB76C 50%, #E5C07B 100%);
       color: var(--plum-dark);
       font-family: inherit;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 800;
       text-decoration: none;
       box-shadow: 0 12px 26px -6px rgba(212, 175, 55, 0.50);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
     }
-    .btn-primary:hover {
+    .btn-primary:hover:not(:disabled) {
       transform: translateY(-1px);
       box-shadow: 0 16px 32px -6px rgba(212, 175, 55, 0.65);
+    }
+    .btn-primary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      box-shadow: none;
     }
     .btn-secondary {
       width: 100%;
@@ -235,6 +240,7 @@
       color: var(--gold-light);
       font-size: 14px;
       font-weight: 700;
+      text-align: center;
       text-decoration: none;
       transition: opacity 0.15s ease;
     }
@@ -255,7 +261,7 @@
       background: var(--rose-subtle);
       border-radius: 999px;
       overflow: hidden;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .progress-fill {
       height: 100%;
@@ -265,12 +271,25 @@
       transition: width 0.3s ease;
     }
 
+    .multi-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--emerald);
+      background: rgba(43, 110, 79, 0.10);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
     /* Options */
     .options {
       display: flex;
       flex-direction: column;
-      gap: 11px;
-      margin-top: 18px;
+      gap: 10px;
+      margin-top: 14px;
     }
     .opt-btn {
       width: 100%;
@@ -278,9 +297,9 @@
       background: var(--cream);
       border: 1.5px solid rgba(74, 29, 47, 0.12);
       border-radius: 16px;
-      padding: 16px 18px;
+      padding: 15px 16px;
       font-family: inherit;
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 600;
       color: var(--text);
       cursor: pointer;
@@ -300,11 +319,47 @@
       background: var(--plum-dark);
       color: #FFF8F8;
     }
-    .opt-arrow { opacity: 0.45; font-weight: 700; }
+    .opt-btn.all-opt {
+      border-style: dashed;
+      border-color: rgba(115, 92, 0, 0.45);
+      background: #FFFBF0;
+    }
+    .opt-btn.all-opt.selected {
+      border-style: solid;
+      border-color: var(--gold);
+      background: linear-gradient(90deg, #2E111D, #4A1D2F);
+      color: var(--gold-light);
+    }
+    .opt-check {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 2px solid rgba(74, 29, 47, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+      background: #FFFFFF;
+      color: transparent;
+      transition: all 0.15s ease;
+    }
+    .opt-btn.selected .opt-check {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--plum-dark);
+    }
+    .opt-arrow { opacity: 0.45; font-weight: 700; flex-shrink: 0; }
     .opt-btn.selected .opt-arrow { opacity: 1; color: var(--gold); }
 
+    .nav-actions {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
     .back-link {
-      margin-top: 16px;
       background: none;
       border: none;
       color: var(--muted);
@@ -313,6 +368,7 @@
       font-weight: 600;
       cursor: pointer;
       text-decoration: underline;
+      align-self: flex-start;
     }
 
     /* Result */
@@ -339,7 +395,7 @@
     }
     .result-banner h2 {
       color: #FFF8F8;
-      font-size: 26px;
+      font-size: 25px;
       margin-bottom: 8px;
     }
     .result-banner p {
@@ -358,6 +414,7 @@
     .meter-top {
       display: flex;
       justify-content: space-between;
+      gap: 8px;
       font-size: 13px;
       font-weight: 700;
       color: var(--plum);
@@ -436,7 +493,7 @@
       <div class="eyebrow"><span class="dot"></span> Avaliação Rápida · Mulheres 40+</div>
       <h1>Descubra qual hormônio está <span class="hl">travando sua energia</span> e seu metabolismo hoje.</h1>
       <p class="lead">
-        Responda 7 perguntas rápidas e descubra se o seu corpo está dando sinais de sobrecarga na <strong>Progesterona</strong>, no <strong>Cortisol</strong> ou na <strong>Insulina</strong> — e qual rotina prática destrava os primeiros resultados em 7 dias.
+        Responda 7 perguntas rápidas e descubra se o seu corpo está dando sinais de sobrecarga na <strong>Progesterona</strong>, no <strong>Cortisol</strong>, na <strong>Insulina</strong> (ou nos 3 juntos) — e qual rotina prática destrava os primeiros resultados em 7 dias.
       </p>
       <div class="intro-meta">
         <div class="meta-box"><strong>90s</strong><span>Duração média</span></div>
@@ -459,10 +516,17 @@
       <div class="progress-track">
         <div id="q-bar" class="progress-fill"></div>
       </div>
+      <div id="q-multi-hint" class="multi-hint hidden">✓ Pode marcar uma, várias ou todas as opções</div>
       <h2 id="q-title"></h2>
-      <p id="q-sub" class="lead" style="margin-bottom: 8px; font-size: 14.5px;"></p>
+      <p id="q-sub" class="lead" style="margin-bottom: 6px; font-size: 14.5px;"></p>
       <div id="q-options" class="options"></div>
-      <button id="btn-back" class="back-link hidden" type="button">← Voltar para a pergunta anterior</button>
+      <div class="nav-actions">
+        <button id="btn-next" class="btn-primary hidden" type="button" disabled>
+          <span id="btn-next-label">CONTINUAR</span>
+          <span>→</span>
+        </button>
+        <button id="btn-back" class="back-link hidden" type="button">← Voltar para a pergunta anterior</button>
+      </div>
     </section>
 
     <!-- SCREEN 3: RESULT -->
@@ -508,6 +572,7 @@
   <script>
     const QUESTIONS = [
       {
+        multi: false,
         title: "Qual é a sua faixa etária atual?",
         sub: "As mudanças hormonais seguem fases diferentes a partir do fim dos 30 anos.",
         options: [
@@ -518,8 +583,10 @@
         ]
       },
       {
+        multi: true,
+        allLabel: "Todas as opções acima (sinto praticamente tudo isso)",
         title: "Como você costuma acordar na maioria das manhãs?",
-        sub: "Escolha o que mais representa sua semana atual.",
+        sub: "Marque tudo o que representa sua semana atual.",
         options: [
           { label: "Acordo de madrugada (2h–3h) com a mente acelerada", scores: { progesterona: 3, cortisol: 2, insulina: 0 } },
           { label: "Durmo 7–8h, mas acordo já exausta e pesada", scores: { progesterona: 1, cortisol: 3, insulina: 1 } },
@@ -528,8 +595,10 @@
         ]
       },
       {
-        title: "Qual destes sintomas mais te incomoda hoje?",
-        sub: "Marque o que você mais gostaria de resolver primeiro.",
+        multi: true,
+        allLabel: "Todas as opções acima — sinto vários desses sintomas juntos",
+        title: "Quais destes sintomas mais te incomodam hoje?",
+        sub: "Muitas mulheres 40+ sentem mais de um ao mesmo tempo — pode marcar todos que se aplicam.",
         options: [
           { label: "Sono leve, irritabilidade súbita ou ansiedade sem motivo", scores: { progesterona: 3, cortisol: 1, insulina: 0 } },
           { label: "Gordura abdominal que não sai mesmo comendo pouco", scores: { progesterona: 0, cortisol: 3, insulina: 2 } },
@@ -538,16 +607,19 @@
         ]
       },
       {
+        multi: true,
+        allLabel: "Todas as opções acima (já passei por tudo isso)",
         title: "O que acontece quando você tenta fazer uma dieta tradicional?",
-        sub: "Isso mostra como seu metabolismo está respondendo hoje.",
+        sub: "Marque o que você já viveu nas últimas tentativas.",
         options: [
           { label: "Passo fome, fico sem energia e a balança mal se mexe", scores: { progesterona: 1, cortisol: 3, insulina: 1 } },
           { label: "Desincho nos primeiros dias, mas logo volto a reter líquido", scores: { progesterona: 3, cortisol: 1, insulina: 1 } },
           { label: "Sinto muita vontade de carboidrato/doce no fim da tarde", scores: { progesterona: 0, cortisol: 1, insulina: 3 } },
-          { label: "Nem começo mais porque já cansei de restrições impossíveis", scores: { progesterona: 1, cortisol: 2, insulina: 2 } }
+          { label: "Já cansei de restrições impossíveis que não duram 2 semanas", scores: { progesterona: 1, cortisol: 2, insulina: 2 } }
         ]
       },
       {
+        multi: false,
         title: "Como está o ritmo de estresse na sua rotina diária?",
         sub: "O estresse prolongado consome matéria-prima dos seus hormônios restauradores.",
         options: [
@@ -557,6 +629,7 @@
         ]
       },
       {
+        multi: false,
         title: "Quanto tempo realista você consegue dedicar por dia a uma rotina guiada?",
         sub: "Um protocolo só funciona quando cabe na sua vida real.",
         options: [
@@ -566,18 +639,30 @@
         ]
       },
       {
-        title: "Qual melhora você mais quer sentir já nos próximos 7 dias?",
+        multi: true,
+        allLabel: "Quero todos esses resultados juntos!",
+        title: "Quais melhoras você mais quer sentir já nos próximos 7 dias?",
         sub: "Usamos isso para destacar seu ponto de partida.",
         options: [
           { label: "Dormir profundamente e acordar finalmente descansada", scores: { progesterona: 2, cortisol: 1, insulina: 0 } },
           { label: "Desinchar, aliviar a barriga e sentir leveza na roupa", scores: { progesterona: 1, cortisol: 2, insulina: 1 } },
-          { label: "Ter energia estável o dia todo sem depender de doce ou café", scores: { progesterona: 0, cortisol: 1, insulina: 2 } },
-          { label: "Recuperar sono, leveza e disposição de forma integrada", scores: { progesterona: 1, cortisol: 1, insulina: 1 } }
+          { label: "Ter energia estável o dia todo sem depender de doce ou café", scores: { progesterona: 0, cortisol: 1, insulina: 2 } }
         ]
       }
     ];
 
     const PROFILES = {
+      completo: {
+        badge: "PERFIL COMBINADO · OS 3 EIXOS ATIVOS",
+        title: "Progesterona, Cortisol e Insulina estão se retroalimentando hoje.",
+        desc: "Você marcou múltiplos sinais ao mesmo tempo — e isso explica por que nenhuma dieta ou dica isolada funcionou até agora. Quando o sono cai (progesterona), o estresse sobe (cortisol) e a glicemia oscila (insulina), criando um ciclo de cansaço e inchaço. A boa notícia: ajustando os 3 pilares juntos, o corpo responde rápido.",
+        score: 88,
+        plan: [
+          "Começar pelo sono profundo (ritual circadiano de 20 min) para baixar o cortisol já nas primeiras 72 horas.",
+          "Seguir o cardápio anti-inflamatório de 7 dias com ordem inteligente de alimentos para zerar picos de insulina e inchaço.",
+          "Aplicar os movimentos regenerativos de 10–15 min em casa para reativar a queima metabólica sem gerar estresse."
+        ]
+      },
       progesterona: {
         badge: "PERFIL 01 · ALERTA DE PROGESTERONA & SONO",
         title: "Seu freio calmante natural está pedindo socorro.",
@@ -614,7 +699,8 @@
     };
 
     let currentIdx = 0;
-    const answers = [];
+    // answers[i] guarda um array de índices selecionados (ex: [0, 2])
+    const answers = QUESTIONS.map(() => []);
 
     const elIntro = document.getElementById('screen-intro');
     const elQuiz = document.getElementById('screen-quiz');
@@ -622,9 +708,12 @@
     const elCounter = document.getElementById('q-counter');
     const elPercent = document.getElementById('q-percent');
     const elBar = document.getElementById('q-bar');
+    const elMultiHint = document.getElementById('q-multi-hint');
     const elTitle = document.getElementById('q-title');
     const elSub = document.getElementById('q-sub');
     const elOptions = document.getElementById('q-options');
+    const btnNext = document.getElementById('btn-next');
+    const btnNextLabel = document.getElementById('btn-next-label');
     const btnBack = document.getElementById('btn-back');
 
     document.getElementById('btn-start').addEventListener('click', () => {
@@ -641,6 +730,16 @@
       }
     });
 
+    btnNext.addEventListener('click', () => {
+      if (answers[currentIdx].length === 0) return;
+      if (currentIdx < QUESTIONS.length - 1) {
+        currentIdx++;
+        renderQuestion();
+      } else {
+        showResult();
+      }
+    });
+
     function renderQuestion() {
       const q = QUESTIONS[currentIdx];
       const pct = Math.round(((currentIdx + 1) / QUESTIONS.length) * 100);
@@ -649,41 +748,91 @@
       elBar.style.width = `${pct}%`;
       elTitle.textContent = q.title;
       elSub.textContent = q.sub;
+      elMultiHint.classList.toggle('hidden', !q.multi);
       btnBack.classList.toggle('hidden', currentIdx === 0);
 
+      btnNext.classList.toggle('hidden', !q.multi);
+      btnNextLabel.textContent = currentIdx === QUESTIONS.length - 1 ? 'VER MEU RESULTADO AGORA' : 'CONTINUAR';
+      btnNext.disabled = answers[currentIdx].length === 0;
+
+      const selected = new Set(answers[currentIdx]);
       elOptions.innerHTML = '';
+
       q.options.forEach((opt, i) => {
+        const isSelected = selected.has(i);
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'opt-btn' + (answers[currentIdx] === i ? ' selected' : '');
-        btn.innerHTML = `<span>${opt.label}</span><span class="opt-arrow">→</span>`;
+        btn.className = 'opt-btn' + (isSelected ? ' selected' : '');
+        btn.innerHTML = q.multi
+          ? `<span>${opt.label}</span><span class="opt-check">${isSelected ? '✓' : ''}</span>`
+          : `<span>${opt.label}</span><span class="opt-arrow">→</span>`;
+
         btn.addEventListener('click', () => {
-          answers[currentIdx] = i;
-          btn.classList.add('selected');
-          setTimeout(() => {
-            if (currentIdx < QUESTIONS.length - 1) {
-              currentIdx++;
-              renderQuestion();
-            } else {
-              showResult();
-            }
-          }, 180);
+          if (q.multi) {
+            if (selected.has(i)) selected.delete(i);
+            else selected.add(i);
+            answers[currentIdx] = [...selected].sort((a, b) => a - b);
+            renderQuestion();
+          } else {
+            answers[currentIdx] = [i];
+            btn.classList.add('selected');
+            setTimeout(() => {
+              if (currentIdx < QUESTIONS.length - 1) {
+                currentIdx++;
+                renderQuestion();
+              } else {
+                showResult();
+              }
+            }, 170);
+          }
         });
         elOptions.appendChild(btn);
       });
+
+      if (q.multi) {
+        const allSelected = selected.size === q.options.length;
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'opt-btn all-opt' + (allSelected ? ' selected' : '');
+        allBtn.innerHTML = `<span>✨ ${q.allLabel || 'Todas as opções acima'}</span><span class="opt-check">${allSelected ? '✓' : ''}</span>`;
+        allBtn.addEventListener('click', () => {
+          if (allSelected) {
+            answers[currentIdx] = [];
+          } else {
+            answers[currentIdx] = q.options.map((_, idx) => idx);
+          }
+          renderQuestion();
+        });
+        elOptions.appendChild(allBtn);
+      }
     }
 
     function showResult() {
       const totals = { progesterona: 0, cortisol: 0, insulina: 0 };
-      answers.forEach((ansIdx, qIdx) => {
-        const sc = QUESTIONS[qIdx].options[ansIdx]?.scores;
-        if (!sc) return;
-        totals.progesterona += sc.progesterona;
-        totals.cortisol += sc.cortisol;
-        totals.insulina += sc.insulina;
+      let totalSelectedMulti = 0;
+
+      answers.forEach((selList, qIdx) => {
+        if (QUESTIONS[qIdx].multi) totalSelectedMulti += selList.length;
+        selList.forEach((ansIdx) => {
+          const sc = QUESTIONS[qIdx].options[ansIdx]?.scores;
+          if (!sc) return;
+          totals.progesterona += sc.progesterona;
+          totals.cortisol += sc.cortisol;
+          totals.insulina += sc.insulina;
+        });
       });
 
-      const winner = Object.entries(totals).sort((a, b) => b[1] - a[1])[0][0];
+      const minScore = Math.min(totals.progesterona, totals.cortisol, totals.insulina);
+      const maxScore = Math.max(totals.progesterona, totals.cortisol, totals.insulina);
+
+      let winner;
+      // Se marcou muitos sintomas em conjunto e os 3 eixos estão altos/equilibrados -> Perfil Combinado
+      if (totalSelectedMulti >= 9 || (minScore >= 12 && maxScore - minScore <= 4)) {
+        winner = 'completo';
+      } else {
+        winner = Object.entries(totals).sort((a, b) => b[1] - a[1])[0][0];
+      }
+
       const profile = PROFILES[winner];
 
       document.getElementById('res-badge').textContent = profile.badge;

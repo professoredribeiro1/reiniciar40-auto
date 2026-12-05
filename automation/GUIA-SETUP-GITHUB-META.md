@@ -29,7 +29,7 @@ Cadastre:
 |---|---|
 | `META_ACCESS_TOKEN` | Token de acesso de longa duração (60 dias ou permanente via System User) da Meta Graph API |
 | `META_IG_USER_ID` | ID numérico da conta Instagram Business (`instagram_business_account.id`) |
-| `IG_USERNAME` | O `@` do perfil sem arroba (ex: `protocoloreiniciar40`) |
+| `IG_USERNAME` | O `@` do perfil sem arroba (ex: `protocoloreiniciar40mais`) |
 
 ### Permissões recomendadas no token da Meta
 - `instagram_basic`

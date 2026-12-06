@@ -6,6 +6,11 @@ on:
     - cron: '7,23,37,53 * * * *'
   workflow_dispatch:
 
+# Garante que nunca rodem 2 execuções ao mesmo tempo (evita post duplicado e conflito de git push)
+concurrency:
+  group: ig-autopublish-reiniciar40
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -28,6 +33,7 @@ jobs:
         run: node automation/publicar-instagram.mjs --due --cloud
 
       - name: Mini-ManyChat (Responder REINICIAR em comentários e Stories no Direct)
+        continue-on-error: true
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
@@ -35,6 +41,7 @@ jobs:
         run: node automation/responder-comentarios-reiniciar.mjs
 
       - name: Salvar status atualizado na fila e directs enviados
+        if: always()
         run: |
           if [[ -n "$(git status --porcelain automation/fila-posts.json automation/comentarios-respondidos.json)" ]]; then
             git config user.name "Reiniciar 40+ Bot"

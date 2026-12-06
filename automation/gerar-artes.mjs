@@ -132,6 +132,61 @@ function renderSlideHtml(slide, index, total, compassDataUri, handle = BRAND_HAN
         ${slide.tip ? `<div class="emerald-tip"><strong>Direção do Protocolo:</strong> ${escapeHtml(slide.tip)}</div>` : ''}
       </div>
     `;
+  } else if (slide.layout === 'list') {
+    const itemsHtml = (slide.items || [])
+      .map((item, idxItem) => {
+        const thumbUri = item.photo
+          ? loadFileDataUri(
+              item.photo,
+              item.photo.toLowerCase().endsWith('.png')
+                ? 'image/png'
+                : item.photo.toLowerCase().endsWith('.webp')
+                  ? 'image/webp'
+                  : 'image/jpeg'
+            )
+          : '';
+        const leftBox = thumbUri
+          ? `<div class="item-thumb"><img src="${thumbUri}" alt="" /></div>`
+          : `<div class="item-num">${escapeHtml(item.num || String(idxItem + 1).padStart(2, '0'))}</div>`;
+        return `
+          <div class="list-card">
+            ${leftBox}
+            <div class="item-body">
+              ${item.tag ? `<div class="item-tag">${escapeHtml(item.tag)}</div>` : ''}
+              <div class="item-title">${escapeHtml(item.title || '')}</div>
+              <div class="item-text">${escapeHtml(item.text || '')}</div>
+            </div>
+          </div>
+        `;
+      })
+      .join('');
+
+    bodyHtml = `
+      <div class="content-wrap">
+        <div class="eyebrow ${isDark ? '' : 'light-eyebrow'}">${escapeHtml(slide.badge || '')}</div>
+        <h2 class="section-title" style="${isDark ? 'color:#FFF8F8;' : ''}">${applyHighlight(slide.title, slide.highlight, isDark)}</h2>
+        ${slide.subtitle ? `<p class="section-sub" style="${isDark ? 'color:rgba(255,248,248,0.85);' : ''}">${escapeHtml(slide.subtitle)}</p>` : ''}
+        <div class="list-stack">${itemsHtml}</div>
+        ${slide.tip ? `<div class="emerald-tip"><strong>Dica do Protocolo:</strong> ${escapeHtml(slide.tip)}</div>` : ''}
+      </div>
+    `;
+  } else if (slide.layout === 'showcase') {
+    const bulletsHtml = (slide.bullets || [])
+      .map((b) => `<div class="show-bullet"><span class="s-check">✓</span><span>${escapeHtml(b)}</span></div>`)
+      .join('');
+
+    bodyHtml = `
+      <div class="content-wrap">
+        <div class="eyebrow ${isDark ? '' : 'light-eyebrow'}">${escapeHtml(slide.badge || 'POR DENTRO DO PROTOCOLO')}</div>
+        <h2 class="section-title" style="${isDark ? 'color:#FFF8F8;' : ''}">${applyHighlight(slide.title, slide.highlight, isDark)}</h2>
+        ${
+          photoDataUri
+            ? `<div class="mockup-frame"><img src="${photoDataUri}" alt="" /></div>`
+            : ''
+        }
+        ${bulletsHtml ? `<div class="show-bullets">${bulletsHtml}</div>` : ''}
+      </div>
+    `;
   } else if (slide.layout === 'cta') {
     bodyHtml = `
       <div class="cta-wrap">
@@ -180,7 +235,7 @@ function renderSlideHtml(slide, index, total, compassDataUri, handle = BRAND_HAN
     position: relative;
     width: 1080px;
     height: 1350px;
-    padding: 58px 72px 54px;
+    padding: 58px 96px 54px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -473,6 +528,100 @@ function renderSlideHtml(slide, index, total, compassDataUri, handle = BRAND_HAN
     color: #1F3D2F;
   }
   .emerald-tip strong { color: #195238; }
+
+  /* LIST & SHOWCASE */
+  .list-stack { display: flex; flex-direction: column; gap: 18px; }
+  .list-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 24px 26px;
+    border-radius: 24px;
+    background: ${isDark ? 'rgba(255,248,248,0.07)' : '#FFFFFF'};
+    border: 1.5px solid ${isDark ? 'rgba(229,192,123,0.32)' : 'rgba(74,29,47,0.10)'};
+    box-shadow: 0 12px 28px rgba(74,29,47,0.06);
+  }
+  .item-thumb {
+    width: 112px;
+    height: 112px;
+    border-radius: 20px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 2px solid rgba(229,192,123,0.65);
+  }
+  .item-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .item-num {
+    width: 66px;
+    height: 66px;
+    border-radius: 18px;
+    background: ${isDark ? 'rgba(229,192,123,0.18)' : '#2E111D'};
+    border: 1.5px solid #E5C07B;
+    color: #F3E5AB;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .item-body { flex: 1; }
+  .item-tag {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: ${isDark ? '#E5C07B' : '#2B6E4F'};
+    margin-bottom: 4px;
+  }
+  .item-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: ${isDark ? '#FFF8F8' : '#31081A'};
+    line-height: 1.18;
+    margin-bottom: 6px;
+  }
+  .item-text {
+    font-size: 21px;
+    line-height: 1.4;
+    color: ${isDark ? 'rgba(255,248,248,0.85)' : '#514347'};
+  }
+  .mockup-frame {
+    border-radius: 24px;
+    overflow: hidden;
+    background: #FAF8F5;
+    padding: 14px;
+    border: 2px solid rgba(229,192,123,0.55);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.22);
+  }
+  .mockup-frame img { width: 100%; height: auto; display: block; border-radius: 14px; }
+  .show-bullets { display: flex; flex-direction: column; gap: 14px; }
+  .show-bullet {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    border-radius: 18px;
+    background: ${isDark ? 'rgba(255,248,248,0.08)' : '#FFFFFF'};
+    border: 1px solid ${isDark ? 'rgba(229,192,123,0.28)' : 'rgba(74,29,47,0.10)'};
+    font-size: 22px;
+    font-weight: 600;
+    color: ${isDark ? '#FFF8F8' : '#24181D'};
+  }
+  .s-check {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    background: #2B6E4F;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
 
   /* CTA SLIDE */
   .cta-wrap {

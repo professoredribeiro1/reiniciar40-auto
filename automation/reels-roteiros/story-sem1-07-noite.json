@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-07-noite.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "REEL NOVO NO FEED  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-seg-01-reel-3h-progesterona/slide-03.png",
+      "narration": "Acabou de sair no feed o vídeo com três ajustes simples para você dormir mais profundo já hoje à noite. E se quiser descobrir qual hormônio trava sua energia, responda REINICIAR neste Story para receber o quiz gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

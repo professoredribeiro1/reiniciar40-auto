@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-13-noite.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "POR DENTRO DO PROTOCOLO  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-dom-07-reel-protocolo-7dias/slide-03.png",
+      "narration": "Acabou de sair o Reel mostrando nossa plataforma interativa por dentro — quinze minutos por dia, sem precisar de academia e direto no celular! Responda REINICIAR aqui neste Story para começar pelo seu quiz gratuito!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

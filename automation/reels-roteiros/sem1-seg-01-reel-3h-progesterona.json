@@ -1,0 +1,27 @@
+{
+  "output": "automation/reels-prontos/sem1-seg-01-reel-3h-progesterona.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-seg-01-reel-3h-progesterona/slide-01.png",
+      "narration": "Você acorda às três da manhã com a mente acelerada e não consegue mais dormir, mesmo tendo ido para a cama exausta?",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-seg-01-reel-3h-progesterona/slide-02.png",
+      "narration": "Depois dos quarenta, a progesterona — o freio calmante natural do seu corpo — começa a cair anos antes da menopausa. Sem ela, o sistema nervoso entra em alerta bem no meio da madrugada.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-seg-01-reel-3h-progesterona/slide-03.png",
+      "narration": "Três ajustes simples já começam a virar esse jogo hoje: desconecte telas uma hora antes de dormir, mantenha o quarto escuro com um chá calmante após as vinte horas e inclua magnésio e vitamina B6 no prato.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-seg-01-reel-3h-progesterona/slide-04.png",
+      "narration": "Quer descobrir em noventa segundos qual hormônio está travando o seu sono hoje? Comente REINICIAR aqui embaixo que eu te envio o nosso quiz gratuito direto no seu Direct!",
+      "pauseAfterSec": 0.5
+    }
+  ]
+}

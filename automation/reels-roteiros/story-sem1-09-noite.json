@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-09-noite.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "ALERTA CORTISOL 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-qua-03-reel-cortisol-habitos/slide-01.png",
+      "narration": "Você sabia que treinar até a exaustão e comer cada vez menos podem inflamar ainda mais a barriga depois dos quarenta? Veja o Reel novo no feed e responda REINICIAR neste Story para receber o quiz gratuito!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

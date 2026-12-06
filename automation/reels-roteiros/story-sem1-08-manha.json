@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-08-manha.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "ENERGIA & LEVEZA 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-01.png",
+      "narration": "Dormiu sete ou oito horas e mesmo assim acordou com a bateria em vinte por cento? Não é falta de força de vontade. Responda REINICIAR aqui neste Story e faça nosso diagnóstico hormonal gratuito de noventa segundos!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

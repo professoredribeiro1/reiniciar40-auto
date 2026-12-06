@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-12-noite.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "4 SABOTADORES 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-01.png",
+      "narration": "Já viu o carrossel de hoje com os quatro sabotadores silenciosos do sono e do metabolismo após os quarenta? Responda REINICIAR aqui neste Story que eu te mando o quiz gratuito direto no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

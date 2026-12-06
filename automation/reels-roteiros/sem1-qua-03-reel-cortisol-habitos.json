@@ -1,0 +1,27 @@
+{
+  "output": "automation/reels-prontos/sem1-qua-03-reel-cortisol-habitos.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-qua-03-reel-cortisol-habitos/slide-01.png",
+      "narration": "Três hábitos considerados saudáveis que na verdade disparam o cortisol e inflamam a barriga depois dos quarenta.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-qua-03-reel-cortisol-habitos/slide-02.png",
+      "narration": "Primeiro: treinos exaustivos todos os dias sem descanso. Segundo: olhar o celular e tomar café forte assim que abre os olhos. Terceiro: cortar cada vez mais calorias, colocando o metabolismo em modo de defesa.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-qua-03-reel-cortisol-habitos/slide-03.png",
+      "narration": "O que realmente destrava após os quarenta é sinalizar segurança para o corpo: quinze minutos de sol pela manhã sem celular, treino de força leve, caminhada anti-cortisol e respiração quatro, sete, oito.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-qua-03-reel-cortisol-habitos/slide-04.png",
+      "narration": "Quer descobrir se o cortisol está travando o seu metabolismo hoje? Comente REINICIAR aqui embaixo que eu te envio o nosso diagnóstico hormonal gratuito no Direct!",
+      "pauseAfterSec": 0.5
+    }
+  ]
+}

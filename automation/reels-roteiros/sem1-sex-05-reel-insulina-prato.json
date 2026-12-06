@@ -1,0 +1,27 @@
+{
+  "output": "automation/reels-prontos/sem1-sex-05-reel-insulina-prato.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-sex-05-reel-insulina-prato/slide-01.png",
+      "narration": "Você sente aquele sono pesado depois do almoço e uma vontade enorme de doce às três da tarde?",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-sex-05-reel-insulina-prato/slide-02.png",
+      "narration": "Depois dos quarenta, quando o carboidrato entra sozinho no estômago vazio, a glicose dispara rápido e cai logo em seguida — roubando a sua disposição no meio do dia.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-sex-05-reel-insulina-prato/slide-03.png",
+      "narration": "O segredo não é cortar tudo o que você gosta, mas mudar a ordem no prato: primeiro a salada com fibras, depois proteína com gordura boa e, por último, o carboidrato.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-sex-05-reel-insulina-prato/slide-04.png",
+      "narration": "Quer descobrir em noventa segundos se a insulina está drenando a sua energia? Comente REINICIAR aqui embaixo que eu te envio o link do quiz gratuito no Direct!",
+      "pauseAfterSec": 0.5
+    }
+  ]
+}

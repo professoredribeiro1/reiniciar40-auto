@@ -1,0 +1,27 @@
+{
+  "output": "automation/reels-prontos/sem1-dom-07-reel-protocolo-7dias.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-dom-07-reel-protocolo-7dias/slide-01.png",
+      "narration": "Antes de começar mais uma segunda-feira prometendo uma dieta impossível, conheça como reiniciar o seu sono, a leveza e a disposição em quinze minutos por dia.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-dom-07-reel-protocolo-7dias/slide-02.png",
+      "narration": "O Protocolo Reiniciar Quarenta Mais une três pilares feitos para a fisiologia feminina: cardápio anti-inflamatório de sete dias, movimento regenerativo em casa sem academia e rotinas circadianas de sono e luz solar.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-dom-07-reel-protocolo-7dias/slide-03.png",
+      "narration": "E você não recebe um PDF esquecido no e-mail: você acessa uma plataforma interativa direto no navegador do celular, com filtro de alimentos em um clique e cronograma diário passo a passo.",
+      "pauseAfterSec": 0.35
+    },
+    {
+      "image": "marketing/gerados-automaticos/sem1-dom-07-reel-protocolo-7dias/slide-04.png",
+      "narration": "Quer começar descobrindo qual hormônio priorizar nesta semana? Comente REINICIAR aqui embaixo que eu te envio o nosso quiz gratuito de noventa segundos no Direct!",
+      "pauseAfterSec": 0.5
+    }
+  ]
+}

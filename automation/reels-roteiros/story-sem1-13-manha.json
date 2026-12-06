@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-13-manha.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "NOVA SEMANA 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-dom-07-reel-protocolo-7dias/slide-02.png",
+      "narration": "Antes de prometer mais uma dieta radical para esta segunda-feira, descubra em noventa segundos qual dos três hormônios precisa de atenção primeiro! Responda REINICIAR neste Story e receba o quiz gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

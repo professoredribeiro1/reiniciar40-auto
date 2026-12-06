@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-10-manha.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "ALIMENTACAO HORMONAL  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-03.png",
+      "narration": "Segredo de ouro na cozinha: combine sempre a cúrcuma com uma pitada de pimenta do reino e azeite para multiplicar a absorção anti-inflamatória. Responda REINICIAR aqui que eu te mando o nosso quiz gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

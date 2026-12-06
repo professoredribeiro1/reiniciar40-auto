@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-11-manha.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "ENERGIA A TARDE  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-sex-05-reel-insulina-prato/slide-03.png",
+      "narration": "No almoço de hoje, faça este teste: comece pela salada, depois proteína e deixe o carboidrato por último para evitar o sono pesado às três da tarde! Responda REINICIAR aqui para receber o quiz gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

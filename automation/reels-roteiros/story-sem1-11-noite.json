@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-11-noite.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "REEL NOVO NO FEED  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-sex-05-reel-insulina-prato/slide-01.png",
+      "narration": "Acabou de sair no feed a regra dos três passos no prato que acaba com a vontade incontrolável de doce à tarde! Responda REINICIAR neste Story que eu te envio o link do diagnóstico hormonal gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

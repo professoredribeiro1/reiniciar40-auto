@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-07-manha.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "SONO & HORMONIOS 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-seg-01-reel-3h-progesterona/slide-01.png",
+      "narration": "Bom dia! Se você acordou de madrugada com a mente acelerada hoje, saiba que isso tem uma causa hormonal clara depois dos quarenta. Responda REINICIAR aqui neste Story que eu te mando o nosso quiz gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

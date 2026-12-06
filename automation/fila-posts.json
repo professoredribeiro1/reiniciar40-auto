@@ -1,9 +1,133 @@
 [
   {
-    "id": "post-01-3-hormonios-40mais",
-    "scheduledDate": "2026-12-06T18:30:00-03:00",
+    "id": "story-sem1-07-manha",
+    "scheduledDate": "2026-12-07T09:00:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-07-manha.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-07-manha/video-01.mp4"
+    ]
+  },
+  {
+    "id": "sem1-seg-01-reel-3h-progesterona",
+    "scheduledDate": "2026-12-07T18:30:00-03:00",
+    "type": "reel",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "handle": "@protocoloreiniciar40mais",
+    "caption": "Você acorda às 3h da manhã com o coração acelerado e a mente rodando sem parar — mesmo tendo ido dormir exausta?\n\nIsso tem nome na fisiologia feminina 40+: queda da progesterona. Ela é o \"freio calmante\" natural do corpo e começa a cair anos antes da menopausa, deixando o sistema nervoso em alerta até de madrugada.\n\nNão é frescura nem falta de esforço. Com 3 ajustes simples à noite, muitas mulheres já sentem diferença real no sono na primeira semana.\n\n✨ Quer descobrir em 90 segundos se a Progesterona, o Cortisol ou a Insulina está drenando sua energia hoje? Comente REINICIAR aqui embaixo que eu te envio o Quiz Gratuito no Direct!\n\n#sono40mais #progesterona #perimenopausa #mulheres40mais #equilibriohormonal #insonia #protocoloreiniciar40mais",
+    "slides": [
+      {
+        "layout": "cover",
+        "theme": "dark",
+        "badge": "Sono & Hormônios 40+",
+        "title": "Acorda às 3h da manhã com a mente acelerada?",
+        "highlight": "3h da manhã",
+        "photo": "web/mulher40mais/images/img_2.jpg",
+        "photoCaption": "Quando o sono quebra de madrugada após os 40, o corpo está enviando um sinal claro.",
+        "subtitle": "Conheça o hormônio calmante que começa a cair anos antes da menopausa.",
+        "ctaPill": "Assista até o final"
+      },
+      {
+        "layout": "hormone",
+        "theme": "rose",
+        "badge": "O Freio Calmante Natural",
+        "number": "01",
+        "title": "A queda silenciosa da Progesterona",
+        "highlight": "Progesterona",
+        "kicker": "O QUE MUDA DEPOIS DOS 40",
+        "body": "A progesterona acalma o sistema nervoso e sustenta o sono profundo. Quando ela cai antes do estrogênio, o cérebro entra em estado de alerta bem no meio da madrugada.",
+        "symptoms": [
+          "Despertar às 2h–3h",
+          "Ansiedade súbita",
+          "Inchaço ao acordar"
+        ]
+      },
+      {
+        "layout": "list",
+        "theme": "cream",
+        "badge": "3 Ajustes Para Hoje à Noite",
+        "title": "Como devolver o sono reparador",
+        "highlight": "sono reparador",
+        "items": [
+          {
+            "num": "01",
+            "tag": "HORA DE OURO",
+            "title": "Desconecte telas 60 min antes",
+            "text": "A luz azul bloqueia a melatonina e engana o cérebro dizendo que ainda é meio-dia."
+          },
+          {
+            "num": "02",
+            "tag": "AMBIENTE & CHÁ",
+            "title": "Quarto escuro + chá calmante",
+            "text": "Camomila ou melissa após 20h, sem cafeína depois das 14h e quarto fresco (18–22°C)."
+          },
+          {
+            "num": "03",
+            "tag": "NUTRIÇÃO",
+            "title": "Magnésio & Vitamina B6 no prato",
+            "text": "Espinafre, abacate e sementes fornecem matéria-prima para a síntese natural."
+          }
+        ]
+      },
+      {
+        "layout": "cta",
+        "theme": "dark",
+        "badge": "Diagnóstico Gratuito · 90s",
+        "title": "Descubra qual hormônio está travando seu sono hoje.",
+        "highlight": "travando seu sono",
+        "subtitle": "Responda 7 perguntas rápidas e receba seu foco prioritário de 7 dias no celular.",
+        "keywordLabel": "Comente a palavra abaixo",
+        "keyword": "REINICIAR",
+        "keywordDesc": "que eu te envio o link do Quiz Hormonal Gratuito direto no seu Direct",
+        "bullets": [
+          "100% gratuito e sem cadastro",
+          "Leva apenas 90 segundos no celular"
+        ]
+      }
+    ],
+    "files": [
+      "automation/reels-prontos/sem1-seg-01-reel-3h-progesterona.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-seg-01-reel-3h-progesterona/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-07-noite",
+    "scheduledDate": "2026-12-07T20:15:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-07-noite.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-07-noite/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-08-manha",
+    "scheduledDate": "2026-12-08T09:00:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-08-manha.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-08-manha/video-01.mp4"
+    ]
+  },
+  {
+    "id": "sem1-ter-02-carrossel-3-hormonios",
+    "scheduledDate": "2026-12-08T18:30:00-03:00",
     "type": "carousel",
-    "status": "draft",
+    "status": "pending",
     "manychatTrigger": "REINICIAR",
     "handle": "@protocoloreiniciar40mais",
     "caption": "Você dorme 7 ou 8 horas, tenta comer direito e mesmo assim sente que acordou com a bateria em 20%?\n\nEssa sensação não é \"coisa da sua cabeça\" — e muito menos falta de esforço. Depois dos 40, a combinação entre queda da progesterona, cortisol elevado e resistência à insulina muda completamente a forma como o seu corpo responde à alimentação e ao descanso.\n\n📌 Salve este carrossel para consultar sempre que achar que o problema é falta de força de vontade.\n\n✨ Quer descobrir em 90 segundos qual desses desequilíbrios está mais ativo em você hoje? Comente REINICIAR aqui embaixo que eu te envio o link do nosso Quiz Gratuito direto no seu Direct!\n\n#mulheres40mais #equilibriohormonal #saudefeminina #perimenopausa #sono #energia #protocoloreiniciar40mais",
@@ -16,7 +140,7 @@
         "highlight": "exausta e inchada",
         "photo": "web/mulher40mais/images/img_1.jpg",
         "photoCaption": "Quando o corpo muda as regras, não é força de vontade que falta — é direção.",
-        "subtitle": "Entenda os 3 hormônios silenciosos que explicam o cansaço que nenhuma dieta isolada resolve.",
+        "subtitle": "Entenda os 3 hormônios silenciosos que nenhuma dieta isolada resolve.",
         "ctaPill": "Arraste para entender"
       },
       {
@@ -39,7 +163,7 @@
             "text": "Alimentação anti-inflamatória, movimento leve que preserva massa magra e rituais noturnos que devolvem o sono reparador."
           }
         ],
-        "note": "Não é falta de disciplina. É apenas a biologia pedindo o mapa certo para essa nova fase."
+        "note": "Não é falta de disciplina. É a biologia pedindo o mapa certo para essa nova fase."
       },
       {
         "layout": "hormone",
@@ -55,7 +179,7 @@
           "Ansiedade súbita",
           "Inchaço persistente"
         ],
-        "tip": "Priorize rotina noturna sem telas 1h antes de deitar e alimentos ricos em magnésio e vitamina B6."
+        "tip": "Priorize rotina noturna sem telas 1h antes de deitar e alimentos ricos em magnésio e B6."
       },
       {
         "layout": "hormone",
@@ -71,7 +195,7 @@
           "Tensão constante",
           "Barriga inflamada"
         ],
-        "tip": "Micro-pausas de respiração 4-7-8, luz solar nos primeiros 15 minutos da manhã e caminhadas leves."
+        "tip": "Respiração 4-7-8, luz solar nos primeiros 15 minutos da manhã e caminhadas leves."
       },
       {
         "layout": "hormone",
@@ -105,6 +229,651 @@
           "Direto no seu Direct assim que comentar REINICIAR"
         ]
       }
+    ],
+    "files": [
+      "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-01.png",
+      "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-02.png",
+      "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-03.png",
+      "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-04.png",
+      "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-05.png",
+      "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-06.png"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-ter-02-carrossel-3-hormonios/item-01.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-ter-02-carrossel-3-hormonios/item-02.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-ter-02-carrossel-3-hormonios/item-03.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-ter-02-carrossel-3-hormonios/item-04.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-ter-02-carrossel-3-hormonios/item-05.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-ter-02-carrossel-3-hormonios/item-06.jpg"
+    ]
+  },
+  {
+    "id": "story-sem1-08-noite",
+    "scheduledDate": "2026-12-08T20:15:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-08-noite.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-08-noite/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-09-manha",
+    "scheduledDate": "2026-12-09T09:00:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-09-manha.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-09-manha/video-01.mp4"
+    ]
+  },
+  {
+    "id": "sem1-qua-03-reel-cortisol-habitos",
+    "scheduledDate": "2026-12-09T18:30:00-03:00",
+    "type": "reel",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "handle": "@protocoloreiniciar40mais",
+    "caption": "Você faz tudo \"certinho\" — corta comida, corre até perder o fôlego, toma café para aguentar o dia — e a barriga continua inflamada?\n\nO problema pode não ser falta de esforço, e sim excesso de estresse biológico. Depois dos 40, esses 3 hábitos considerados \"saudáveis\" disparam o cortisol e colocam seu metabolismo em modo de defesa.\n\n📌 Salve este Reel e mande para uma amiga 40+ que vive cansada tentando fazer dieta restritiva!\n\n✨ Comente REINICIAR aqui embaixo para fazer o Quiz Gratuito de 90s e descobrir se o Cortisol está travando seu metabolismo hoje!\n\n#cortisol #gorduraabdominal #metabolismo40mais #saudefeminina #mulheres40mais #vidasaudavel #protocoloreiniciar40mais",
+    "slides": [
+      {
+        "layout": "cover",
+        "theme": "dark",
+        "badge": "Alerta Metabólico 40+",
+        "title": "3 hábitos \"saudáveis\" que disparam o Cortisol aos 40+",
+        "highlight": "disparam o Cortisol",
+        "photo": "web/mulher40mais/images/img_5.jpg",
+        "photoCaption": "Após os 40, intensidade extrema sem recuperação gera o efeito oposto.",
+        "subtitle": "Entenda por que fazer mais força às vezes trava ainda mais a barriga.",
+        "ctaPill": "Veja os 3 hábitos"
+      },
+      {
+        "layout": "list",
+        "theme": "cream",
+        "badge": "Os 3 Erros Mais Comuns",
+        "title": "O que coloca o corpo em modo de defesa",
+        "highlight": "modo de defesa",
+        "items": [
+          {
+            "num": "01",
+            "tag": "EXCESSO DE CARDIO",
+            "title": "Treinos exaustivos todo dia",
+            "text": "HIIT ou corridas longas sem descanso elevam o cortisol, consomem músculo e estocam gordura visceral."
+          },
+          {
+            "num": "02",
+            "tag": "MANHÃ ACELERADA",
+            "title": "Celular + café forte ao abrir os olhos",
+            "text": "Dispara adrenalina em cima do pico natural de cortisol matinal — gerando ansiedade e queda à tarde."
+          },
+          {
+            "num": "03",
+            "tag": "RESTRIÇÃO SEVERA",
+            "title": "Comer cada vez menos calorias",
+            "text": "O cérebro interpreta escassez, desacelera a tireoide e bloqueia a queima natural."
+          }
+        ]
+      },
+      {
+        "layout": "contrast",
+        "theme": "rose",
+        "badge": "A Virada Inteligente",
+        "title": "O que realmente destrava após os 40",
+        "highlight": "destrava após os 40",
+        "cards": [
+          {
+            "tone": "good",
+            "tag": "MANHÃ REGULADA",
+            "heading": "15 min de sol + 30 min sem celular",
+            "text": "Calibra o relógio biológico, regula o cortisol da disposição e prepara a melatonina da noite."
+          },
+          {
+            "tone": "good",
+            "tag": "MOVIMENTO CERTO",
+            "heading": "Força leve + caminhada anti-cortisol",
+            "text": "Preserva massa muscular (sua usina metabólica) e desarma o estresse com respiração 4-7-8."
+          }
+        ]
+      },
+      {
+        "layout": "cta",
+        "theme": "dark",
+        "badge": "Diagnóstico Gratuito · 90s",
+        "title": "Seu metabolismo está em modo de defesa hoje?",
+        "highlight": "modo de defesa",
+        "subtitle": "Descubra seu perfil hormonal dominante em 90 segundos gratuitamente.",
+        "keywordLabel": "Comente a palavra abaixo",
+        "keyword": "REINICIAR",
+        "keywordDesc": "para receber o link do Diagnóstico Hormonal 40+ direto no seu Direct",
+        "bullets": [
+          "7 perguntas rápidas · sem instalar nada",
+          "Foco prático para os próximos 7 dias"
+        ]
+      }
+    ],
+    "files": [
+      "automation/reels-prontos/sem1-qua-03-reel-cortisol-habitos.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qua-03-reel-cortisol-habitos/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-09-noite",
+    "scheduledDate": "2026-12-09T20:15:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-09-noite.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-09-noite/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-10-manha",
+    "scheduledDate": "2026-12-10T09:00:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-10-manha.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-10-manha/video-01.mp4"
+    ]
+  },
+  {
+    "id": "sem1-qui-04-carrossel-5-alimentos",
+    "scheduledDate": "2026-12-10T18:30:00-03:00",
+    "type": "carousel",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "handle": "@protocoloreiniciar40mais",
+    "caption": "Você não precisa de suplementos caríssimos nem ingredientes impossíveis para nutrir seus hormônios depois dos 40.\n\nEsses 5 alimentos simples de supermercado atuam direto no estrogênio saudável, na tireoide, no detox hepático e na desinflamação natural.\n\n📌 Salve este carrossel para levar na próxima ida ao mercado!\n\n✨ Quer saber qual desses pilares precisa de atenção primeiro no seu caso? Comente REINICIAR aqui embaixo que eu te mando o nosso Quiz Gratuito de 90s no Direct!\n\n#alimentacaohormonal #saudefeminina40mais #antiinflamatorio #nutricaofuncional #mulheres40mais #cardapio #protocoloreiniciar40mais",
+    "slides": [
+      {
+        "layout": "cover",
+        "theme": "dark",
+        "badge": "Lista de Mercado 40+",
+        "title": "5 alimentos aliados dos hormônios femininos depois dos 40",
+        "highlight": "hormônios femininos",
+        "photo": "web/mulher40mais/images/img_3.jpg",
+        "photoCaption": "Comida de verdade como informação biológica para energia, sono e leveza.",
+        "subtitle": "Simples, acessíveis e fáceis de incluir ainda hoje no seu prato.",
+        "ctaPill": "Salve e arraste"
+      },
+      {
+        "layout": "list",
+        "theme": "cream",
+        "badge": "Aliados 01 & 02",
+        "title": "Estrogênio saudável e Tireoide ativa",
+        "highlight": "Tireoide ativa",
+        "items": [
+          {
+            "photo": "web/assets/foods/01_linhaca.jpg",
+            "tag": "01 · ESTROGÊNIO SAUDÁVEL",
+            "title": "Linhaça Dourada Triturada",
+            "text": "1 colher/dia. Rica em lignanas (fitoestrógenos suaves) e ômega-3 anti-inflamatório. Moa ou guarde na geladeira."
+          },
+          {
+            "photo": "web/assets/foods/08_castanha.jpg",
+            "tag": "02 · TIREOIDE (T4 → T3)",
+            "title": "Castanha-do-Pará",
+            "text": "Exatamente 1 a 2 unidades/dia. Maior fonte natural de selênio, mineral essencial para ativar o metabolismo."
+          }
+        ],
+        "tip": "Nunca ultrapasse 3 castanhas-do-pará por dia para manter o selênio na medida ideal."
+      },
+      {
+        "layout": "list",
+        "theme": "rose",
+        "badge": "Aliados 03 & 04",
+        "title": "Detox hepático e Ação anti-inflamatória",
+        "highlight": "anti-inflamatória",
+        "items": [
+          {
+            "photo": "web/assets/foods/03_brocolis.jpg",
+            "tag": "03 · DETOX DE ESTROGÊNIO",
+            "title": "Brócolis e Couve no Vapor",
+            "text": "4 a 5x/semana. Contêm sulforafano e DIM, que ajudam o fígado a eliminar estrogênio oxidado e reduzir inchaço."
+          },
+          {
+            "photo": "web/assets/foods/05_curcuma.jpg",
+            "tag": "04 · ANTI-INFLAMATÓRIO NATURAL",
+            "title": "Cúrcuma (Açafrão-da-Terra)",
+            "text": "1 colher de chá/dia. Alivia dores articulares e protege o fígado com potente ação antioxidante."
+          }
+        ],
+        "tip": "Segredo de ouro: combine sempre a cúrcuma com pimenta-do-reino e azeite (aumenta a absorção em até 2000%)."
+      },
+      {
+        "layout": "list",
+        "theme": "cream",
+        "badge": "Aliado 05 · Precursor Hormonal",
+        "title": "O alimento que você não deveria temer",
+        "highlight": "não deveria temer",
+        "items": [
+          {
+            "photo": "web/assets/foods/04_ovos.jpg",
+            "tag": "05 · MATÉRIA-PRIMA HORMONAL",
+            "title": "Ovos Inteiros (com a gema!)",
+            "text": "2 ovos/dia. A gema fornece colesterol saudável — base indispensável para o corpo fabricar estrogênio e progesterona — além de colina para foco mental."
+          },
+          {
+            "photo": "web/assets/foods/10_abacate.jpg",
+            "tag": "BÔNUS · MAGNÉSIO & CORTISOL",
+            "title": "Abacate com Limão",
+            "text": "1/4 a 1/2 unidade/dia. Gorduras boas e magnésio que modulam picos de cortisol e garantem saciedade."
+          }
+        ]
+      },
+      {
+        "layout": "showcase",
+        "theme": "rose",
+        "badge": "No Protocolo Reiniciar 40+",
+        "title": "Os 12 alimentos com filtro em 1 clique no celular",
+        "highlight": "filtro em 1 clique",
+        "photo": "web/mulher40mais/images/mockup_webapp_real.webp",
+        "bullets": [
+          "Filtre no supermercado por objetivo: Sono, Estrogênio, Tireoide ou Anti-inflamatório",
+          "Cardápio Anti-Inflamatório de 7 dias já montado refeição por refeição"
+        ]
+      },
+      {
+        "layout": "cta",
+        "theme": "dark",
+        "badge": "Quiz Gratuito · 90 Segundos",
+        "title": "Descubra qual eixo hormonal priorizar no seu prato.",
+        "highlight": "priorizar no seu prato.",
+        "subtitle": "Responda 7 perguntas rápidas e receba seu diagnóstico gratuito agora.",
+        "keywordLabel": "Comente a palavra abaixo",
+        "keyword": "REINICIAR",
+        "keywordDesc": "que eu te envio o link do Diagnóstico Hormonal 40+ direto no seu Direct",
+        "bullets": [
+          "Gratuito e sem precisar baixar aplicativo",
+          "Plano prático de 7 dias direcionado ao seu perfil"
+        ]
+      }
+    ],
+    "files": [
+      "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-01.png",
+      "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-02.png",
+      "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-03.png",
+      "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-04.png",
+      "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-05.png",
+      "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-06.png"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qui-04-carrossel-5-alimentos/item-01.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qui-04-carrossel-5-alimentos/item-02.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qui-04-carrossel-5-alimentos/item-03.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qui-04-carrossel-5-alimentos/item-04.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qui-04-carrossel-5-alimentos/item-05.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qui-04-carrossel-5-alimentos/item-06.jpg"
+    ]
+  },
+  {
+    "id": "story-sem1-10-noite",
+    "scheduledDate": "2026-12-10T20:15:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-10-noite.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-10-noite/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-11-manha",
+    "scheduledDate": "2026-12-11T09:00:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-11-manha.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-11-manha/video-01.mp4"
+    ]
+  },
+  {
+    "id": "sem1-sex-05-reel-insulina-prato",
+    "scheduledDate": "2026-12-11T18:30:00-03:00",
+    "type": "reel",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "handle": "@protocoloreiniciar40mais",
+    "caption": "Bate aquele sono pesado logo depois do almoço — e às 15h uma vontade quase incontrolável de comer doce ou pão?\n\nA solução mais simples não é cortar tudo o que você gosta: é mudar a ORDEM do que entra primeiro no seu prato! Só esse ajuste reduz drasticamente o pico de insulina e devolve sua disposição da tarde.\n\n📌 Teste no almoço de hoje e depois me conta aqui nos comentários!\n\n✨ Comente REINICIAR para receber nosso Diagnóstico Hormonal Gratuito de 90 segundos no Direct!\n\n#insulina #vontadededoce #energia #metabolismo #mulheres40mais #alimentacaointeligente #protocoloreiniciar40mais",
+    "slides": [
+      {
+        "layout": "cover",
+        "theme": "dark",
+        "badge": "Insulina & Energia 40+",
+        "title": "A ordem no prato que acaba com o sono pós-almoço e a vontade de doce às 15h",
+        "highlight": "vontade de doce às 15h",
+        "photo": "web/mulher40mais/images/img_2.jpg",
+        "photoCaption": "Sem cortar carboidrato: apenas respeitando como a glicose funciona após os 40.",
+        "subtitle": "Um ajuste de 1 minuto já muda sua disposição no meio da tarde.",
+        "ctaPill": "Veja a ordem exata"
+      },
+      {
+        "layout": "hormone",
+        "theme": "cream",
+        "badge": "Por que dá sono às 15h?",
+        "number": "03",
+        "title": "O efeito montanha-russa da Insulina",
+        "highlight": "Insulina",
+        "kicker": "FISIOLOGIA PÓS-40",
+        "body": "Quando o carboidrato entra sozinho no estômago vazio, a glicose dispara rápido e cai logo depois. Resultado: cansaço súbito, névoa mental e desejo urgente por açúcar.",
+        "symptoms": [
+          "Sono pós-almoço",
+          "Vontade de doce à tarde",
+          "Cintura mais pesada"
+        ]
+      },
+      {
+        "layout": "list",
+        "theme": "rose",
+        "badge": "A Regra dos 3 Passos no Almoço",
+        "title": "A ordem inteligente que estabiliza a glicemia",
+        "highlight": "estabiliza a glicemia",
+        "items": [
+          {
+            "num": "1º",
+            "tag": "REDE DE FIBRAS",
+            "title": "Comece sempre pela salada/vegetais",
+            "text": "As fibras criam uma barreira natural no intestino que desacelera a absorção do açúcar."
+          },
+          {
+            "num": "2º",
+            "tag": "SACIEDADE REAL",
+            "title": "Proteína + gordura boa",
+            "text": "Frango, peixe, ovos ou leguminosas com azeite extra virgem sustentam sua energia."
+          },
+          {
+            "num": "3º",
+            "tag": "SEM PICOS",
+            "title": "Carboidrato por último",
+            "text": "Arroz integral, batata-doce ou quinoa por último evitam a queda brusca de disposição."
+          }
+        ]
+      },
+      {
+        "layout": "cta",
+        "theme": "dark",
+        "badge": "Quiz Gratuito · 90 Segundos",
+        "title": "A Insulina está drenando sua energia à tarde?",
+        "highlight": "drenando sua energia",
+        "subtitle": "Faça o teste gratuito e descubra qual dos 3 hormônios merece foco primeiro.",
+        "keywordLabel": "Comente a palavra abaixo",
+        "keyword": "REINICIAR",
+        "keywordDesc": "que eu te envio o link do Diagnóstico Hormonal 40+ direto no seu Direct",
+        "bullets": [
+          "100% gratuito · resultado imediato",
+          "Sem cadastro e sem instalar nada"
+        ]
+      }
+    ],
+    "files": [
+      "automation/reels-prontos/sem1-sex-05-reel-insulina-prato.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sex-05-reel-insulina-prato/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-11-noite",
+    "scheduledDate": "2026-12-11T20:15:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-11-noite.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-11-noite/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-12-manha",
+    "scheduledDate": "2026-12-12T09:00:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-12-manha.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-12-manha/video-01.mp4"
+    ]
+  },
+  {
+    "id": "sem1-sab-06-carrossel-sabotadores",
+    "scheduledDate": "2026-12-12T10:30:00-03:00",
+    "type": "carousel",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "handle": "@protocoloreiniciar40mais",
+    "caption": "Às vezes você se esforça a semana inteira… mas 4 sabotadores silenciosos continuam bloqueando o seu sono e o seu metabolismo sem fazer barulho.\n\nO #01 (a taça de vinho de noite) e o #03 (pote plástico no micro-ondas) surpreendem 9 em cada 10 mulheres 40+!\n\n💬 Qual desses 4 você ainda faz no dia a dia? Me conta o número aqui nos comentários! 👇\n\n✨ E se quiser descobrir seu perfil hormonal completo em 90 segundos, comente REINICIAR que eu te mando o Quiz Gratuito no Direct!\n\n#saudehormonal #mulheres40mais #sono #detoxhormonal #habitos #bemestarfeminino #protocoloreiniciar40mais",
+    "slides": [
+      {
+        "layout": "cover",
+        "theme": "dark",
+        "badge": "Alerta Silencioso 40+",
+        "title": "4 sabotadores silenciosos que inflamam seus hormônios depois dos 40",
+        "highlight": "sabotadores silenciosos",
+        "photo": "web/mulher40mais/images/img_1.jpg",
+        "photoCaption": "Pequenos hábitos invisíveis podem anular o esforço da semana inteira.",
+        "subtitle": "O item #01 e o #03 surpreendem quase todas as mulheres.",
+        "ctaPill": "Descubra os 4"
+      },
+      {
+        "layout": "hormone",
+        "theme": "rose",
+        "badge": "Sabotador 01 · Álcool Noturno",
+        "number": "01",
+        "title": "A taça de vinho que rouba seu sono profundo",
+        "highlight": "rouba seu sono",
+        "kicker": "O EFEITO NO FÍGADO APÓS OS 40",
+        "body": "O fígado prioriza metabolizar o álcool e pausa o detox do estrogênio. Resultado: mesmo uma única taça à noite fragmenta o sono REM, aumenta calorões e gera inchaço no dia seguinte.",
+        "tip": "Troque em dias de semana por água com gás, limão e alecrim ou chá gelado botânico."
+      },
+      {
+        "layout": "hormone",
+        "theme": "cream",
+        "badge": "Sabotador 02 · Açúcar Escondido",
+        "number": "02",
+        "title": "Pão branco, sucos e biscoitos \"fit\"",
+        "highlight": "biscoitos \"fit\"",
+        "kicker": "PICOS DE INSULINA OCULTOS",
+        "body": "Farinhas refinadas e sucos sem fibra elevam a glicemia em minutos, alimentam a inflamação silenciosa e travam a queima natural de gordura abdominal.",
+        "tip": "Prefira frutas inteiras com casca, aveia em flocos e carboidratos combinados com proteína."
+      },
+      {
+        "layout": "hormone",
+        "theme": "rose",
+        "badge": "Sabotador 03 · Disruptores Químicos",
+        "number": "03",
+        "title": "Aquecer comida em pote de plástico",
+        "highlight": "pote de plástico",
+        "kicker": "XENOESTRÓGENOS NO DIA A DIA",
+        "body": "O calor libera compostos como BPA e ftalatos que imitam o estrogênio no organismo, sobrecarregando receptores hormonais sensíveis depois dos 40.",
+        "tip": "Troque recipientes plásticos por vidro na hora de aquecer e prefira garrafa de inox ou vidro."
+      },
+      {
+        "layout": "hormone",
+        "theme": "cream",
+        "badge": "Sabotador 04 · Privação de Sono",
+        "number": "04",
+        "title": "Dormir menos de 7h achando que \"dá conta\"",
+        "highlight": "menos de 7h",
+        "kicker": "FAXINA BIOQUÍMICA NOTURNA",
+        "body": "Uma única noite mal dormida dispara a grelina (fome por doce no dia seguinte), derruba a saciedade e bloqueia a restauração natural do metabolismo.",
+        "tip": "Sono não é perda de tempo: é a base nº 1 para equilibrar qualquer hormônio feminino."
+      },
+      {
+        "layout": "cta",
+        "theme": "dark",
+        "badge": "Diagnóstico Gratuito · 90s",
+        "title": "Descubra qual eixo hormonal precisa de alívio primeiro.",
+        "highlight": "alívio primeiro.",
+        "subtitle": "Responda 7 perguntas rápidas e receba seu mapa personalizado agora.",
+        "keywordLabel": "Comente a palavra abaixo",
+        "keyword": "REINICIAR",
+        "keywordDesc": "que eu te envio o link do Quiz Hormonal Gratuito direto no seu Direct",
+        "bullets": [
+          "Resultado na hora · 100% gratuito",
+          "Baseado nos 3 pilares do Protocolo Reiniciar 40+"
+        ]
+      }
+    ],
+    "files": [
+      "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-01.png",
+      "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-02.png",
+      "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-03.png",
+      "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-04.png",
+      "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-05.png",
+      "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-06.png"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sab-06-carrossel-sabotadores/item-01.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sab-06-carrossel-sabotadores/item-02.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sab-06-carrossel-sabotadores/item-03.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sab-06-carrossel-sabotadores/item-04.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sab-06-carrossel-sabotadores/item-05.jpg",
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sab-06-carrossel-sabotadores/item-06.jpg"
+    ]
+  },
+  {
+    "id": "story-sem1-12-noite",
+    "scheduledDate": "2026-12-12T20:15:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-12-noite.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-12-noite/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-13-manha",
+    "scheduledDate": "2026-12-13T09:00:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-13-manha.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-13-manha/video-01.mp4"
+    ]
+  },
+  {
+    "id": "sem1-dom-07-reel-protocolo-7dias",
+    "scheduledDate": "2026-12-13T19:00:00-03:00",
+    "type": "reel",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "handle": "@protocoloreiniciar40mais",
+    "caption": "Antes de prometer mais uma dieta impossível nesta segunda-feira… conheça um caminho feito sob medida para a fisiologia feminina depois dos 40.\n\nO Protocolo Reiniciar 40+ reúne Alimentação Hormonal, Movimento Regenerativo (10 a 20 min, sem academia) e Rotinas Circadianas dentro de uma plataforma interativa que funciona direto no seu celular — sem ocupar memória!\n\n✨ Quer começar descobrindo qual dos 3 hormônios está travando sua energia hoje? Comente REINICIAR aqui embaixo que eu te envio o link do nosso Quiz Gratuito de 90s no Direct!\n\n#protocoloreiniciar40mais #mulheres40mais #equilibriohormonal #vidanova #sono #energia #saudefeminina",
+    "slides": [
+      {
+        "layout": "cover",
+        "theme": "dark",
+        "badge": "Comece a Semana Diferente",
+        "title": "Como reiniciar sono, leveza e disposição em 15 minutos por dia",
+        "highlight": "15 minutos por dia",
+        "photo": "web/mulher40mais/images/img_3.jpg",
+        "photoCaption": "Sem dietas radicais, sem academia obrigatória e com direção clara.",
+        "subtitle": "Conheça os 3 pilares do Protocolo Reiniciar 40+ por dentro.",
+        "ctaPill": "Veja como funciona"
+      },
+      {
+        "layout": "list",
+        "theme": "cream",
+        "badge": "Os 3 Pilares em Sincronia",
+        "title": "Por que funciona quando dietas falham",
+        "highlight": "dietas falham",
+        "items": [
+          {
+            "num": "01",
+            "tag": "ALIMENTAÇÃO HORMONAL",
+            "title": "Cardápio Anti-Inflamatório de 7 Dias",
+            "text": "Os 12 alimentos aliados + combinações certas para desinchar e acabar com a queda de energia."
+          },
+          {
+            "num": "02",
+            "tag": "MOVIMENTO REGENERATIVO",
+            "title": "10 a 20 min sem precisar de academia",
+            "text": "Força leve e caminhada anti-cortisol para preservar massa magra e acelerar o metabolismo."
+          },
+          {
+            "num": "03",
+            "tag": "ROTINAS CIRCADIANAS",
+            "title": "Luz solar + Sono reparador",
+            "text": "Rituais simples que a maioria das leitoras sente no sono ainda na primeira semana."
+          }
+        ]
+      },
+      {
+        "layout": "showcase",
+        "theme": "dark",
+        "badge": "Tecnologia na Prática",
+        "title": "Você não compra um PDF. Você acessa uma plataforma.",
+        "highlight": "acessa uma plataforma.",
+        "photo": "web/mulher40mais/images/mockup_webapp_real.webp",
+        "bullets": [
+          "100% no navegador do celular (iPhone, Android ou PC)",
+          "Filtro interativo de alimentos por objetivo hormonal",
+          "Cronograma diário de 7 dias + Garantia blindada de 7 dias"
+        ]
+      },
+      {
+        "layout": "cta",
+        "theme": "dark",
+        "badge": "Comece Pelo Seu Diagnóstico",
+        "title": "Descubra em 90s qual pilar vai destravar sua semana.",
+        "highlight": "destravar sua semana.",
+        "subtitle": "Faça o Quiz Gratuito e veja seu perfil hormonal na hora.",
+        "keywordLabel": "Comente a palavra abaixo",
+        "keyword": "REINICIAR",
+        "keywordDesc": "que eu te mando o link do Quiz Hormonal 40+ direto no seu Direct",
+        "bullets": [
+          "100% gratuito · 7 perguntas rápidas",
+          "Direto no seu Direct em instantes"
+        ]
+      }
+    ],
+    "files": [
+      "automation/reels-prontos/sem1-dom-07-reel-protocolo-7dias.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/sem1-dom-07-reel-protocolo-7dias/video-01.mp4"
+    ]
+  },
+  {
+    "id": "story-sem1-13-noite",
+    "scheduledDate": "2026-12-13T20:15:00-03:00",
+    "type": "story",
+    "status": "pending",
+    "manychatTrigger": "REINICIAR",
+    "files": [
+      "automation/reels-prontos/story-sem1-13-noite.mp4"
+    ],
+    "hostedUrls": [
+      "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-13-noite/video-01.mp4"
     ]
   }
 ]

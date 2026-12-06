@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-08-noite.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "CARROSSEL NOVO NO FEED  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-ter-02-carrossel-3-hormonios/slide-02.png",
+      "narration": "O método que funcionava aos vinte e oito anos hoje trava o seu metabolismo. Confira o carrossel novo no feed e responda REINICIAR neste Story para receber o link do nosso quiz gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

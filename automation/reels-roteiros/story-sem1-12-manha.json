@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-12-manha.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "DETOX HORMONAL 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-sab-06-carrossel-sabotadores/slide-04.png",
+      "narration": "Um detalhe simples que protege seus hormônios todos os dias: troque potes plásticos por vidro na hora de aquecer a comida! Responda REINICIAR neste Story para receber nosso diagnóstico gratuito de noventa segundos!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

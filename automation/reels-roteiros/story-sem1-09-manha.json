@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-09-manha.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "RITUAL MATINAL 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-qua-03-reel-cortisol-habitos/slide-03.png",
+      "narration": "Antes de abrir o celular e tomar café forte, experimente quinze minutos de luz natural pela manhã: isso calibra seu cortisol e protege seu sono da noite. Responda REINICIAR aqui para receber o quiz hormonal gratuito no Direct!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

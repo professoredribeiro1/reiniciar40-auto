@@ -1,0 +1,14 @@
+{
+  "output": "automation/reels-prontos/story-sem1-10-noite.mp4",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "+4%",
+  "topBadge": "LISTA DE MERCADO 40+  |  @PROTOCOLOREINICIAR40MAIS",
+  "bottomCta": "RESPONDA REINICIAR AQUI -> RECEBA O QUIZ NO DIRECT",
+  "scenes": [
+    {
+      "image": "marketing/gerados-automaticos/sem1-qui-04-carrossel-5-alimentos/slide-01.png",
+      "narration": "Salve o carrossel de hoje com cinco alimentos simples de supermercado que nutrem estrogênio, tireoide e metabolismo! Quer saber qual eixo priorizar primeiro? Responda REINICIAR neste Story!",
+      "pauseAfterSec": 0.45
+    }
+  ]
+}

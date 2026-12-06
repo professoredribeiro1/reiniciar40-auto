@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-12-06T23:48:16.718Z",
+  "campaignName": "[R40+] FASE 1 · TESTE ABO · QUIZ vs VSL",
+  "pixelId": "1882575883121552",
+  "igUserId": "17841480710520322",
+  "targeting": {
+    "countries": [
+      "BR"
+    ],
+    "genders": [
+      2
+    ],
+    "ageMin": 40,
+    "ageMax": 58,
+    "locales": [
+      31
+    ]
+  },
+  "adSets": [
+    {
+      "id": "ADSET-01-QUIZ",
+      "name": "[FUNIL A · QUIZ] Aberto M 40-58 BR",
+      "destinationUrl": "https://protocoloreiniciar40plus.web.app/quiz?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+      "ads": [
+        {
+          "id": "AD-V01",
+          "name": "AD-V01 · Video 9:16 · Sono 3h (Quiz)",
+          "type": "video",
+          "file": "marketing/anuncios-fase1/AD-V01-sono-3h-quiz.mp4",
+          "thumbnail": "marketing/anuncios-fase1/frames/AD-V01-sono-3h-quiz/scene-01.png",
+          "destinationUrl": "https://protocoloreiniciar40plus.web.app/quiz?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+          "primaryText": "Depois dos 40, muitas mulheres continuam fazendo tudo \"certo\" — dormem cedo, tentam comer leve, evitam exageros — e mesmo assim acordam cansadas, inchadas ou despertam às 3h da manhã com a mente acelerada.\n\nNa maioria das vezes, não é falta de disciplina: é o desalinhamento silencioso entre Progesterona, Cortisol e Insulina.\n\nPreparamos um Diagnóstico Hormonal 40+ Gratuito que leva menos de 90 segundos e identifica qual desses 3 eixos está pedindo atenção primeiro — já com um plano prático de rotina para os próximos 7 dias.\n\n👇 Toque em Saiba mais para fazer seu diagnóstico gratuito agora.",
+          "headline": "Diagnóstico Hormonal 40+ Gratuito (90s)",
+          "description": "Descubra qual dos 3 eixos está drenando sua energia",
+          "callToAction": "LEARN_MORE",
+          "ctaLabelPt": "Saiba mais"
+        },
+        {
+          "id": "AD-V03",
+          "name": "AD-V03 · Video 9:16 · 3 Sinais + App (Quiz)",
+          "type": "video",
+          "file": "marketing/anuncios-fase1/AD-V03-3-sinais-app-quiz.mp4",
+          "thumbnail": "marketing/anuncios-fase1/frames/AD-V03-3-sinais-app-quiz/scene-01.png",
+          "destinationUrl": "https://protocoloreiniciar40plus.web.app/quiz?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+          "primaryText": "Depois dos 40, muitas mulheres continuam fazendo tudo \"certo\" — dormem cedo, tentam comer leve, evitam exageros — e mesmo assim acordam cansadas, inchadas ou despertam às 3h da manhã com a mente acelerada.\n\nNa maioria das vezes, não é falta de disciplina: é o desalinhamento silencioso entre Progesterona, Cortisol e Insulina.\n\nPreparamos um Diagnóstico Hormonal 40+ Gratuito que leva menos de 90 segundos e identifica qual desses 3 eixos está pedindo atenção primeiro — já com um plano prático de rotina para os próximos 7 dias.\n\n👇 Toque em Saiba mais para fazer seu diagnóstico gratuito agora.",
+          "headline": "Diagnóstico Hormonal 40+ Gratuito (90s)",
+          "description": "Descubra qual dos 3 eixos está drenando sua energia",
+          "callToAction": "LEARN_MORE",
+          "ctaLabelPt": "Saiba mais"
+        },
+        {
+          "id": "AD-E01",
+          "name": "AD-E01 · Estatico 4:5 · Checklist 3 Eixos (Quiz)",
+          "type": "image",
+          "file": "marketing/anuncios-fase1/AD-E01-quiz-3-eixos.jpg",
+          "destinationUrl": "https://protocoloreiniciar40plus.web.app/quiz?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+          "primaryText": "Depois dos 40, muitas mulheres continuam fazendo tudo \"certo\" — dormem cedo, tentam comer leve, evitam exageros — e mesmo assim acordam cansadas, inchadas ou despertam às 3h da manhã com a mente acelerada.\n\nNa maioria das vezes, não é falta de disciplina: é o desalinhamento silencioso entre Progesterona, Cortisol e Insulina.\n\nPreparamos um Diagnóstico Hormonal 40+ Gratuito que leva menos de 90 segundos e identifica qual desses 3 eixos está pedindo atenção primeiro — já com um plano prático de rotina para os próximos 7 dias.\n\n👇 Toque em Saiba mais para fazer seu diagnóstico gratuito agora.",
+          "headline": "Diagnóstico Hormonal 40+ Gratuito (90s)",
+          "description": "Descubra qual dos 3 eixos está drenando sua energia",
+          "callToAction": "LEARN_MORE",
+          "ctaLabelPt": "Saiba mais"
+        }
+      ]
+    },
+    {
+      "id": "ADSET-02-VSL",
+      "name": "[FUNIL B · VSL] Aberto M 40-58 BR",
+      "destinationUrl": "https://protocoloreiniciar40plus.web.app/vsl?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+      "ads": [
+        {
+          "id": "AD-V02",
+          "name": "AD-V02 · Video 9:16 · Cortisol Metabolismo (VSL)",
+          "type": "video",
+          "file": "marketing/anuncios-fase1/AD-V02-cortisol-metabolismo-vsl.mp4",
+          "thumbnail": "marketing/anuncios-fase1/frames/AD-V02-cortisol-metabolismo-vsl/scene-01.png",
+          "destinationUrl": "https://protocoloreiniciar40plus.web.app/vsl?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+          "primaryText": "Dietas restritivas depois dos 40 costumam gerar o efeito contrário: elevam o cortisol, pioram a qualidade do sono e aumentam a retenção.\n\nO Protocolo Reiniciar 40+ foi desenhado para a biologia real da mulher 40+: uma rotina guiada de 15 minutos por dia com cardápio anti-inflamatório de 7 dias, ritual circadiano do sono e movimentos regenerativos em casa — sem academia e sem passar fome.\n\n✨ Acesso ao Workbook + Web App completo a partir de R$ 8 (ou versão VIP completa por R$ 17).\n\n👇 Toque em Saiba mais para assistir à apresentação e conhecer o método por dentro.",
+          "headline": "Protocolo Reiniciar 40+ · Rotina Guiada",
+          "description": "Sono profundo, leveza e energia em 15 min/dia",
+          "callToAction": "LEARN_MORE",
+          "ctaLabelPt": "Saiba mais"
+        },
+        {
+          "id": "AD-E02",
+          "name": "AD-E02 · Estatico 4:5 · Erro Cafe Cortisol (VSL)",
+          "type": "image",
+          "file": "marketing/anuncios-fase1/AD-E02-erro-cafe-cortisol.jpg",
+          "destinationUrl": "https://protocoloreiniciar40plus.web.app/vsl?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+          "primaryText": "Dietas restritivas depois dos 40 costumam gerar o efeito contrário: elevam o cortisol, pioram a qualidade do sono e aumentam a retenção.\n\nO Protocolo Reiniciar 40+ foi desenhado para a biologia real da mulher 40+: uma rotina guiada de 15 minutos por dia com cardápio anti-inflamatório de 7 dias, ritual circadiano do sono e movimentos regenerativos em casa — sem academia e sem passar fome.\n\n✨ Acesso ao Workbook + Web App completo a partir de R$ 8 (ou versão VIP completa por R$ 17).\n\n👇 Toque em Saiba mais para assistir à apresentação e conhecer o método por dentro.",
+          "headline": "Protocolo Reiniciar 40+ · Rotina Guiada",
+          "description": "Sono profundo, leveza e energia em 15 min/dia",
+          "callToAction": "LEARN_MORE",
+          "ctaLabelPt": "Saiba mais"
+        },
+        {
+          "id": "AD-E03",
+          "name": "AD-E03 · Estatico 4:5 · Vitrine App R$17 (VSL)",
+          "type": "image",
+          "file": "marketing/anuncios-fase1/AD-E03-vitrine-app-r17.jpg",
+          "destinationUrl": "https://protocoloreiniciar40plus.web.app/vsl?utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_term={{adset.name}}",
+          "primaryText": "Se você busca uma rotina clara e prática para dormir melhor, desinchar e recuperar sua energia depois dos 40, o Protocolo Reiniciar 40+ está liberado na condição especial de lançamento:\n\n✅ Web App interativo + Workbook completo\n✅ Cardápio anti-inflamatório prático de 7 dias\n✅ Ritual noturno para noites de sono reparador\n✅ Movimentos regenerativos de 10–15 min em casa\n✅ Garantia incondicional de 7 dias\n\nTudo isso por R$ 17 no Plano VIP Completo (ou R$ 8 no Workbook básico), com acesso imediato no celular.\n\n👇 Toque em Comprar agora para liberar seu acesso hoje.",
+          "headline": "Libere seu acesso ao Protocolo 40+ (R$ 17)",
+          "description": "Acesso imediato no celular · Garantia 7 dias",
+          "callToAction": "SHOP_NOW",
+          "ctaLabelPt": "Comprar agora"
+        }
+      ]
+    }
+  ]
+}

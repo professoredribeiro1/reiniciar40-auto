@@ -37,6 +37,7 @@
         'https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', '1882575883121552');
         fbq('track', 'PageView');
+        fbq('track', 'ViewContent', { content_name: 'LP Mulheres2 Reiniciar 40+', content_category: 'Infoproduto' });
 
         // 2. Google Tag Manager
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -68,8 +69,8 @@
         var link = e.target.closest('a[href*="pay.kiwify.com.br"], a[href*="pay.cakto.com.br"], a[data-plan]');
         if (link) {
           loadAnalyticsAndPixels();
-          var isBasic = link.getAttribute('data-plan') === 'basico';
-          var planVal = isBasic ? 17.00 : 37.00;
+          var isBasic = link.getAttribute('data-plan') === 'basico' || (link.href && link.href.indexOf('pay.cakto.com.br') !== -1);
+          var planVal = isBasic ? 8.00 : 17.00;
           var planName = isBasic ? 'Protocolo Reiniciar 40+ (Plano Básico)' : 'Protocolo Reiniciar 40+ (Plano VIP Completo)';
           
           if (window.fbq) {

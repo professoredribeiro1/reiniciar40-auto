@@ -20,3 +20,8 @@ Thumbs.db
 Reiniciar 40+  Produto Principal.pdf
 web/assets/video/vsl1.mp4
 web/auto-media/
+marketing/anuncios-fase1/frames/
+marketing/anuncios-fase1/*.mp4
+marketing/anuncios-fase1/*.png
+marketing/anuncios-fase1/*.jpg
+marketing/anuncios-fase1/campanha-criada.json

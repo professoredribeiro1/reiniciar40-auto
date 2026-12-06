@@ -9,6 +9,9 @@
     "ig:preparar": "node automation/preparar-midias-nuvem.mjs",
     "ig:publicar": "node automation/publicar-instagram.mjs",
     "ig:responder": "node automation/responder-comentarios-reiniciar.mjs",
+    "ads:gerar": "node automation/gerar-anuncios-fase1.mjs",
+    "ads:dry-run": "node automation/criar-campanha-ads.mjs --dry-run",
+    "ads:criar": "node automation/criar-campanha-ads.mjs",
     "deploy:hosting": "npx firebase deploy --only hosting --project protocoloreiniciar40plus"
   },
   "dependencies": {

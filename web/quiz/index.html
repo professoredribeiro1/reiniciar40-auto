@@ -26,6 +26,7 @@
       (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '1882575883121552');
       fbq('track', 'PageView');
+      fbq('track', 'ViewContent', { content_name: 'Quiz Diagnostico Hormonal 40+', content_category: 'Infoproduto' });
       var ga = document.createElement('script');
       ga.async = true;
       ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-8ZL7H13DQW';
@@ -846,7 +847,33 @@
         .map((step, i) => `<div class="plan-item"><span class="plan-num">0${i + 1}</span><span>${step}</span></div>`)
         .join('');
 
-      document.getElementById('cta-lp').href = `/vsl?utm_source=instagram&utm_medium=quiz&utm_content=${winner}`;
+      const incomingParams = new URLSearchParams(window.location.search);
+      if (!incomingParams.get('utm_source')) incomingParams.set('utm_source', 'instagram');
+      if (!incomingParams.get('utm_medium')) incomingParams.set('utm_medium', 'quiz');
+      incomingParams.set('quiz_profile', winner);
+      document.getElementById('cta-lp').href = `/vsl?${incomingParams.toString()}`;
+
+      const directCheckout = document.querySelector('a[href*="pay.kiwify.com.br"], a[href*="pay.cakto.com.br"]');
+      if (directCheckout) {
+        try {
+          const dest = new URL(directCheckout.href);
+          incomingParams.forEach((v, k) => {
+            if (!dest.searchParams.get(k)) dest.searchParams.set(k, v);
+          });
+          directCheckout.href = dest.toString();
+        } catch (err) {}
+        directCheckout.addEventListener('click', () => {
+          loadTrackers();
+          if (window.fbq) {
+            fbq('track', 'InitiateCheckout', {
+              content_name: 'Protocolo Reiniciar 40+ (Plano VIP Completo)',
+              content_category: 'Infoproduto',
+              value: 17.00,
+              currency: 'BRL'
+            });
+          }
+        }, { once: true });
+      }
 
       elQuiz.classList.add('hidden');
       elResult.classList.remove('hidden');

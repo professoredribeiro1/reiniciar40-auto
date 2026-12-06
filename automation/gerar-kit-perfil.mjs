@@ -418,7 +418,7 @@ function main() {
       <h1 class="title">Dúvidas mais <em>frequentes</em></h1>
       <div class="card"><div class="card-title">Preciso ir para academia?</div><div class="card-text">Não! Todo o protocolo de movimento foi pensado para 10 a 20 min em casa ou caminhadas leves.</div></div>
       <div class="card"><div class="card-title">É uma dieta restritiva?</div><div class="card-text">Zero radicalismo. Comida de verdade, combinações inteligentes e um cardápio prático de 7 dias.</div></div>
-      <div class="card"><div class="card-title">Quanto custa e qual a garantia?</div><div class="card-text">Acesso completo (Web App + Livro + Cardápio) por R$ 37 com garantia blindada de 7 dias: se não sentir melhora no sono ou energia, devolvemos 100%.</div></div>
+      <div class="card"><div class="card-title">Quanto custa e qual a garantia?</div><div class="card-text">Acesso completo (Web App + Livro + Cardápio) por R$ 17 com garantia blindada de 7 dias: se não sentir melhora no sono ou energia, devolvemos 100%.</div></div>
       <div class="gold-cta">RESPONDA "REINICIAR" PARA COMEÇAR PELO QUIZ</div>
       `,
       'DÚVIDAS & GARANTIA'

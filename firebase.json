@@ -177,6 +177,24 @@
             "value": "no-cache, no-store, must-revalidate"
           }
         ]
+      },
+      {
+        "source": "/links",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/links/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
       }
     ],
     "rewrites": [
@@ -246,6 +264,14 @@
       },
       {
         "source": "/bio/**",
+        "destination": "/bio/index.html"
+      },
+      {
+        "source": "/links",
+        "destination": "/bio/index.html"
+      },
+      {
+        "source": "/links/**",
         "destination": "/bio/index.html"
       },
       {

@@ -144,7 +144,7 @@
     "id": "sem1-seg-01-reel-3h-progesterona",
     "scheduledDate": "2026-12-07T18:30:00-03:00",
     "type": "reel",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "handle": "@protocoloreiniciar40mais",
     "caption": "Você acorda às 3h da manhã com o coração acelerado e a mente rodando sem parar — mesmo tendo ido dormir exausta?\n\nIsso tem nome na fisiologia feminina 40+: queda da progesterona. Ela é o \"freio calmante\" natural do corpo e começa a cair anos antes da menopausa, deixando o sistema nervoso em alerta até de madrugada.\n\nNão é frescura nem falta de esforço. Com 3 ajustes simples à noite, muitas mulheres já sentem diferença real no sono na primeira semana.\n\n✨ Quer descobrir em 90 segundos se a Progesterona, o Cortisol ou a Insulina está drenando sua energia hoje? Comente REINICIAR aqui embaixo que eu te envio o Quiz Gratuito no Direct!\n\n#sono40mais #progesterona #perimenopausa #mulheres40mais #equilibriohormonal #insonia #protocoloreiniciar40mais",
@@ -223,7 +223,9 @@
     ],
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/sem1-seg-01-reel-3h-progesterona/video-01.mp4"
-    ]
+    ],
+    "publishedAt": "2026-12-07T21:31:06.828Z",
+    "instagramMediaId": "18121709083799498"
   },
   {
     "id": "story-sem1-07-noite",

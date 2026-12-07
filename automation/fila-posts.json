@@ -129,14 +129,16 @@
     "id": "story-sem1-07-manha",
     "scheduledDate": "2026-12-07T09:00:00-03:00",
     "type": "story",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "files": [
       "automation/reels-prontos/story-sem1-07-manha.mp4"
     ],
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-07-manha/video-01.mp4"
-    ]
+    ],
+    "publishedAt": "2026-12-07T12:01:02.198Z",
+    "instagramMediaId": "17986084440128939"
   },
   {
     "id": "sem1-seg-01-reel-3h-progesterona",

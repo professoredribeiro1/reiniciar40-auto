@@ -153,7 +153,9 @@ function buildFilterComplex(totalFrames, fps, durationSec, zoomDirection, overla
       `,drawtext=fontfile='${fEsc}':textfile='${cEsc}':fontcolor=0x2E111D:fontsize=27:x=(w-text_w)/2:y=1653`;
   }
 
-  postOverlay += `,fade=t=in:st=0:d=0.25,fade=t=out:st=${Math.max(0.25, durationSec - 0.25).toFixed(2)}:d=0.25,format=yuv420p[vout]`;
+  // Na Cena 1 (idx === 0), NÃO aplicar fade-in do preto: garante Frame 0 (0.00s) 100% nítido e brilhante como capa!
+  const fadeInPart = idx === 0 ? '' : ',fade=t=in:st=0:d=0.25';
+  postOverlay += `${fadeInPart},fade=t=out:st=${Math.max(0.25, durationSec - 0.25).toFixed(2)}:d=0.25,format=yuv420p[vout]`;
 
   return [
     `[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=26,eq=brightness=-0.22:saturation=1.05[bg]`,

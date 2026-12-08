@@ -135,13 +135,16 @@ async function publishSingleImage(igUserId, token, imageUrl, caption) {
   return published.id;
 }
 
-async function publishReel(igUserId, token, videoUrl, caption) {
-  const container = await graphPost(
-    `${igUserId}/media`,
-    { media_type: 'REELS', video_url: videoUrl, caption },
-    token
-  );
-  console.log('   ↳ Contêiner de Reels criado:', container.id);
+async function publishReel(igUserId, token, videoUrl, caption, coverUrl = null) {
+  const payload = { media_type: 'REELS', video_url: videoUrl, caption };
+  if (coverUrl) {
+    payload.cover_url = coverUrl;
+  } else {
+    // Fallback seguro: 1,5s dentro do vídeo (evita frame inicial escuro)
+    payload.thumb_offset = '1500';
+  }
+  const container = await graphPost(`${igUserId}/media`, payload, token);
+  console.log('   ↳ Contêiner de Reels criado:', container.id, coverUrl ? '(com capa cover_url)' : '(thumb_offset=1500ms)');
   await waitContainerReady(container.id, token);
   const published = await graphPost(`${igUserId}/media_publish`, { creation_id: container.id }, token);
   return published.id;
@@ -220,7 +223,7 @@ async function runPublishForPost(post, queue, igUserId, token, dryRun, cloudMode
   if (post.type === 'story') {
     mediaId = await publishStory(igUserId, token, mediaUrls[0]);
   } else if (post.type === 'reel' || mediaUrls[0].endsWith('.mp4')) {
-    mediaId = await publishReel(igUserId, token, mediaUrls[0], post.caption || '');
+    mediaId = await publishReel(igUserId, token, mediaUrls[0], post.caption || '', post.coverUrl || null);
   } else if (mediaUrls.length === 1) {
     mediaId = await publishSingleImage(igUserId, token, mediaUrls[0], post.caption || '');
   } else {

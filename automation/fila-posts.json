@@ -261,14 +261,16 @@
     "id": "story-sem1-08-noite",
     "scheduledDate": "2026-12-08T20:15:00-03:00",
     "type": "story",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "files": [
       "automation/reels-prontos/story-sem1-08-noite.mp4"
     ],
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-08-noite/video-01.mp4"
-    ]
+    ],
+    "publishedAt": "2026-12-08T23:15:48.232Z",
+    "instagramMediaId": "18163343308512760"
   },
   {
     "id": "story-sem1-09-manha",

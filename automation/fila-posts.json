@@ -291,7 +291,7 @@
     "id": "sem1-qua-03-reel-cortisol-habitos",
     "scheduledDate": "2026-12-09T18:30:00-03:00",
     "type": "reel",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "handle": "@protocoloreiniciar40mais",
     "caption": "Você faz tudo \"certinho\" — corta comida, corre até perder o fôlego, toma café para aguentar o dia — e a barriga continua inflamada?\n\nO problema pode não ser falta de esforço, e sim excesso de estresse biológico. Depois dos 40, esses 3 hábitos considerados \"saudáveis\" disparam o cortisol e colocam seu metabolismo em modo de defesa.\n\n📌 Salve este Reel e mande para uma amiga 40+ que vive cansada tentando fazer dieta restritiva!\n\n✨ Comente REINICIAR aqui embaixo para fazer o Quiz Gratuito de 90s e descobrir se o Cortisol está travando seu metabolismo hoje!\n\n#cortisol #gorduraabdominal #metabolismo40mais #saudefeminina #mulheres40mais #vidasaudavel #protocoloreiniciar40mais",
@@ -377,7 +377,9 @@
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qua-03-reel-cortisol-habitos/video-01.mp4"
     ],
-    "coverUrl": "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qua-03-reel-cortisol-habitos/cover.jpg"
+    "coverUrl": "https://protocoloreiniciar40plus.web.app/auto-media/sem1-qua-03-reel-cortisol-habitos/cover.jpg",
+    "publishedAt": "2026-12-09T21:30:58.567Z",
+    "instagramMediaId": "18112171837984879"
   },
   {
     "id": "story-sem1-09-noite",

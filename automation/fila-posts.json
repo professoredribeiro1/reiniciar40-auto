@@ -400,14 +400,16 @@
     "id": "story-sem1-10-manha",
     "scheduledDate": "2026-12-10T09:00:00-03:00",
     "type": "story",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "files": [
       "automation/reels-prontos/story-sem1-10-manha.mp4"
     ],
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-10-manha/video-01.mp4"
-    ]
+    ],
+    "publishedAt": "2026-12-10T12:00:58.189Z",
+    "instagramMediaId": "18510606448098386"
   },
   {
     "id": "sem1-qui-04-carrossel-5-alimentos",

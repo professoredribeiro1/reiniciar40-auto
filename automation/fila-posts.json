@@ -577,7 +577,7 @@
     "id": "sem1-sex-05-reel-insulina-prato",
     "scheduledDate": "2026-12-11T18:30:00-03:00",
     "type": "reel",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "handle": "@protocoloreiniciar40mais",
     "caption": "Bate aquele sono pesado logo depois do almoço — e às 15h uma vontade quase incontrolável de comer doce ou pão?\n\nA solução mais simples não é cortar tudo o que você gosta: é mudar a ORDEM do que entra primeiro no seu prato! Só esse ajuste reduz drasticamente o pico de insulina e devolve sua disposição da tarde.\n\n📌 Teste no almoço de hoje e depois me conta aqui nos comentários!\n\n✨ Comente REINICIAR para receber nosso Diagnóstico Hormonal Gratuito de 90 segundos no Direct!\n\n#insulina #vontadededoce #energia #metabolismo #mulheres40mais #alimentacaointeligente #protocoloreiniciar40mais",
@@ -657,7 +657,9 @@
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sex-05-reel-insulina-prato/video-01.mp4"
     ],
-    "coverUrl": "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sex-05-reel-insulina-prato/cover.jpg"
+    "coverUrl": "https://protocoloreiniciar40plus.web.app/auto-media/sem1-sex-05-reel-insulina-prato/cover.jpg",
+    "publishedAt": "2026-12-11T21:31:05.426Z",
+    "instagramMediaId": "18117390950336579"
   },
   {
     "id": "story-sem1-11-noite",

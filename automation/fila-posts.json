@@ -562,14 +562,16 @@
     "id": "story-sem1-11-manha",
     "scheduledDate": "2026-12-11T09:00:00-03:00",
     "type": "story",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "files": [
       "automation/reels-prontos/story-sem1-11-manha.mp4"
     ],
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-11-manha/video-01.mp4"
-    ]
+    ],
+    "publishedAt": "2026-12-11T12:00:59.928Z",
+    "instagramMediaId": "18104947016071836"
   },
   {
     "id": "sem1-sex-05-reel-insulina-prato",

@@ -824,7 +824,7 @@
     "id": "sem1-dom-07-reel-protocolo-7dias",
     "scheduledDate": "2026-12-13T19:00:00-03:00",
     "type": "reel",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "handle": "@protocoloreiniciar40mais",
     "caption": "Antes de prometer mais uma dieta impossível nesta segunda-feira… conheça um caminho feito sob medida para a fisiologia feminina depois dos 40.\n\nO Protocolo Reiniciar 40+ reúne Alimentação Hormonal, Movimento Regenerativo (10 a 20 min, sem academia) e Rotinas Circadianas dentro de uma plataforma interativa que funciona direto no seu celular — sem ocupar memória!\n\n✨ Quer começar descobrindo qual dos 3 hormônios está travando sua energia hoje? Comente REINICIAR aqui embaixo que eu te envio o link do nosso Quiz Gratuito de 90s no Direct!\n\n#protocoloreiniciar40mais #mulheres40mais #equilibriohormonal #vidanova #sono #energia #saudefeminina",
@@ -902,7 +902,9 @@
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/sem1-dom-07-reel-protocolo-7dias/video-01.mp4"
     ],
-    "coverUrl": "https://protocoloreiniciar40plus.web.app/auto-media/sem1-dom-07-reel-protocolo-7dias/cover.jpg"
+    "coverUrl": "https://protocoloreiniciar40plus.web.app/auto-media/sem1-dom-07-reel-protocolo-7dias/cover.jpg",
+    "publishedAt": "2026-12-13T22:01:16.914Z",
+    "instagramMediaId": "18142956748632198"
   },
   {
     "id": "story-sem1-13-noite",

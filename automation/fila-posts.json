@@ -809,14 +809,16 @@
     "id": "story-sem1-13-manha",
     "scheduledDate": "2026-12-13T09:00:00-03:00",
     "type": "story",
-    "status": "pending",
+    "status": "published",
     "manychatTrigger": "REINICIAR",
     "files": [
       "automation/reels-prontos/story-sem1-13-manha.mp4"
     ],
     "hostedUrls": [
       "https://protocoloreiniciar40plus.web.app/auto-media/story-sem1-13-manha/video-01.mp4"
-    ]
+    ],
+    "publishedAt": "2026-12-13T12:01:54.058Z",
+    "instagramMediaId": "18099591140674698"
   },
   {
     "id": "sem1-dom-07-reel-protocolo-7dias",
